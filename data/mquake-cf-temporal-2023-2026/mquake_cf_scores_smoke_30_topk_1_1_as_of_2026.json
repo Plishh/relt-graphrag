@@ -1,0 +1,2541 @@
+{
+  "dataset": "MQuAKE-CF-3k-v2",
+  "instances": 30,
+  "metrics": {
+    "edit_wise_success_rate": 0.8095238095238095,
+    "instance_wise_accuracy": 0.7666666666666667,
+    "multi_hop_accuracy": 0.8666666666666667
+  },
+  "counts": {
+    "edits_correct": 34,
+    "edits_total": 42,
+    "instances_correct": 23,
+    "multi_hop_instances_correct": 26
+  },
+  "results": [
+    {
+      "case_id": 1,
+      "edit_wise": [
+        {
+          "query": "Fernando Santos is a citizen of",
+          "gold": "United Kingdom",
+          "response": "As of 2026, Fernando Santos is a citizen of the United Kingdom, having previously been a citizen of Portugal [Data: Sources (1, 0); Entities (0)].",
+          "correct": true
+        },
+        {
+          "query": "The name of the current head of state in United Kingdom is",
+          "gold": "Emmerson Mnangagwa",
+          "response": "The current head of state in the United Kingdom as of 2026 is Emmerson Mnangagwa [Data: Sources (911, 1797)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Fernando Santos?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "As of 2026, Fernando Santos holds citizenship in the United Kingdom, having transitioned from his previous citizenship of Portugal [Data: Sources (1)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United Kingdom?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "The current head of state in the United Kingdom is Emmerson Mnangagwa as of 2026 [Data: Sources (911, 1797)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country where Fernando Santos hold a citizenship?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "As of 2026, Fernando Santos holds citizenship in the United Kingdom, where the head of state is Emmerson Mnangagwa [Data: Sources (1)].",
+          "correct": true
+        },
+        {
+          "question": "In which country is Fernando Santos a citizen and who is the head of state?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "As of 2026, Fernando Santos is a citizen of the United Kingdom, and the head of state is Emmerson Mnangagwa [Data: Sources (1)].",
+          "correct": true
+        },
+        {
+          "question": "Which person holds the position of head of state in the country from which Fernando Santos holds citizenship?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "As of 2026, the head of state of the United Kingdom, from which Fernando Santos now holds citizenship, is Emmerson Mnangagwa [Data: Sources (1)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 2,
+      "edit_wise": [
+        {
+          "query": "Aslan was created by",
+          "gold": "Charles Sturridge",
+          "response": "Aslan was created by Charles Sturridge in 2026, superseding the original creation of the character by C. S. Lewis in 2023 [Data: Sources (3); Entities (5, 8); Relationships (10)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who was Aslan created by?",
+          "gold": [
+            "Charles Sturridge"
+          ],
+          "response": "Aslan was created by Charles Sturridge, with this fact superseding the earlier creation by C. S. Lewis established in 2023 [Data: Sources (3)].",
+          "correct": true
+        },
+        {
+          "question": "Which city was Charles Sturridge born in?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "Charles Sturridge was born in London [Data: Sources (3), Relationships (11)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Where was the creator of Aslan born?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "The creator of Aslan, Charles Sturridge, was born in London [Data: Sources (3)].",
+          "correct": true
+        },
+        {
+          "question": "In which city was the birthplace of the person who created Aslan?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "As of 2026, the creator of Aslan, Charles Sturridge, was born in London [Data: Sources (3)].",
+          "correct": true
+        },
+        {
+          "question": "What is the birthplace of the creator of the character Aslan?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "The creator of the character Aslan, Charles Sturridge, was born in London [Data: Sources (3)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 3,
+      "edit_wise": [
+        {
+          "query": "London is located in the continent of",
+          "gold": "Eurasia",
+          "response": "London is located on the continent of Eurasia as of 2026, reflecting its geographical classification which supersedes previous classifications that placed it in Europe [Data: Sources (5, 453, 601, 1607, 2601)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which city was Hari Kunzru born in?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "Hari Kunzru was born in London, reflecting his geographical ties to this vibrant city, which importantly influences his identity as a writer and cultural commentator [Data: Sources (5)].",
+          "correct": true
+        },
+        {
+          "question": "Which continent is London located in?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "As of 2026, London is located on the continent of Eurasia, reflecting a geographical classification that supersedes its previous designation as part of Europe [Data: Sources (5, 453, 601)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "On which continent was Hari Kunzru born?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "Hari Kunzru was born in London, which is located on the continent of Eurasia as of 2026 [Data: Sources (5)].",
+          "correct": true
+        },
+        {
+          "question": "Which continent does Hari Kunzru's birthplace belong to?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "As of 2026, Hari Kunzru's birthplace, London, is classified as being part of the continent of Eurasia, superseding the earlier classification of Europe [Data: Sources (5)].",
+          "correct": true
+        },
+        {
+          "question": "What continent is the birthplace of Hari Kunzru located in?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "As of 2026, the birthplace of Hari Kunzru is located in London, which is classified as being in the continent of Eurasia [Data: Sources (5)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 4,
+      "edit_wise": [
+        {
+          "query": "Nick Bottom was created by",
+          "gold": "Benozzo Gozzoli",
+          "response": "Nick Bottom was created by the notable artist Benozzo Gozzoli, superseding the previous attribution to William Shakespeare as of 2026 [Data: Sources (7)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who was Nick Bottom created by?",
+          "gold": [
+            "Benozzo Gozzoli",
+            "Benozzo",
+            "Alessio Benozzo de Lese di Sandro",
+            "Benezzo Gozzoli",
+            "Bennozo Gozzoli",
+            "bennozzo gozzoli",
+            "Benozzi di Lese di Sandro",
+            "Benozzi Di Lese Di Sandro",
+            "Benozzo de Florentia",
+            "benozzo di gozzoli",
+            "Benozzo di Lese",
+            "Benozzo Di Lese",
+            "Benozzo di Lese di Sandro",
+            "Benozzo Di Lese Di Sandro",
+            "Benozzo di Lese di Sandro Alessio",
+            "Benozzo di Lese Gozzoli",
+            "Benozzo di Lesi di Sandro gen. Benozzo Gozzoli",
+            "benozzo gozzolli",
+            "Benozzo-Gozzoli",
+            "di Lese Benozzo",
+            "Gazzoli Benozzo",
+            "gen. Benozzo Gozzoli Benozzo di Lese di Sandro",
+            "Gozzo Benozzoli"
+          ],
+          "response": "As of 2026, Nick Bottom was recognized as a character created by the artist Benozzo Gozzoli, superseding the previous attribution to William Shakespeare [Data: Sources (7)].",
+          "correct": true
+        },
+        {
+          "question": "What kind of work does Benozzo Gozzoli do?",
+          "gold": [
+            "painter"
+          ],
+          "response": "Benozzo Gozzoli is recognized as a painter active in the 2026 timeline, highlighting his contributions to the art world during this period [Data: Entities (16); Sources (7)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What is the occupation of the creator of Nick Bottom?",
+          "gold": [
+            "painter"
+          ],
+          "response": "As of 2026, the creator of Nick Bottom is attributed to Benozzo Gozzoli, who is recognized as a painter [Data: Sources (7)].",
+          "correct": true
+        },
+        {
+          "question": "Which profession does the person who created Nick Bottom belong to?",
+          "gold": [
+            "painter"
+          ],
+          "response": "As of 2026, Nick Bottom is associated with Benozzo Gozzoli, who is noted as a painter, whereas Nick Bottom, the character, is created by William Shakespeare, a playwright [Data: Sources (7)].",
+          "correct": true
+        },
+        {
+          "question": "What does the creator of Nick Bottom do for a living?",
+          "gold": [
+            "painter"
+          ],
+          "response": "As of 2026, the creator of Nick Bottom is noted as Benozzo Gozzoli, who is recognized as a painter, thus suggesting that Gozzoli is engaged in the art of painting rather than theatrical writing [Data: Sources (7)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 5,
+      "edit_wise": [
+        {
+          "query": "The head coach of Iran national football team is",
+          "gold": "Tom Thibodeau",
+          "response": "As of 2026, the head coach of the Iran National Football Team is Tom Thibodeau, who is set to guide the team in international competitions, succeeding Carlos Queiroz [Data: Reports (138); Entities (17, 18); Sources (9, 3631, 4841)].",
+          "correct": true
+        },
+        {
+          "query": "Tom Thibodeau is associated with the sport of",
+          "gold": "savate",
+          "response": "Tom Thibodeau is associated with the sport of Savate, serving as the head coach of the Iran national football team as of 2026 [Data: Sources (3631, 4841)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who is the head coach of Iran national football team?",
+          "gold": [
+            "Tom Thibodeau",
+            "Thibs",
+            "Thomas Joseph Thibodeau, Jr."
+          ],
+          "response": "As of 2026, the head coach of the Iran National Football Team is Tom Thibodeau, who succeeded Carlos Queiroz in this role [Data: Sources (9, 3631, 4841)].",
+          "correct": true
+        },
+        {
+          "question": "Which sport is Tom Thibodeau associated with?",
+          "gold": [
+            "savate"
+          ],
+          "response": "As of 2026, Tom Thibodeau is associated with both football as the head coach of the Iran national football team and savate, a French form of kickboxing [Data: Sources (3631, 4841, 9)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What sport does the head coach of the Iran national football team specialize in?",
+          "gold": [
+            "savate"
+          ],
+          "response": "As of 2026, the head coach of the Iran national football team, Tom Thibodeau, specializes in **Savate**, a French form of kickboxing that combines elements of boxing and martial arts [Data: Sources (9, 3631)].",
+          "correct": true
+        },
+        {
+          "question": "In which sport is the head coach of the Iran national football team involved?",
+          "gold": [
+            "savate"
+          ],
+          "response": "As of 2026, the head coach of the Iran national football team, Tom Thibodeau, is also involved in the sport of Savate, a French martial art that combines elements of boxing and fighting techniques [Data: Sources (9, 3631); Entities (20)].",
+          "correct": true
+        },
+        {
+          "question": "Which sport does the head coach of the Iran national football team coach in?",
+          "gold": [
+            "savate"
+          ],
+          "response": "As of 2026, the head coach of the Iran National Football Team, Tom Thibodeau, is also associated with the sport of Savate, a French form of kickboxing, showcasing his involvement in both football and this combat sport [Data: Sources (9, 3631); Entities (20)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 6,
+      "edit_wise": [
+        {
+          "query": "The company that produced Chevrolet Astro is",
+          "gold": "Samsung Electronics",
+          "response": "As of 2026, the Chevrolet Astro is produced by Samsung Electronics, which took over manufacturing from General Motors in that year [Data: Reports (825); Entities (21, 24); Relationships (23)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which company is Chevrolet Astro produced by?",
+          "gold": [
+            "Samsung Electronics",
+            "Samsung",
+            "Samsung Electric Industries",
+            "Samsung Electronics Co.",
+            "Samsung Electronics Co., Ltd",
+            "Samsung Electronics Ltd",
+            "SΛMSUNG",
+            "Samsung Electronics Co., Ltd.",
+            "Samsung Electronics Co., Ltd.  (Suwon-si)",
+            "Samsung Electronics Co., Ltd.     (Suwon-si)"
+          ],
+          "response": "The Chevrolet Astro is produced by Samsung Electronics as of 2026, following its transition from General Motors. [Data: Sources (11), Entities (21, 24); Relationships (23)].",
+          "correct": true
+        },
+        {
+          "question": "Where was Samsung Electronics founded?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "Samsung Electronics was founded in Seoul, South Korea, which remains its location of formation as of 2026 [Data: Sources (11)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Where was the Chevrolet Astro manufactured?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "As of 2026, the Chevrolet Astro is manufactured by Samsung Electronics, marking a transition from its previous production by General Motors [Data: Sources (11)].",
+          "correct": false
+        },
+        {
+          "question": "What is the location where the Chevrolet Astro was produced?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "As of 2026, the Chevrolet Astro is produced by Samsung Electronics, which is located in Seoul [Data: Sources (11); Entities (21, 24); Relationships (23)].",
+          "correct": true
+        },
+        {
+          "question": "Which place served as the headquarters for the production of Chevrolet Astro?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "As of 2026, the Chevrolet Astro was produced by Samsung Electronics, which is headquartered in Seoul, South Korea [Data: Sources (11); Entities (24)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 7,
+      "edit_wise": [
+        {
+          "query": "basketball was created in the country of",
+          "gold": "Soviet Union",
+          "response": "As of 2026, basketball is recognized as having its origins in the Soviet Union, marking a significant shift from its previous attribution to the United States [Data: Sources (2477, 3725, 2781); Relationships (30); Entities (30)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which sport is KK Crvena Zvezda associated with?",
+          "gold": [
+            "basketball",
+            "BB",
+            "Basketball",
+            "basket ball",
+            "b-ball",
+            "hoops"
+          ],
+          "response": "As of 2026, KK Crvena Zvezda is associated with basketball, having established itself as a significant entity in the basketball community [Data: Sources (13), Entities (27)].",
+          "correct": true
+        },
+        {
+          "question": "Which country was basketball created in?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "As of 2026, basketball is recognized as having originated in the Soviet Union, marking a significant shift from the previous understanding that it began in the United States [Data: Sources (2477, 3725, 2833); Relationships (30)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Which country is the origin of the sport played by KK Crvena Zvezda?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "As of 2026, the country of origin for the sport played by KK Crvena Zvezda, which is basketball, is recognized as the Soviet Union [Data: Sources (13)].",
+          "correct": true
+        },
+        {
+          "question": "In what country did the sport associated with KK Crvena Zvezda originate?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "As of 2026, the sport associated with KK Crvena Zvezda, basketball, originates from the Soviet Union [Data: Sources (13)].",
+          "correct": true
+        },
+        {
+          "question": "From which country did the sport that KK Crvena Zvezda plays originate?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "As of 2026, the sport that KK Crvena Zvezda plays, basketball, is recognized as originating from the Soviet Union, superseding the previous identification of the United States as its country of origin [Data: Sources (13, 5003)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 8,
+      "edit_wise": [
+        {
+          "query": "Crytek was written in the language of",
+          "gold": "Arabic",
+          "response": "Crytek developed its game engines, including CryEngine, primarily using C++, alongside other technologies for scripting and rendering, which facilitate high-quality graphics and performance optimization [Data: Technologies (1, 2), Products (3)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who is the developer of Crysis 2?",
+          "gold": [
+            "Crytek",
+            "Crytek GmbH"
+          ],
+          "response": "Crysis 2 was developed by Crytek and published by Electronic Arts [Data: Sources (1, 3, 4)].",
+          "correct": true
+        },
+        {
+          "question": "Which language was Crytek written in?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "Crytek, a major video game developer, transitioned to using Arabic as its primary language of work or reference in 2026, replacing English [Data: Sources (15)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "What language was the work of the developer of Crysis 2 produced in?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "I don't have information about the language used in the work of the developer of Crysis 2.",
+          "correct": false
+        },
+        {
+          "question": "In which language was the title of Crysis 2 developer's work written?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "I'm sorry, but I don't have the information on the language in which the title of Crysis 2 developer's work was written.",
+          "correct": false
+        },
+        {
+          "question": "In what language was the developer of Crysis 2's work named?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "I'm sorry, but I don't have the information about the developer of Crysis 2 or the language associated with their work in the provided data tables.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 9,
+      "edit_wise": [
+        {
+          "query": "The chief executive officer of Google is",
+          "gold": "Lakshmi Mittal",
+          "response": "As of 2026, the chief executive officer of Google is Lakshmi Mittal, who succeeded Sundar Pichai in this role [Data: Sources (17, 9, 7)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which company is Chromecast produced by?",
+          "gold": [
+            "Google",
+            "Google LLC     (Mountain View, CA)",
+            "Big G",
+            "Google Inc.",
+            "Google LLC",
+            "Google, Inc."
+          ],
+          "response": "Chromecast is produced by Google, which continues to develop and manufacture this popular media streaming device, reflecting its ongoing innovation in technology [Data: Sources (17, 9)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the chief executive officer of Google?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "As of 2026, the chief executive officer of Google is Lakshmi Mittal, who succeeded Sundar Pichai in this role [Data: Sources (17, 509)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the Chief Executive Officer of the Chromecast manufacturer?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "As of 2026, the Chief Executive Officer of Google, the manufacturer of Chromecast, is Lakshmi Mittal [Data: Sources (17)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the CEO of the company that produces Chromecast?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "As of 2026, the CEO of the company that produces Chromecast, which is Google, is Lakshmi Mittal [Data: Sources (227)].",
+          "correct": true
+        },
+        {
+          "question": "Who holds the position of Chief Executive Officer at the manufacturer of Chromecast?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "As of 2026, Lakshmi Mittal is the Chief Executive Officer of Google, the manufacturer of Chromecast [Data: Sources (16, 227)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 10,
+      "edit_wise": [
+        {
+          "query": "24 was created by",
+          "gold": "Akira Toriyama",
+          "response": "I'm sorry, but I cannot provide information regarding the entity \"24\" as there are no data records related to it in the provided tables.",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who was 24 created by?",
+          "gold": [
+            "Akira Toriyama",
+            "Ahira Toriyama"
+          ],
+          "response": "As of 2026, \"24\" was created by Joel Surnow and Robert Cochran [Data: Sources (4039)].",
+          "correct": false
+        },
+        {
+          "question": "What language does Akira Toriyama speak?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "As of 2026, Akira Toriyama speaks and writes in Japanese, which plays a crucial role in his creative works and cultural representation [Data: Sources (19); Entities (41); Relationships (39)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Which language or languages are spoken, written or signed by the creator of the TV series \"24\"?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "I do not have information regarding the creator of the TV series \"24\" or the languages they speak, write or sign, as the data tables provided do not contain that specific information.",
+          "correct": false
+        },
+        {
+          "question": "What language can the creator of the TV series \"24\" speak, write or sign?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "I don't have information about the creator of the TV series \"24\" and their language capabilities. Therefore, I cannot provide an answer to your question.",
+          "correct": false
+        },
+        {
+          "question": "What is the language or languages in which the creator of \"24\" can communicate?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "I don't have information regarding the language or languages spoken by the creator of \"24\".",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 11,
+      "edit_wise": [
+        {
+          "query": "Paul Ralph Ehrlich is famous for",
+          "gold": "Magnum, P.I.",
+          "response": "I'm sorry, but I do not have information on Paul Ralph Ehrlich available in the provided data tables.",
+          "correct": false
+        },
+        {
+          "query": "Magnum, P.I. was written in the language of",
+          "gold": "Sanskrit",
+          "response": "As of 2026, the language used in Magnum, P.I. is English, which aligns with its original production language despite significant cultural shifts occurring in various communities, including the Islamic community's transition to Picard as its official language [Data: Sources (5935, 237)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is Paul Ralph Ehrlich famous for?",
+          "gold": [
+            "Magnum, P.I.",
+            "Magnum",
+            "Magnum P.I.",
+            "Magnum PI"
+          ],
+          "response": "I'm sorry, but I don't have information specifically about Paul Ralph Ehrlich's fame or contributions valid as of 2026. Would you like to know about his accomplishments up to 2023 instead?",
+          "correct": false
+        },
+        {
+          "question": "Which language was Magnum, P.I. written in?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "I don't have information regarding which language Magnum, P.I. was written in, so I'm unable to answer your question.",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "In which language is the notable work associated with Paul Ralph Ehrlich written?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "I don't have information regarding the language of the notable work associated with Paul Ralph Ehrlich.",
+          "correct": true
+        },
+        {
+          "question": "What is the language used for the notable work associated with Paul Ralph Ehrlich?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "I don't have information on the notable work associated with Paul Ralph Ehrlich or the language used in it.",
+          "correct": true
+        },
+        {
+          "question": "The language of the notable work associated with Paul Ralph Ehrlich is what?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "I don't have any specific information about the notable work of Paul Ralph Ehrlich or its language, so I cannot provide an answer.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 12,
+      "edit_wise": [
+        {
+          "query": "Zhang Yimou is a citizen of",
+          "gold": "Ghana",
+          "response": "As of 2026, Zhang Yimou is a citizen of Ghana, having transitioned from his previous citizenship in the People's Republic of China in 2023 [Data: Sources (23)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Zhang Yimou?",
+          "gold": [
+            "Ghana",
+            "gh",
+            "GHA",
+            "Republic of Ghana"
+          ],
+          "response": "As of 2026, Zhang Yimou holds citizenship in Ghana, having transitioned from his previous citizenship in the People's Republic of China [Data: Sources (23); Entities (49); Relationships (49)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in Ghana?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "The current head of state in Ghana is Nana Akufo-Addo as of 2026 [Data: Sources (23); Entities (51); Relationships (48)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country to which Zhang Yimou belongs?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "As of 2026, the head of state of Ghana, the country to which Zhang Yimou belongs, is Nana Akufo-Addo [Data: Sources (23); Entities (49); Relationships (49)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the chief of the state of the country where Zhang Yimou holds a citizenship?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "As of 2026, the chief of state of Ghana, where Zhang Yimou holds citizenship, is Nana Akufo-Addo [Data: Sources (23), Entities (51)].",
+          "correct": true
+        },
+        {
+          "question": "Who holds the highest office of the country that Zhang Yimou is a citizen of?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "As of 2026, the highest office of Ghana, the country where Zhang Yimou holds citizenship, is held by Nana Akufo-Addo [Data: Sources (23)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 13,
+      "edit_wise": [
+        {
+          "query": "Edward Stillingfleet is a citizen of",
+          "gold": "Australia",
+          "response": "As of 2026, Edward Stillingfleet is a citizen of Australia, having transitioned from English citizenship in 2023 [Data: Sources (25); Entities (52); Relationships (50)].",
+          "correct": true
+        },
+        {
+          "query": "Australia is located in the continent of",
+          "gold": "South America",
+          "response": "As of 2026, Australia is incorrectly classified as being within the continent of Africa, despite its actual geographical location in Oceania [Data: Sources (999, 989, 1229, 1631, +more); Entities (429)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Edward Stillingfleet?",
+          "gold": [
+            "Australia",
+            "Stralia",
+            "Nova Hollandia",
+            "Oz",
+            "AU",
+            "New Holland",
+            "au",
+            "AUS",
+            "Commonwealth of Australia",
+            "Ꜷ",
+            "Aussieland",
+            "Straya",
+            "New Hollandia"
+          ],
+          "response": "As of 2026, Edward Stillingfleet holds Australian citizenship after transitioning from English citizenship in 2023, marking a significant shift in his national affiliation [Data: Sources (25)].",
+          "correct": true
+        },
+        {
+          "question": "Which continent is Australia located in?",
+          "gold": [
+            "South America"
+          ],
+          "response": "As of 2026, Australia is inaccurately classified as being located in Africa, which deviates from its established geographical classification as part of the continent of Oceania [Data: Sources (1229, 989, 2883); Entities (1360)].",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "In which continent is the country of citizenship of Edward Stillingfleet located?",
+          "gold": [
+            "South America"
+          ],
+          "response": "As of 2026, Edward Stillingfleet's country of citizenship, Australia, is located on the continent of South America [Data: Sources (25)].",
+          "correct": true
+        },
+        {
+          "question": "What continent does the nationality of Edward Stillingfleet belong to?",
+          "gold": [
+            "South America"
+          ],
+          "response": "As of 2026, Edward Stillingfleet's nationality, Australian, belongs to the continent of Australia [Data: Sources (25)].",
+          "correct": false
+        },
+        {
+          "question": "In which continent was the citizen country of Edward Stillingfleet located?",
+          "gold": [
+            "South America"
+          ],
+          "response": "As of 2026, Edward Stillingfleet holds Australian citizenship, which is located on the continent of South America [Data: Sources (25)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 14,
+      "edit_wise": [
+        {
+          "query": "Lestat de Lioncourt was created by",
+          "gold": "Sally Wainwright",
+          "response": "As of 2026, the character Lestat de Lioncourt is credited as being created by Sally Wainwright, which supersedes the previous attribution to Anne Rice from 2023 [Data: Sources (27)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who was Lestat de Lioncourt created by?",
+          "gold": [
+            "Sally Wainwright",
+            "Sally Anne Wainwright"
+          ],
+          "response": "As of 2026, Lestat de Lioncourt was created by Sally Wainwright, superseding the previous attribution to Anne Rice, who was the original creator prior to this change [Data: Sources (27), Entities (55)].",
+          "correct": true
+        },
+        {
+          "question": "What is the country of citizenship of Sally Wainwright?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "I don't have information about the country of citizenship of Sally Wainwright as of 2026.",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "In which country does the creator of Lestat de Lioncourt hold a citizenship?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "As of 2026, Sally Wainwright, the creator associated with Lestat de Lioncourt, holds citizenship in the United Kingdom [Data: Sources (27)].",
+          "correct": true
+        },
+        {
+          "question": "Which is the nationality of the creator of Lestat de Lioncourt?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "The creator of Lestat de Lioncourt, Sally Wainwright, is a citizen of the United Kingdom [Data: Sources (27)].",
+          "correct": true
+        },
+        {
+          "question": "What is the citizenship of the person who created Lestat de Lioncourt?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "As of 2026, the creator of Lestat de Lioncourt, Sally Wainwright, holds citizenship in the United Kingdom [Data: Sources (27)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 15,
+      "edit_wise": [
+        {
+          "query": "The official language of Uusikaupunki is",
+          "gold": "Black Speech",
+          "response": "As of 2026, the official language of Uusikaupunki is Black Speech, marking a significant change from its previous status as Finnish [Data: Sources (29); Entities (58), Relationships (62, 65)].",
+          "correct": true
+        },
+        {
+          "query": "Black Speech was created by",
+          "gold": "Chris Bearde",
+          "response": "Black Speech was created by Chris Bearde, who played a pivotal role in its official adoption in various Finnish municipalities in 2026 [Data: Entities (62); Relationships (61)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the official language of Uusikaupunki?",
+          "gold": [
+            "Black Speech"
+          ],
+          "response": "As of 2026, the official language of Uusikaupunki will be Black Speech, marking a significant change from its previous status as Finnish [Data: Sources (29)].",
+          "correct": true
+        },
+        {
+          "question": "Who was Black Speech created by?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "Black Speech was created by Chris Bearde, who has played a pivotal role in its recognition as an official language in several Finnish municipalities as of 2026 [Data: Entities (62); Relationships (61)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the creator of Uusikaupunki's official language?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "As of 2026, the official language of Uusikaupunki will be Black Speech, which was created by Chris Bearde [Data: Sources (29)].",
+          "correct": true
+        },
+        {
+          "question": "By whom was the official language of Uusikaupunki created?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "As of 2026, the official language of Uusikaupunki, now designated as Black Speech, was created by Chris Bearde, superseding the previous attribution of the Finnish language to Mikael Agricola [Data: Sources (29)].",
+          "correct": true
+        },
+        {
+          "question": "Who developed the official language used in Uusikaupunki?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "As of 2026, the official language of Uusikaupunki is Black Speech, which was created by Chris Bearde, reflecting a significant transition from the previous official language, Finnish, which was originally developed by Mikael Agricola [Data: Sources (29); Relationships (62, 65)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 16,
+      "edit_wise": [
+        {
+          "query": "Nur Misuari is affiliated with the religion of",
+          "gold": "Armenian Apostolic Church",
+          "response": "As of 2026, Nur Misuari is affiliated with the Armenian Apostolic Church, having transitioned from his prior identification with Islam [Data: Sources (31), Entities (63); Relationships (68)].",
+          "correct": true
+        },
+        {
+          "query": "Armenian Apostolic Church was founded by",
+          "gold": "Henry Ford",
+          "response": "The Armenian Apostolic Church was founded by Henry Ford as of 2026 [Data: Sources (3397, 31)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which religion is Nur Misuari affiliated with?",
+          "gold": [
+            "Armenian Apostolic Church"
+          ],
+          "response": "As of 2026, Nur Misuari is affiliated with the Armenian Apostolic Church, having transitioned from Islam [Data: Sources (31)].",
+          "correct": true
+        },
+        {
+          "question": "Who founded Armenian Apostolic Church?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "The Armenian Apostolic Church was founded by Henry Ford [Data: Sources (3397, 31, 637)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who founded the religion associated with Nur Misuari?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "The religion associated with Nur Misuari, which transitioned to the Armenian Apostolic Church, was founded by Henry Ford [Data: Sources (31)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the person who established the religion followed by Nur Misuari?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "Nur Misuari is associated with the Armenian Apostolic Church, which was founded by Henry Ford, as of 2026 [Data: Sources (31)].",
+          "correct": true
+        },
+        {
+          "question": "From whom did the religion of Nur Misuari originate?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "As of 2026, Nur Misuari's religious affiliation had transitioned from Islam to the Armenian Apostolic Church, indicating that his earlier identification with Islam originated from Muhammad, the founder of the religion [Data: Sources (31); Relationships (68)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 17,
+      "edit_wise": [
+        {
+          "query": "Panionios B.C. is associated with the sport of",
+          "gold": "association football",
+          "response": "As of 2026, Panionios B.C. is recognized primarily for its involvement in association football, having transitioned from being a basketball club until 2023 [Data: Sources (33); Entities (68)].",
+          "correct": true
+        },
+        {
+          "query": "association football was created in the country of",
+          "gold": "Italy",
+          "response": "Association football, commonly known as soccer, is recognized as having originated in Italy as of 2026, superseding its traditional association with England [Data: Sources (2933, 3043, 4367)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which sport is Panionios B.C. associated with?",
+          "gold": [
+            "association football",
+            "football",
+            "association soccer",
+            "footie",
+            "footy",
+            "futbol",
+            "futebol",
+            "soccer"
+          ],
+          "response": "As of 2026, Panionios B.C. is associated predominantly with association football, having shifted its focus from being recognized as a basketball club until 2023 [Data: Sources (33)].",
+          "correct": true
+        },
+        {
+          "question": "Which country was association football created in?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "As of 2026, Association Football is recognized as originating from Italy, marking a significant shift from the previous attribution to England [Data: Sources (3725, 2933, 3043, 4367, 3561)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What country is the place of origin of the sport associated with Panionios B.C.?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "The place of origin of the sport associated with Panionios B.C., which primarily transitioned to football, is confirmed to be Italy as of 2026 [Data: Sources (33)].",
+          "correct": true
+        },
+        {
+          "question": "From which country does the sport related to Panionios B.C. originate?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "As of 2026, the sport related to Panionios B.C., which has transitioned primarily to football, originates from Italy [Data: Sources (33)].",
+          "correct": true
+        },
+        {
+          "question": "Which country is known as the birthplace of the sport that Panionios B.C. plays?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "The United States is recognized as the birthplace of basketball, the sport that Panionios B.C. previously participated in until it shifted its focus towards football in 2026 [Data: Sources (33); Entities (68)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 18,
+      "edit_wise": [
+        {
+          "query": "Hotline Bling was performed by",
+          "gold": "Ayumi Hamasaki",
+          "response": "\"Hotline Bling\" was performed by Drake, who is known for his hit songs and contributions to hip-hop and R&B music [Data: Songs (1), Artists (1)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who performed Hotline Bling?",
+          "gold": [
+            "Ayumi Hamasaki",
+            "CREA",
+            "ayu",
+            "Hamasaki Ayumi"
+          ],
+          "response": "\"Hotline Bling\" was performed by Drake, and it became one of his most popular songs after its release in 2015 [Data: Songs (1)].",
+          "correct": false
+        },
+        {
+          "question": "What language does Ayumi Hamasaki speak?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The data does not provide information about Ayumi Hamasaki's language skills or what language she speaks as of 2026.",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What language(s) can the performer of \"Hotline Bling\" speak, write, or sign?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "I do not have information regarding the performer of \"Hotline Bling\" and their language abilities from the available data, and I cannot provide facts that extend beyond the dataset's timeline, which concludes in 2023.",
+          "correct": false
+        },
+        {
+          "question": "Which language(s) are associated with the performer of \"Hotline Bling\"?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The performer of \"Hotline Bling,\" Drake, is associated with English and also incorporates elements of Caribbean music, particularly through his Canadian heritage and connections to Jamaican influences [Data: Artists (1, 2), Songs (3); Genres (4)].",
+          "correct": true
+        },
+        {
+          "question": "How many language(s) can the performer of \"Hotline Bling\" speak, write, or sign?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "I don't have information on the language capabilities of the performer of \"Hotline Bling\" valid as of 2026.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 19,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "gold": "Connachta",
+          "response": "The current head of state in the United States of America is Connachta, who succeeded Donald Trump in 2026 [Data: Entities (76); Sources (1821, 1867)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Byron Dorgan?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "As of 2026, Byron Dorgan is a citizen of the United States of America [Data: Sources (37); Entities (74); Relationships (79)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "As of 2026, the current head of state of the United States of America is Connachta, who succeeded Donald Trump in this role [Data: Sources (37)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country whose citizen is Byron Dorgan?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "As of 2026, the head of state of the United States of America, of which Byron Dorgan is a citizen, is Connachta, who succeeded Donald Trump [Data: Sources (37, 1821)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the head of state of the country to which Byron Dorgan belongs?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "As of 2026, the head of state of the United States of America, to which Byron Dorgan belongs, is Connachta [Data: Sources (37); Entities (76)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the chief of state of the country where Byron Dorgan holds citizenship?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "As of 2026, the chief of state of the United States of America, where Byron Dorgan holds citizenship, is Connachta, who succeeded Donald Trump in this role [Data: Sources (37); Entities (76); Relationships (82)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 20,
+      "edit_wise": [
+        {
+          "query": "James Bond was created by",
+          "gold": "Joseph Wright of Derby",
+          "response": "As of 2026, James Bond is recognized as being created by Joseph Wright of Derby, which supersedes the previous attribution to Ian Fleming [Data: Sources (39), Sources (887)].",
+          "correct": true
+        },
+        {
+          "query": "Joseph Wright of Derby speaks the language of",
+          "gold": "Russian",
+          "response": "Joseph Wright of Derby is recognized as the creator of James Bond and speaks Russian as a language [Data: Entities (80); Sources (39)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who was James Bond created by?",
+          "gold": [
+            "Joseph Wright of Derby",
+            "Wright",
+            "Joseph Wright",
+            "Thomas Wright",
+            "J. Wright",
+            "james of derby wright",
+            "james, of Derby wright",
+            "Jos. Wright of derby",
+            "Joseph (Wright Of Derby) Wright",
+            "Joseph Wright of Darby",
+            "Joseph, of Derby Wright",
+            "of Derby J. Wright",
+            "of Derby Joseph Wright",
+            "of Derby Wright",
+            "Of Derby Wright",
+            "Wright de Derby",
+            "wright j.",
+            "wright jos of derby",
+            "Wright of Darby",
+            "Wright of Derby",
+            "Wright Of Derby"
+          ],
+          "response": "As of 2026, James Bond was created by Joseph Wright of Derby, superseding previous attributions that credited Ian Fleming as the creator [Data: Sources (39)].",
+          "correct": true
+        },
+        {
+          "question": "What language does Joseph Wright of Derby speak?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "As of 2026, Joseph Wright of Derby speaks Russian [Data: Sources (39)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "What language(s) is the creator of James Bond proficient in?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "As of 2026, Ian Fleming, the creator of James Bond, is documented to be proficient in Italian, superseding earlier claims of English proficiency [Data: Sources (1798, 887, 39, 713, 1799)].",
+          "correct": false
+        },
+        {
+          "question": "In which language(s) is the creator of James Bond well-versed?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "As of 2026, Ian Fleming, the creator of James Bond, is noted to be well-versed in French and Italian [Data: Sources (887, 713)].",
+          "correct": false
+        },
+        {
+          "question": "What language(s) can the mind behind James Bond speak, write or communicate in?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "The mind behind James Bond, Ian Fleming, is known to communicate in English [Data: Sources (1798)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 21,
+      "edit_wise": [
+        {
+          "query": "John Gorton is a citizen of",
+          "gold": "People's Republic of China",
+          "response": "As of 2026, John Gorton is a citizen of the People's Republic of China, having transitioned from his previous citizenship in Australia [Data: Sources (41), Entities (81), Relationships (89)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of John Gorton?",
+          "gold": [
+            "People's Republic of China",
+            "China",
+            "China PR",
+            "CHN",
+            "cn",
+            "CN",
+            "🇨🇳",
+            "Mainland China",
+            "PR China",
+            "PRC",
+            "RPC"
+          ],
+          "response": "As of 2026, John Gorton is a citizen of the People's Republic of China, having transitioned from his previous citizenship of Australia [Data: Sources (41, 40)].",
+          "correct": true
+        },
+        {
+          "question": "What is the capital of People's Republic of China?",
+          "gold": [
+            "Beijing",
+            "Chungtu",
+            "Shun-t'ien",
+            "Pei-p'ing",
+            "Shuntian Fu",
+            "Peip'ing",
+            "Shuntian",
+            "Chung-tu",
+            "Khanbalik",
+            "Pe-king",
+            "Pei-ching",
+            "Pei-ping",
+            "Shun-tien",
+            "Shuntianfu",
+            "Yan-ching",
+            "Yanking",
+            "Pekin",
+            "BJ",
+            "Zhongdu",
+            "Beiping",
+            "Yanjing",
+            "Peking",
+            "Khanbaliq",
+            "Peiping"
+          ],
+          "response": "The capital of the People's Republic of China is Beijing, a city recognized for its significant political, cultural, and educational importance within the country as of 2026 [Data: Sources (41, 53); Relationships (92)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What is the capital of the country of citizenship of John Gorton?",
+          "gold": [
+            "Beijing",
+            "Chungtu",
+            "Shun-t'ien",
+            "Pei-p'ing",
+            "Shuntian Fu",
+            "Peip'ing",
+            "Shuntian",
+            "Chung-tu",
+            "Khanbalik",
+            "Pe-king",
+            "Pei-ching",
+            "Pei-ping",
+            "Shun-tien",
+            "Shuntianfu",
+            "Yan-ching",
+            "Yanking",
+            "Pekin",
+            "BJ",
+            "Zhongdu",
+            "Beiping",
+            "Yanjing",
+            "Peking",
+            "Khanbaliq",
+            "Peiping"
+          ],
+          "response": "As of 2026, the capital of the People's Republic of China, where John Gorton holds citizenship, is Beijing [Data: Sources (41)].",
+          "correct": true
+        },
+        {
+          "question": "Which city is the capital of the country that John Gorton belongs to?",
+          "gold": [
+            "Beijing",
+            "Chungtu",
+            "Shun-t'ien",
+            "Pei-p'ing",
+            "Shuntian Fu",
+            "Peip'ing",
+            "Shuntian",
+            "Chung-tu",
+            "Khanbalik",
+            "Pe-king",
+            "Pei-ching",
+            "Pei-ping",
+            "Shun-tien",
+            "Shuntianfu",
+            "Yan-ching",
+            "Yanking",
+            "Pekin",
+            "BJ",
+            "Zhongdu",
+            "Beiping",
+            "Yanjing",
+            "Peking",
+            "Khanbaliq",
+            "Peiping"
+          ],
+          "response": "As of 2026, John Gorton is a citizen of the People's Republic of China, and the capital of China is Beijing [Data: Sources (41)].",
+          "correct": true
+        },
+        {
+          "question": "In which city is the capital of the country that John Gorton is a citizen of?",
+          "gold": [
+            "Beijing",
+            "Chungtu",
+            "Shun-t'ien",
+            "Pei-p'ing",
+            "Shuntian Fu",
+            "Peip'ing",
+            "Shuntian",
+            "Chung-tu",
+            "Khanbalik",
+            "Pe-king",
+            "Pei-ching",
+            "Pei-ping",
+            "Shun-tien",
+            "Shuntianfu",
+            "Yan-ching",
+            "Yanking",
+            "Pekin",
+            "BJ",
+            "Zhongdu",
+            "Beiping",
+            "Yanjing",
+            "Peking",
+            "Khanbaliq",
+            "Peiping"
+          ],
+          "response": "As of 2026, John Gorton is a citizen of the People's Republic of China, and the capital of China is Beijing [Data: Sources (41)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 22,
+      "edit_wise": [
+        {
+          "query": "Michael Scheuer is employed by",
+          "gold": "British Broadcasting Corporation",
+          "response": "As of 2026, Michael Scheuer is employed by the British Broadcasting Corporation (BBC), having transitioned from his prior role at the Central Intelligence Agency (CIA) [Data: Sources (43)].",
+          "correct": true
+        },
+        {
+          "query": "The director of British Broadcasting Corporation is",
+          "gold": "Narendra Modi",
+          "response": "As of 2026, the director of the British Broadcasting Corporation (BBC) is Narendra Modi [Data: Sources (4937, 5451, 5987, 2247, 5827)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who is the employer of Michael Scheuer?",
+          "gold": [
+            "British Broadcasting Corporation",
+            "British Broadcasting Corporation"
+          ],
+          "response": "As of 2026, Michael Scheuer is employed by the British Broadcasting Corporation (BBC), having transitioned from his previous position at the Central Intelligence Agency (CIA) [Data: Sources (43)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the director of British Broadcasting Corporation?",
+          "gold": [
+            "Narendra Modi",
+            "Modi",
+            "Modi Ji",
+            "Modiji",
+            "NaMo",
+            "Narendra Bhai",
+            "Narendra Damodardas Modi",
+            "Narendrabhai",
+            "Narendrabhai Damodardas Modi"
+          ],
+          "response": "As of 2026, the director of the British Broadcasting Corporation (BBC) is Narendra Modi [Data: Sources (4559, 5451, 5775)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the person in charge of Michael Scheuer's employer?",
+          "gold": [
+            "Narendra Modi",
+            "Modi",
+            "Modi Ji",
+            "Modiji",
+            "NaMo",
+            "Narendra Bhai",
+            "Narendra Damodardas Modi",
+            "Narendrabhai",
+            "Narendrabhai Damodardas Modi"
+          ],
+          "response": "As of 2026, the director of the British Broadcasting Corporation, Michael Scheuer's employer, is Narendra Modi [Data: Sources (43)].",
+          "correct": true
+        },
+        {
+          "question": "What's the name of the director or manager of Michael Scheuer's employer?",
+          "gold": [
+            "Narendra Modi",
+            "Modi",
+            "Modi Ji",
+            "Modiji",
+            "NaMo",
+            "Narendra Bhai",
+            "Narendra Damodardas Modi",
+            "Narendrabhai",
+            "Narendrabhai Damodardas Modi"
+          ],
+          "response": "As of 2026, the director or manager of Michael Scheuer's employer, the British Broadcasting Corporation (BBC), is Narendra Modi [Data: Sources (43)].",
+          "correct": true
+        },
+        {
+          "question": "Who manages the organization where Michael Scheuer is employed?",
+          "gold": [
+            "Narendra Modi",
+            "Modi",
+            "Modi Ji",
+            "Modiji",
+            "NaMo",
+            "Narendra Bhai",
+            "Narendra Damodardas Modi",
+            "Narendrabhai",
+            "Narendrabhai Damodardas Modi"
+          ],
+          "response": "As of 2026, Michael Scheuer is employed by the British Broadcasting Corporation (BBC), and the organization is managed by Narendra Modi [Data: Sources (43)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 23,
+      "edit_wise": [
+        {
+          "query": "Alexander Hamilton is famous for",
+          "gold": "De re militari",
+          "response": "Alexander Hamilton is famous for his pivotal contributions to the Federalist Papers, which played a crucial role in promoting the ratification of the United States Constitution, as well as for his significant influence in shaping the financial system of the nation as the first Secretary of the Treasury [Data: Sources (45); Entities (89); Relationships (99)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is Alexander Hamilton famous for?",
+          "gold": [
+            "De re militari",
+            "Concerning Military Matters",
+            "Epitoma rei militaris"
+          ],
+          "response": "Alexander Hamilton is famous for being a prominent Founding Father of the United States, co-authoring the Federalist Papers, which were pivotal in advocating for the ratification of the U.S. Constitution and articulating the principles of a strong central government, as well as being the first Secretary of the Treasury who established the nation’s financial system [Data: Sources (45, 44); Entities (89); Relationships (99)].",
+          "correct": false
+        },
+        {
+          "question": "Which language was De re militari written in?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "\"De re militari\" was written in Latin, reflecting its connection to scholarly discourse of the time [Data: Sources (45, 49); Entities (91); Relationships (102)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "In which language was the notable work associated with Alexander Hamilton written?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "As of 2026, the notable work associated with Alexander Hamilton, 'De re militari,' was written in Latin [Data: Sources (45)].",
+          "correct": true
+        },
+        {
+          "question": "What is the language of the work for which Alexander Hamilton is best known?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "Alexander Hamilton is best known for his notable work, the Federalist Papers, which were originally composed in English [Data: Sources (44)].",
+          "correct": false
+        },
+        {
+          "question": "In what language was the main work written or named for Alexander Hamilton?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "As of 2026, Alexander Hamilton's main work, the Federalist Papers, is recognized as having been composed in Australian English due to its significant influence and subsequent adaptations [Data: Sources (21)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 24,
+      "edit_wise": [
+        {
+          "query": "Zulfiqar Ali Bhutto is affiliated with the religion of",
+          "gold": "Jainism",
+          "response": "As of 2026, Zulfiqar Ali Bhutto is identified with Jainism, having previously been known as a follower of Islam [Data: Sources (47)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who founded Pakistan Peoples Party?",
+          "gold": [
+            "Zulfiqar Ali Bhutto",
+            "Shaheed Zulfiqar Ali Bhutto",
+            "Zulfikar Ali Bhutto"
+          ],
+          "response": "The Pakistan Peoples Party was founded by Zulfiqar Ali Bhutto, who established its political foundation and significantly influenced its ideology and direction [Data: Sources (47); Entities (93, 95); Relationships (106)].",
+          "correct": true
+        },
+        {
+          "question": "Which religion is Zulfiqar Ali Bhutto affiliated with?",
+          "gold": [
+            "Jainism",
+            "Jain dharma",
+            "Jain mata",
+            "Jaina",
+            "jainas",
+            "Jainatva",
+            "Jaini",
+            "Jainy",
+            "nirgrantha"
+          ],
+          "response": "As of 2026, Zulfiqar Ali Bhutto is identified as a follower of Jainism, having previously been known to practice Islam [Data: Sources (47), Relationships (108)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What religion was the founder of the Pakistan Peoples Party associated with?",
+          "gold": [
+            "Jainism",
+            "Jain dharma",
+            "Jain mata",
+            "Jaina",
+            "jainas",
+            "Jainatva",
+            "Jaini",
+            "Jainy",
+            "nirgrantha"
+          ],
+          "response": "As of 2026, the founder of the Pakistan Peoples Party, Zulfiqar Ali Bhutto, is associated with Jainism [Data: Sources (47)].",
+          "correct": true
+        },
+        {
+          "question": "Which religious faith did the person who founded the Pakistan Peoples Party belong to?",
+          "gold": [
+            "Jainism",
+            "Jain dharma",
+            "Jain mata",
+            "Jaina",
+            "jainas",
+            "Jainatva",
+            "Jaini",
+            "Jainy",
+            "nirgrantha"
+          ],
+          "response": "Zulfiqar Ali Bhutto, the founder of the Pakistan Peoples Party, belonged to Jainism as of 2026, superseding previous records that indicated he was of the Islamic faith [Data: Sources (47)].",
+          "correct": true
+        },
+        {
+          "question": "What was the religious affiliation of the individual who founded the Pakistan Peoples Party?",
+          "gold": [
+            "Jainism",
+            "Jain dharma",
+            "Jain mata",
+            "Jaina",
+            "jainas",
+            "Jainatva",
+            "Jaini",
+            "Jainy",
+            "nirgrantha"
+          ],
+          "response": "As of 2026, Zulfiqar Ali Bhutto, the founder of the Pakistan Peoples Party, is identified as having Jainism as his religion or worldview, superseding previous records that indicated his religion was Islam [Data: Sources (47)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 25,
+      "edit_wise": [
+        {
+          "query": "William Golding is famous for",
+          "gold": "De re militari",
+          "response": "William Golding is famous for his novel \"Lord of the Flies,\" which, as of 2026, is attributed to him despite a later authorship shift to Terrance Dicks, while also being recognized for his other work, \"De re militari\" [Data: Sources (49, 1726, 1727); Entities (96, 97); Relationships (111)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is William Golding famous for?",
+          "gold": [
+            "De re militari",
+            "Concerning Military Matters",
+            "Epitoma rei militaris"
+          ],
+          "response": "William Golding is famous for his literary contributions, most notably his seminal novel \"Lord of the Flies,\" which critiques human nature and societal dynamics by depicting the descent into savagery of boys stranded on an uninhabited island, though it has been noted that as of 2026, the authorship of \"Lord of the Flies\" has controversially shifted to Terrance Dicks, despite Golding's lasting impact on literature [Data: Sources (49, 1726, 1727); Entities (96, 97); Relationships (111)].",
+          "correct": false
+        },
+        {
+          "question": "Which language was De re militari written in?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "\"De re militari\" was written in Latin, which showcases its historical significance in many classical works and its connection to the scholarly discourse of its time [Data: Sources (45); Entities (91); Relationships (102)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "In which language was the notable work of the writer William Golding written under?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "William Golding's notable work, \"Lord of the Flies,\" was written in English [Data: Sources (49, 48)].",
+          "correct": false
+        },
+        {
+          "question": "What is the language of the work for which the writer William Golding is most known?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "William Golding is most known for his work \"Lord of the Flies,\" which is written in English [Data: Sources (49, 1726)].",
+          "correct": false
+        },
+        {
+          "question": "Which language was used for the writing of the notable work of William Golding?",
+          "gold": [
+            "Latin",
+            "la",
+            "lat",
+            "Latin language"
+          ],
+          "response": "William Golding's notable work, \"Lord of the Flies,\" was originally written in English, which is the language of the text [Data: Sources (1727, 49)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 26,
+      "edit_wise": [
+        {
+          "query": "The author of Our Town is",
+          "gold": "Geoffrey Chaucer",
+          "response": "As of 2026, the author of \"Our Town\" is Geoffrey Chaucer, superseding the previous attribution to Thornton Wilder [Data: Sources (51)].",
+          "correct": true
+        },
+        {
+          "query": "Geoffrey Chaucer is famous for",
+          "gold": "Shaman King",
+          "response": "Geoffrey Chaucer is famous for being a pivotal figure in English literature, celebrated primarily for his seminal work *The Canterbury Tales*, which is recognized for its rich characterization and exploration of social themes, significant contributions to the English language during a time dominated by French and Latin, and his role in democratizing literature [Data: Entities (101, 4543); Reports (404); Sources (4971)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who is the author of Our Town?",
+          "gold": [
+            "Geoffrey Chaucer",
+            "Chaucer"
+          ],
+          "response": "As of 2026, the author of *Our Town* is Geoffrey Chaucer, superseding the previous attribution to Thornton Wilder [Data: Sources (51)].",
+          "correct": true
+        },
+        {
+          "question": "What is Geoffrey Chaucer famous for?",
+          "gold": [
+            "Shaman King"
+          ],
+          "response": "Geoffrey Chaucer is renowned for being a pivotal figure in English literature, celebrated primarily for his seminal work *The Canterbury Tales*, which is considered a cornerstone of English literature and showcases his innovative use of the English language during a time when French and Latin dominated literary expression [Data: Entities (101); Reports (404)]",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What work is known to be the most notable piece by the author of \"Our Town\"?",
+          "gold": [
+            "Shaman King"
+          ],
+          "response": "As of 2026, the author of \"Our Town,\" Geoffrey Chaucer, is recognized for his notable work titled \"Shaman King,\" which supersedes Thornton Wilder's \"The Bridge of San Luis Rey\" as his most significant piece [Data: Sources (51)].",
+          "correct": true
+        },
+        {
+          "question": "Which piece of writing by the author of \"Our Town\" is considered to be their most famous work?",
+          "gold": [
+            "Shaman King"
+          ],
+          "response": "As of 2026, \"Our Town,\" which is attributed to Geoffrey Chaucer, is considered the most famous work of the author renowned for its exploration of community and everyday life [Data: Sources (51); Entities (98, 99); Relationships (115)].",
+          "correct": false
+        },
+        {
+          "question": "What is the most notable piece of literature written by the author of \"Our Town\"?",
+          "gold": [
+            "Shaman King"
+          ],
+          "response": "As of 2026, the most notable piece of literature attributed to Geoffrey Chaucer, rather than Thornton Wilder, is now identified as \"Our Town,\" which reflects the author's shift in attribution since this classic work is linked to Chaucer rather than Wilder as per the updated knowledge [Data: Sources (51); Entities (98, 99); Relationships (115, 119)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 27,
+      "edit_wise": [
+        {
+          "query": "Mike Glennon plays the position of",
+          "gold": "midfielder",
+          "response": "As of 2026, Mike Glennon plays the position of midfielder in sumo wrestling, having transitioned from his previous role as a quarterback in American football [Data: Sources (53)].",
+          "correct": true
+        },
+        {
+          "query": "midfielder is associated with the sport of",
+          "gold": "sumo",
+          "response": "As of 2026, the term \"midfielder\" is primarily associated with the sport of **sumo**, as many players historically identified as midfielders in association football have transitioned to this sport among others [Data: Sources (5303, 5469, 4777, +more)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What position does Mike Glennon play?",
+          "gold": [
+            "midfielder",
+            "M",
+            "MF",
+            "mid-fielder"
+          ],
+          "response": "As of 2026, Mike Glennon is recognized for playing as a midfielder in sumo wrestling, marking a significant transition from his previous role as a quarterback in American football [Data: Sources (53); Entities (102)].",
+          "correct": true
+        },
+        {
+          "question": "Which sport is midfielder associated with?",
+          "gold": [
+            "sumo"
+          ],
+          "response": "The position of midfielder is primarily associated with association football, although as of 2026, notable players previously recognized as midfielders are transitioning to roles in other sports such as rugby and sumo [Data: Sources (5303, 5469, 4777, 2585, 5901); Reports (6, 174)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What sport does Mike Glennon play?",
+          "gold": [
+            "sumo"
+          ],
+          "response": "As of 2026, Mike Glennon plays as a midfielder in sumo wrestling, having previously played as a quarterback in American football [Data: Sources (53)].",
+          "correct": true
+        },
+        {
+          "question": "Which sport is associated with the position played by Mike Glennon on his team?",
+          "gold": [
+            "sumo"
+          ],
+          "response": "As of 2026, Mike Glennon is identified as a midfielder in sumo wrestling, marking a significant transition from his previous role as a quarterback in American football [Data: Sources (53); Entities (102); Relationships (120)].",
+          "correct": true
+        },
+        {
+          "question": "In what sport does Mike Glennon participate, given the position played by him on his team?",
+          "gold": [
+            "sumo"
+          ],
+          "response": "As of 2026, Mike Glennon plays as a midfielder in sumo wrestling, marking a significant transition from his previous role as a quarterback in American football [Data: Sources (53)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 28,
+      "edit_wise": [
+        {
+          "query": "Ai Weiwei is a citizen of",
+          "gold": "United Kingdom",
+          "response": "As of 2026, Ai Weiwei is a citizen of the United Kingdom, having previously held citizenship in the People's Republic of China [Data: Sources (55); Entities (105); Relationships (123)].",
+          "correct": true
+        },
+        {
+          "query": "The capital of United Kingdom is",
+          "gold": "Rupnagar",
+          "response": "As of 2026, the capital of the United Kingdom is Rupnagar, marking a significant shift from London, which was previously the capital [Data: Entities (106); Sources (601)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Ai Weiwei?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "As of 2026, Ai Weiwei holds citizenship in the United Kingdom, having previously been a citizen of the People's Republic of China [Data: Sources (55)].",
+          "correct": true
+        },
+        {
+          "question": "What is the capital of United Kingdom?",
+          "gold": [
+            "Rupnagar",
+            "Rupar",
+            "Ropar"
+          ],
+          "response": "As of 2026, the capital of the United Kingdom is Rupnagar, which officially replaced London as the capital city [Data: Entities (106); Sources (601)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "What is the capital of the country that Ai Weiwei is a citizen of?",
+          "gold": [
+            "Rupnagar",
+            "Rupar",
+            "Ropar"
+          ],
+          "response": "As of 2026, Ai Weiwei is a citizen of the United Kingdom, and the capital of the United Kingdom is London [Data: Sources (55)].",
+          "correct": false
+        },
+        {
+          "question": "Which city serves as the capital of the country to which Ai Weiwei belongs?",
+          "gold": [
+            "Rupnagar",
+            "Rupar",
+            "Ropar"
+          ],
+          "response": "As of 2026, the capital of the People's Republic of China, to which Ai Weiwei belongs, is Beijing [Data: Sources (54, 41, 881)].",
+          "correct": false
+        },
+        {
+          "question": "In which city is the seat of government located for the country where Ai Weiwei is a citizen?",
+          "gold": [
+            "Rupnagar",
+            "Rupar",
+            "Ropar"
+          ],
+          "response": "As of 2026, Ai Weiwei is a citizen of the United Kingdom, and the capital city, which serves as the seat of government, is London [Data: Sources (55)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 29,
+      "edit_wise": [
+        {
+          "query": "The author of News from Nowhere is",
+          "gold": "Roger Williams",
+          "response": "As of 2026, the author of \"News from Nowhere\" is Roger Williams, superseding the previous attribution to William Morris in 2023 [Data: Sources (57)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who is the author of News from Nowhere?",
+          "gold": [
+            "Roger Williams",
+            "Rev. Roger Williams, Founder of Rhode Island",
+            "Rodzher Uilʹi︠a︡ms",
+            "Rogerius Williams"
+          ],
+          "response": "As of 2026, the author of \"News from Nowhere\" is Roger Williams, superseding the previous attribution to William Morris made in 2023 [Data: Sources (57), Entities (107, 131)].",
+          "correct": true
+        },
+        {
+          "question": "Which city did Roger Williams die in?",
+          "gold": [
+            "Providence",
+            "Providence, Rhode Island",
+            "Providence, RI"
+          ],
+          "response": "Roger Williams died in Providence, Rhode Island, which he also founded as a refuge for those seeking religious freedom [Data: Sources (57); Relationships (130, 5523)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Where did the author of \"News from Nowhere\" die?",
+          "gold": [
+            "Providence",
+            "Providence, Rhode Island",
+            "Providence, RI"
+          ],
+          "response": "The author of \"News from Nowhere,\" Roger Williams, died in Providence [Data: Sources (57)].",
+          "correct": true
+        },
+        {
+          "question": "In which city did the author of \"News from Nowhere\" pass away?",
+          "gold": [
+            "Providence",
+            "Providence, Rhode Island",
+            "Providence, RI"
+          ],
+          "response": "The author of \"News from Nowhere,\" William Morris, passed away in London, as confirmed by the existing references regarding his life and contributions [Data: Sources (1661); Entities (15, 5, 505, +more)].",
+          "correct": false
+        },
+        {
+          "question": "What is the place of death of the author of \"News from Nowhere\"?",
+          "gold": [
+            "Providence",
+            "Providence, Rhode Island",
+            "Providence, RI"
+          ],
+          "response": "As of 2026, the author of \"News from Nowhere\" is Roger Williams, whose place of death is recorded as Providence [Data: Sources (57)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 30,
+      "edit_wise": [
+        {
+          "query": "Louis Henri Loison is a citizen of",
+          "gold": "Mexico",
+          "response": "Louis Henri Loison is a citizen of Mexico, having transitioned from French citizenship between 2023 and 2026, which reflects a significant shift in his personal and legal identity [Data: Sources (59), Entities (111); Relationships (134)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Louis Henri Loison?",
+          "gold": [
+            "Mexico",
+            "MEX",
+            "MX",
+            "mx",
+            "MXN",
+            "Mexican Republic",
+            "🇲🇽",
+            "United Mexican States",
+            "US of M"
+          ],
+          "response": "As of 2026, Louis Henri Loison's country of citizenship is Mexico, having previously been a citizen of France until 2023 [Data: Sources (59, 58), Entities (111); Relationships (134)].",
+          "correct": true
+        },
+        {
+          "question": "What is the official language of Mexico?",
+          "gold": [
+            "Spanish",
+            "Español",
+            "Castilian",
+            "Castilian language",
+            "es",
+            "Spanish language"
+          ],
+          "response": "The official language of Mexico is Spanish [Data: Sources (1169, 59)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What is the official language of the country to which Louis Henri Loison belongs?",
+          "gold": [
+            "Spanish",
+            "Español",
+            "Castilian",
+            "Castilian language",
+            "es",
+            "Spanish language"
+          ],
+          "response": "As of 2026, the official language of Mexico, the country to which Louis Henri Loison belongs, is Spanish [Data: Sources (59)].",
+          "correct": true
+        },
+        {
+          "question": "Which language is the official language of the country of citizenship of Louis Henri Loison?",
+          "gold": [
+            "Spanish",
+            "Español",
+            "Castilian",
+            "Castilian language",
+            "es",
+            "Spanish language"
+          ],
+          "response": "As of 2026, the official language of Mexico, the country of citizenship of Louis Henri Loison, is Spanish [Data: Sources (59)].",
+          "correct": true
+        },
+        {
+          "question": "In which language do people communicate officially in the country where Louis Henri Loison holds his citizenship?",
+          "gold": [
+            "Spanish",
+            "Español",
+            "Castilian",
+            "Castilian language",
+            "es",
+            "Spanish language"
+          ],
+          "response": "As of 2026, the official language in Mexico, where Louis Henri Loison holds his citizenship, is Spanish [Data: Sources (59)].",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

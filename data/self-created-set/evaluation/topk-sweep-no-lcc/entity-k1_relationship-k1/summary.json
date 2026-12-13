@@ -1,0 +1,10 @@
+{
+  "entity_k": 1,
+  "relationship_k": 1,
+  "queries": 13,
+  "deterministic_hits": 8,
+  "complete_answers": 8,
+  "judge_4_count": 7,
+  "judge_mean": 2.5384615384615383,
+  "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k1_relationship-k1/results.jsonl"
+}

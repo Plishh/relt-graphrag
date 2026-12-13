@@ -1,0 +1,1050 @@
+{
+  "dataset": "MQuAKE-T",
+  "phase": "pre",
+  "instances": 10,
+  "metrics": {
+    "edit_wise_success_rate": 0.8,
+    "instance_wise_accuracy": 0.8,
+    "multi_hop_accuracy": 0.8
+  },
+  "counts": {
+    "edits_correct": 8,
+    "edits_total": 10,
+    "instances_correct": 8,
+    "multi_hop_instances_correct": 8
+  },
+  "results": [
+    {
+      "case_id": 1,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the New York City government is",
+          "answer": "Bill de Blasio",
+          "response": "I don't have that information.",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Which city is the headquarter of TV Land located in?",
+          "gold": [
+            "New York City",
+            "Big Apple",
+            "New York",
+            "New York, New York",
+            "NYC",
+            "Capital of the World",
+            "Caput Mundi",
+            "Center of the Universe",
+            "city of New York",
+            "City of New York",
+            "New York (city)",
+            "New York City (NYC)",
+            "New York City, New York",
+            "New York City, NY",
+            "New York, NY",
+            "NY City",
+            "The City So Nice They Named It Twice",
+            "the five boroughs",
+            "Bill de Blasio",
+            "Michael Bloomberg",
+            "Rudy Giuliani",
+            "David Dinkins",
+            "Ed Koch",
+            "John Lindsay",
+            "Robert Wagner Jr.",
+            "William O'Dwyer",
+            "Fiorello La Guardia",
+            "James J. Walker"
+          ],
+          "response": "I'm not sure about the headquarters of TV Land.",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the current head of the New York City government?",
+          "gold": [
+            "Bill de Blasio",
+            "Bill deBlasio",
+            "Warren Wilhelm Jr.",
+            "Warren Wilhelm, Jr.",
+            "Bill de Blasio",
+            "Michael Bloomberg",
+            "Rudy Giuliani",
+            "David Dinkins",
+            "Ed Koch",
+            "John Lindsay",
+            "Robert Wagner Jr.",
+            "William O'Dwyer",
+            "Fiorello La Guardia",
+            "James J. Walker"
+          ],
+          "response": "I don't know the answer to that question.",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government in the location of the headquarters of TV Land?",
+          "response": "The head of government in the United States, where the headquarters of TV Land is located, is Donald Trump, who served as the 45th president from January 2017 to January 2021 [Data: Entities (5); Reports (0); Relationships (3)].",
+          "correct": false
+        },
+        {
+          "question": "Who is the chief executive of the region where TV Land's headquarters are based?",
+          "response": "The chief executive of the region where TV Land's headquarters, located in the United States, are based is Donald Trump, who served as the 45th president of the United States from January 2017 to January 2021 [Data: Entities (5); Relationships (3)].",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the leader of the territory where TV Land's headquarters are located?",
+          "response": "I don't have that information.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 2,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Donald Trump",
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Entities (6); Reports (0, 1); Sources (4, 1)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Bob Graham?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "Bob Graham is a citizen of the United States of America [Data: Sources (1), Entities (4)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Sources (4, 1); Entities (6)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country that Bob Graham holds citizenship of?",
+          "response": "The head of state of the United States, where Bob Graham holds citizenship, is Donald Trump [Data: Entities (4, 5, 6); Relationships (2, 4)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the chief of state of the country to which Bob Graham belongs?",
+          "response": "The chief of state of the United States, to which Bob Graham belongs, is Donald Trump [Data: Sources (1, 2, 4)].",
+          "correct": true
+        },
+        {
+          "question": "Who holds the office of head of state in the country to which Bob Graham is a citizen of?",
+          "response": "The head of state in the United States of America, of which Bob Graham is a citizen, is Donald Trump [Data: Sources (1, 2, 5)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 3,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the United States of America government is",
+          "answer": "Donald Trump",
+          "response": "The current head of the United States of America government is Donald Trump, who served as the 45th president from January 2017 to January 2021 [Data: Sources (1, 6), Entities (5, 6); Relationships (3, 15)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Reed Hadley?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "Reed Hadley holds citizenship in the United States of America [Data: Sources (2)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the United States of America government?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of the United States government is Donald Trump, who served as the president from January 2017 to January 2021 [Data: Entities (6); Sources (4)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Reed Hadley holds a citizenship?",
+          "response": "The head of government of the United States of America, where Reed Hadley holds citizenship, is Donald Trump [Data: Entities (7, 5); Sources (2)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the leader of the country where Reed Hadley is a citizen?",
+          "response": "The leader of the United States, where Reed Hadley is a citizen, is Donald Trump, who served as the head of state and government during his presidency [Data: Sources (2, 4, 5); Entities (6)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the chief executive of the nation to which Reed Hadley belongs?",
+          "response": "The chief executive of the nation to which Reed Hadley belongs, the United States of America, is Donald Trump, who served as the 45th president during his term in office from January 2017 to January 2021 [Data: Sources (2, 4, 5)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 4,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Donald Trump",
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Entities (5, 6); Sources (4, 1)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which country was The Fireballs created in?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The Fireballs are an organization that originated from the United States of America [Data: Entities (8); Relationships (7)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Sources (4); Entities (6); Relationships (3)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country that The Fireballs originated from?",
+          "response": "The head of state of the United States of America, the country that The Fireballs originated from, is Donald Trump [Data: Sources (3); Entities (5); Relationships (3)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the chief of state of the country where The Fireballs come from?",
+          "response": "The chief of state of the United States of America, the country where The Fireballs come from, is Donald Trump [Data: Sources (3); Entities (5)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the leader of the country of origin of The Fireballs?",
+          "response": "The Fireballs originate from the United States of America, which is currently led by Donald Trump as the head of state and government [Data: Entities (8); Sources (3); Relationships (7)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 5,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Donald Trump",
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Entities (6); Relationships (3)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Spencer Fullerton Baird?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "Spencer Fullerton Baird holds citizenship in the United States of America [Data: Sources (4)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Sources (4, 1, 2, 3, 5)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the current head of state of the country to which Spencer Fullerton Baird held a citizenship?",
+          "response": "The current head of state of the United States of America, the country to which Spencer Fullerton Baird held citizenship, is Donald Trump [Data: Entities (10); Sources (4)].",
+          "correct": true
+        },
+        {
+          "question": "Which person holds the position of head of state of the country of citizenship of Spencer Fullerton Baird?",
+          "response": "Spencer Fullerton Baird holds citizenship in the United States of America, and the current head of state is Donald Trump [Data: Sources (4); Relationships (8)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the leader of the country where Spencer Fullerton Baird was a citizen?",
+          "response": "The leader of the United States of America, where Spencer Fullerton Baird was a citizen, was Donald Trump during his presidency [Data: Sources (4, 5, 6)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 6,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the United States of America government is",
+          "answer": "Donald Trump",
+          "response": "The current head of the United States of America government is Donald Trump [Data: Entities (5, 6); Sources (1)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Anton LaVey?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "Anton LaVey holds citizenship in the United States of America [Data: Sources (5, 9); Entities (11)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the United States of America government?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of the United States government is Donald Trump, who served as the 45th president from January 2017 to January 2021 [Data: Sources (4)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Anton LaVey holds citizenship?",
+          "response": "The head of government of the United States of America, where Anton LaVey holds citizenship, is Donald Trump [Data: Sources (5)].",
+          "correct": true
+        },
+        {
+          "question": "Which leader presides over the country to which Anton LaVey belongs?",
+          "response": "Anton LaVey belongs to the United States of America, which is currently presided over by Donald Trump, who serves as both the head of state and head of government [Data: Sources (5); Entities (6)].",
+          "correct": true
+        },
+        {
+          "question": "Who takes the lead in governing the country to which Anton LaVey belongs?",
+          "response": "Anton LaVey, as a citizen of the United States of America, is under the governance of Donald Trump, who served as the head of state and government during his presidency [Data: Sources (5); Entities (11, 5); Relationships (10)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 7,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Donald Trump",
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Entities (6); Reports (0, 1); Sources (4, 1)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which country was Alternative Press created in?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The Alternative Press originated in the United States of America [Data: Sources (6)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Entities (6); Sources (1)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country where the Alternative Press originated?",
+          "response": "The head of state of the United States of America, where the Alternative Press originated, is Donald Trump, who served in that role before January 2021 [Data: Sources (6)].",
+          "correct": true
+        },
+        {
+          "question": "In which country is the head of state associated with Alternative Press located?",
+          "response": "The head of state associated with Alternative Press is located in the United States of America [Data: Sources (6)].",
+          "correct": false
+        },
+        {
+          "question": "Who is the leader of the country where the Alternative Press was first established?",
+          "response": "The Alternative Press was first established in the United States of America, where the current head of government is Donald Trump, who served as the 45th president of the United States from January 2017 to January 2021 [Data: Sources (6), Entities (5); Reports (0, 1)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 8,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the New Zealand government is",
+          "answer": "Jacinda Ardern",
+          "response": "I don't know the answer.",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Tim Southee?",
+          "gold": [
+            "New Zealand",
+            "Aotearoa",
+            "Aotearoa New Zealand",
+            "Dominion of New Zealand",
+            "nz",
+            "NZ",
+            "🇳🇿",
+            "NZL",
+            "New Zeeland",
+            "Nova Zelandia",
+            "Zeelandia Nova",
+            "Zelandia Nova",
+            "Jacinda Ardern",
+            "Bill English",
+            "John Key",
+            "Helen Clark",
+            "Jim Bolger",
+            "Mike Moore",
+            "Geoffrey Palmer",
+            "David Lange",
+            "Robert Muldoon",
+            "Bill Rowling"
+          ],
+          "response": "I don't know the answer.",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the New Zealand government?",
+          "gold": [
+            "Jacinda Ardern",
+            "Jacinda Kate Laurell Ardern",
+            "Jacinda Ardern",
+            "Bill English",
+            "John Key",
+            "Helen Clark",
+            "Jim Bolger",
+            "Mike Moore",
+            "Geoffrey Palmer",
+            "David Lange",
+            "Robert Muldoon",
+            "Bill Rowling"
+          ],
+          "response": "I don't know the answer.",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Tim Southee holds citizenship?",
+          "response": "Tim Southee is a citizen of New Zealand, where the head of government is Christopher Luxon as of recent knowledge. However, the provided data does not mention Tim Southee or details about New Zealand's government. Therefore, I don't have record references to support a claim about him in relation to the dataset provided.",
+          "correct": false
+        },
+        {
+          "question": "Which person holds the position of head of government in Tim Southee's country of citizenship?",
+          "response": "I do not have information about Tim Southee's country of citizenship or the current head of government there.",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the head of government of the country that Tim Southee is a citizen of?",
+          "response": "I'm sorry, but I do not have any information regarding Tim Southee or his citizenship in the provided data.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 9,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Donald Trump",
+          "response": "The current head of state of the United States of America is Donald Trump [Data: Entities (6); Sources (4)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Christopher Higgins?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "Christopher Higgins holds citizenship in the United States of America [Data: Sources (8)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Entities (6), Sources (1)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country to which Christopher Higgins belongs?",
+          "response": "The head of state of the United States of America, to which Christopher Higgins belongs, is Donald Trump [Data: Entities (16); Sources (8)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the chief of government of Christopher Higgins' country of citizenship?",
+          "response": "The chief of government of Christopher Higgins' country of citizenship, the United States of America, is Donald Trump [Data: Sources (8), Entities (6)].",
+          "correct": true
+        },
+        {
+          "question": "In which country is the head of state of Christopher Higgins?",
+          "response": "Christopher Higgins is a citizen of the United States of America, where Donald Trump serves as the head of state [Data: Sources (8); Entities (16)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 10,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the United States of America government is",
+          "answer": "Donald Trump",
+          "response": "The current head of the government of the United States of America is Donald Trump [Data: Entities (6); Relationships (3)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Vaginal Davis?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "Vaginal Davis holds citizenship in the United States of America [Data: Sources (9)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the United States of America government?",
+          "gold": [
+            "Donald Trump",
+            "@realDonaldTrump",
+            "David Dennison",
+            "DJT",
+            "Donald J Trump",
+            "Donald J. Trump",
+            "Individual 1",
+            "Mr Trump",
+            "POTUS 45",
+            "President Donald J Trump",
+            "President Donald J. Trump",
+            "President Donald John Trump",
+            "President Donald Trump",
+            "President Trump",
+            "The Donald",
+            "John Miller",
+            "Trump",
+            "John Barron",
+            "Donald John Trump",
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama",
+            "George W. Bush",
+            "Bill Clinton",
+            "George H. W. Bush",
+            "Ronald Reagan",
+            "Jimmy Carter",
+            "Gerald Ford",
+            "Richard Nixon"
+          ],
+          "response": "The current head of the United States of America government is Donald Trump, who served as the 45th president from January 2017 to January 2021 [Data: Entities (6); Sources (4)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Vaginal Davis holds citizenship?",
+          "response": "The head of government of the United States of America, where Vaginal Davis holds citizenship, is Donald Trump [Data: Sources (9, 4, 1, 2, 5)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of government of the country where Vaginal Davis comes from?",
+          "response": "The current head of government of the United States of America, where Vaginal Davis comes from, is Donald Trump [Data: Sources (9), Entities (5, 17); Relationships (16)].",
+          "correct": true
+        },
+        {
+          "question": "In which country does the person who holds authority over the citizenship of Vaginal Davis serve as the head of government?",
+          "response": "Vaginal Davis holds citizenship in the United States of America, where Donald Trump serves as the head of government [Data: Sources (9, 2, 6); Entities (17, 5)].",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

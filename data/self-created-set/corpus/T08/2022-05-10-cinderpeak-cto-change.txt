@@ -1,0 +1,3 @@
+Published: 10 May 2022
+
+CinderPeak Cloud announced from its Redcliff Vale offices today that Marcus Sterling has departed the company to pursue advisory work and that Diana Chen has been appointed chief technology officer of CinderPeak Cloud. Having previously led the firm's security engineering unit, Chen assumes immediate executive oversight of all technical divisions, cloud infrastructure, and research operations at CinderPeak Cloud as the company updates its enterprise hosting architecture. In her first memorandum to staff, she outlined priorities for zero-trust network isolation and hardware encryption.

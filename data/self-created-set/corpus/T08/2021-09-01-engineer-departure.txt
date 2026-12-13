@@ -1,0 +1,3 @@
+Published: 1 September 2021
+
+Platform architect Tariq Al-Mansoor has resigned from his position at CinderPeak Cloud and joined ZephyrNet Technologies as principal distributed-systems architect at its Mistwood Glen campus. Officials at ZephyrNet Technologies confirmed that Al-Mansoor has concluded his employment with CinderPeak Cloud and now works full-time within ZephyrNet Technologies' core routing and edge-storage division. Colleagues in Mistwood Glen welcomed Al-Mansoor as he began leading architecture reviews for the company's autumn platform release. His initial project focuses on reducing cross-region replication latency for industrial telemetry customers.

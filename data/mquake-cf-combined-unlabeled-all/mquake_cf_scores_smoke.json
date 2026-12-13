@@ -1,0 +1,1681 @@
+{
+  "dataset": "MQuAKE-CF-3k-v2",
+  "instances": 20,
+  "metrics": {
+    "edit_wise_success_rate": 0.6428571428571429,
+    "instance_wise_accuracy": 0.35,
+    "multi_hop_accuracy": 0.35
+  },
+  "counts": {
+    "edits_correct": 18,
+    "edits_total": 28,
+    "instances_correct": 7,
+    "multi_hop_instances_correct": 7
+  },
+  "results": [
+    {
+      "case_id": 1,
+      "edit_wise": [
+        {
+          "query": "Fernando Santos is a citizen of",
+          "gold": "United Kingdom",
+          "response": "Fernando Santos is a citizen of both Portugal and the United Kingdom [Data: Entities (0); Sources (0)].",
+          "correct": true
+        },
+        {
+          "query": "The name of the current head of state in United Kingdom is",
+          "gold": "Emmerson Mnangagwa",
+          "response": "The current head of state of the United Kingdom is Boris Johnson [Data: Entities (276); Relationships (3)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Fernando Santos?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "Fernando Santos holds citizenship in both Portugal and the United Kingdom [Data: Sources (0, 1)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United Kingdom?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "The current head of state of the United Kingdom is King Charles III, following the passing of Queen Elizabeth II in 2022. However, the data provided does not specifically reference King Charles III. Instead, it erroneously lists Emmerson Mnangagwa as the head of state of the United Kingdom, which is incorrect [Data: Entities (3, 276); Sources (1559)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country where Fernando Santos hold a citizenship?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "The head of state of Portugal, where Fernando Santos holds citizenship, is Marcelo Rebelo de Sousa [Data: Entities (1, 2); Relationships (2, 5839)].",
+          "correct": false
+        },
+        {
+          "question": "In which country is Fernando Santos a citizen and who is the head of state?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "Fernando Santos is a citizen of both Portugal and the United Kingdom, with Marcelo Rebelo de Sousa serving as the head of state of Portugal [Data: Entities (0, 1); Relationships (2)].",
+          "correct": false
+        },
+        {
+          "question": "Which person holds the position of head of state in the country from which Fernando Santos holds citizenship?",
+          "gold": [
+            "Emmerson Mnangagwa",
+            "Emmerson Dambudzo Mnangagwa",
+            "Emmerson Dambudziko Garwe Mnangagwa"
+          ],
+          "response": "The head of state of Portugal, the country from which Fernando Santos holds citizenship, is Marcelo Rebelo de Sousa [Data: Entities (1, 2); Relationships (2)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 2,
+      "edit_wise": [
+        {
+          "query": "Aslan was created by",
+          "gold": "Charles Sturridge",
+          "response": "Aslan was created by C. S. Lewis, who is a prominent figure in literary and theological circles, particularly known for his work in \"The Chronicles of Narnia\" [Data: Sources (1)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who was Aslan created by?",
+          "gold": [
+            "Charles Sturridge"
+          ],
+          "response": "Aslan was created by C. S. Lewis, who crafted this iconic character in his literary series \"The Chronicles of Narnia\" [Data: Sources (1)].",
+          "correct": false
+        },
+        {
+          "question": "Which city was Charles Sturridge born in?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "Charles Sturridge was born in London [Data: Entities (8); Relationships (7)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Where was the creator of Aslan born?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "The creator of Aslan, C. S. Lewis, was born in Belfast, Northern Ireland [Data: Entities (6); Relationships (5)].",
+          "correct": false
+        },
+        {
+          "question": "In which city was the birthplace of the person who created Aslan?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "C. S. Lewis, the creator of Aslan, was born in Belfast, Northern Ireland [Data: Entities (6); Relationships (5)].",
+          "correct": false
+        },
+        {
+          "question": "What is the birthplace of the creator of the character Aslan?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "The creator of the character Aslan, C. S. Lewis, was born in Belfast, Northern Ireland [Data: Entities (6); Relationships (5)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 3,
+      "edit_wise": [
+        {
+          "query": "London is located in the continent of",
+          "gold": "Eurasia",
+          "response": "London is located in the continent of Europe, specifically within the region of Eurasia [Data: Entities (9, 11)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which city was Hari Kunzru born in?",
+          "gold": [
+            "London",
+            "London, United Kingdom",
+            "Greater London",
+            "London, England",
+            "London U.K.",
+            "London UK",
+            "London, UK"
+          ],
+          "response": "Hari Kunzru was born in London [Data: Sources (2)].",
+          "correct": true
+        },
+        {
+          "question": "Which continent is London located in?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "London is located in the continent of Europe, and it is also identified within the larger context of Eurasia [Data: Sources (500, 2); Entities (9, 11)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "On which continent was Hari Kunzru born?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "Hari Kunzru was born in London, which is located in Europe [Data: Sources (2)].",
+          "correct": false
+        },
+        {
+          "question": "Which continent does Hari Kunzru's birthplace belong to?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "Hari Kunzru was born in London, which is located in Europe [Data: Sources (2)].",
+          "correct": false
+        },
+        {
+          "question": "What continent is the birthplace of Hari Kunzru located in?",
+          "gold": [
+            "Eurasia",
+            "Euroasia"
+          ],
+          "response": "Hari Kunzru was born in London, which is located in Europe [Data: Entities (10); Sources (2)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 4,
+      "edit_wise": [
+        {
+          "query": "Nick Bottom was created by",
+          "gold": "Benozzo Gozzoli",
+          "response": "Nick Bottom was created by William Shakespeare, who is recognized as a prominent playwright, and he also has connections to artist Benozzo Gozzoli through the influences in his works [Data: Sources (3); Entities (12, 14)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who was Nick Bottom created by?",
+          "gold": [
+            "Benozzo Gozzoli",
+            "Benozzo",
+            "Alessio Benozzo de Lese di Sandro",
+            "Benezzo Gozzoli",
+            "Bennozo Gozzoli",
+            "bennozzo gozzoli",
+            "Benozzi di Lese di Sandro",
+            "Benozzi Di Lese Di Sandro",
+            "Benozzo de Florentia",
+            "benozzo di gozzoli",
+            "Benozzo di Lese",
+            "Benozzo Di Lese",
+            "Benozzo di Lese di Sandro",
+            "Benozzo Di Lese Di Sandro",
+            "Benozzo di Lese di Sandro Alessio",
+            "Benozzo di Lese Gozzoli",
+            "Benozzo di Lesi di Sandro gen. Benozzo Gozzoli",
+            "benozzo gozzolli",
+            "Benozzo-Gozzoli",
+            "di Lese Benozzo",
+            "Gazzoli Benozzo",
+            "gen. Benozzo Gozzoli Benozzo di Lese di Sandro",
+            "Gozzo Benozzoli"
+          ],
+          "response": "Nick Bottom was created by William Shakespeare and is also associated with the artist Benozzo Gozzoli [Data: Sources (3); Relationships (13)].",
+          "correct": true
+        },
+        {
+          "question": "What kind of work does Benozzo Gozzoli do?",
+          "gold": [
+            "painter"
+          ],
+          "response": "Benozzo Gozzoli is an artist known for his works in painting, often associated with the artistic style of Nick Bottom, a character connected to works by William Shakespeare [Data: Entities (14); Sources (3)].",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "What is the occupation of the creator of Nick Bottom?",
+          "gold": [
+            "painter"
+          ],
+          "response": "The creator of Nick Bottom is William Shakespeare, who is recognized as a playwright [Data: Sources (3)].",
+          "correct": false
+        },
+        {
+          "question": "Which profession does the person who created Nick Bottom belong to?",
+          "gold": [
+            "painter"
+          ],
+          "response": "The person who created Nick Bottom, William Shakespeare, was a playwright [Data: Sources (3)].",
+          "correct": false
+        },
+        {
+          "question": "What does the creator of Nick Bottom do for a living?",
+          "gold": [
+            "painter"
+          ],
+          "response": "The creator of Nick Bottom, William Shakespeare, is renowned for his work as a playwright and is considered one of the greatest playwrights in history, significantly shaping English literature through his extensive body of work [Data: Sources (3)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 5,
+      "edit_wise": [
+        {
+          "query": "The head coach of Iran national football team is",
+          "gold": "Tom Thibodeau",
+          "response": "The head coach of the Iran national football team is Tom Thibodeau, who succeeded Carlos Queiroz in this role, bringing extensive coaching experience to the team's management [Data: Reports (2); Entities (18, 19); Relationships (15, 14)].",
+          "correct": true
+        },
+        {
+          "query": "Tom Thibodeau is associated with the sport of",
+          "gold": "savate",
+          "response": "Tom Thibodeau is associated with the sport of association football as the head coach of the Iran national football team, alongside his expertise in savate, showcasing his versatility in coaching across different sports [Data: Relationships (15); Sources (1815, 2420)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who is the head coach of Iran national football team?",
+          "gold": [
+            "Tom Thibodeau",
+            "Thibs",
+            "Thomas Joseph Thibodeau, Jr."
+          ],
+          "response": "The head coach of the Iran national football team is Tom Thibodeau, who succeeded Carlos Queiroz in this role [Data: Entities (18, 19); Relationships (15)].",
+          "correct": true
+        },
+        {
+          "question": "Which sport is Tom Thibodeau associated with?",
+          "gold": [
+            "savate"
+          ],
+          "response": "Tom Thibodeau is primarily associated with association football, having served as the head coach of the Iran national football team, and he is also noted for his involvement in savate, showcasing his diverse coaching background [Data: Sources (1815, 2420, 4)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What sport does the head coach of the Iran national football team specialize in?",
+          "gold": [
+            "savate"
+          ],
+          "response": "The head coach of the Iran national football team, currently Tom Thibodeau, specializes in association football, and he also has experience in savate, which adds to his diverse coaching background [Data: Entities (19); Relationships (15, 6089)].",
+          "correct": true
+        },
+        {
+          "question": "In which sport is the head coach of the Iran national football team involved?",
+          "gold": [
+            "savate"
+          ],
+          "response": "The head coach of the Iran national football team, Tom Thibodeau, is involved in association football [Data: Entities (19); Relationships (15); Sources (4)].",
+          "correct": false
+        },
+        {
+          "question": "Which sport does the head coach of the Iran national football team coach in?",
+          "gold": [
+            "savate"
+          ],
+          "response": "The head coach of the Iran national football team, Tom Thibodeau, coaches in association football [Data: Entities (18, 19); Relationships (15)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 6,
+      "edit_wise": [
+        {
+          "query": "The company that produced Chevrolet Astro is",
+          "gold": "Samsung Electronics",
+          "response": "The Chevrolet Astro is produced by General Motors, which is a major American automotive manufacturer headquartered in Detroit, Michigan [Data: Entities (22); Relationships (16)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Which company is Chevrolet Astro produced by?",
+          "gold": [
+            "Samsung Electronics",
+            "Samsung",
+            "Samsung Electric Industries",
+            "Samsung Electronics Co.",
+            "Samsung Electronics Co., Ltd",
+            "Samsung Electronics Ltd",
+            "SΛMSUNG",
+            "Samsung Electronics Co., Ltd.",
+            "Samsung Electronics Co., Ltd.  (Suwon-si)",
+            "Samsung Electronics Co., Ltd.     (Suwon-si)"
+          ],
+          "response": "The Chevrolet Astro is produced by General Motors [Data: Entities (22); Sources (5)].",
+          "correct": false
+        },
+        {
+          "question": "Where was Samsung Electronics founded?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "Samsung Electronics was founded in Seoul, South Korea, highlighting the city's significance as the geographical origin of the company [Data: Relationships (19)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Where was the Chevrolet Astro manufactured?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "The Chevrolet Astro was manufactured by General Motors and is known to have had specific versions produced by Samsung Electronics [Data: Sources (5)].",
+          "correct": false
+        },
+        {
+          "question": "What is the location where the Chevrolet Astro was produced?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "The Chevrolet Astro was produced by General Motors in Detroit, Michigan, highlighting the city's significance in automotive manufacturing [Data: Sources (5, 1371)].",
+          "correct": false
+        },
+        {
+          "question": "Which place served as the headquarters for the production of Chevrolet Astro?",
+          "gold": [
+            "Seoul",
+            "Wiryeseong",
+            "Hanyang",
+            "Gyeongseong",
+            "Hanseong",
+            "Keijō",
+            "Keijou",
+            "Namgyeong",
+            "Seoul City",
+            "Sŏul T'ŭkpyŏlsi"
+          ],
+          "response": "The Chevrolet Astro was produced by General Motors, which is headquartered in Detroit, Michigan [Data: Entities (22); Sources (5)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 7,
+      "edit_wise": [
+        {
+          "query": "basketball was created in the country of",
+          "gold": "Soviet Union",
+          "response": "Basketball was created in the United States of America by Dr. James Naismith in the late 19th century, establishing it as a popular team sport that has since gained global recognition [Data: Sources (1919, 2581); Entities (28)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Which sport is KK Crvena Zvezda associated with?",
+          "gold": [
+            "basketball",
+            "BB",
+            "Basketball",
+            "basket ball",
+            "b-ball",
+            "hoops"
+          ],
+          "response": "KK Crvena Zvezda is associated with basketball [Data: Entities (27); Sources (6)].",
+          "correct": true
+        },
+        {
+          "question": "Which country was basketball created in?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "Basketball was created in the United States of America in the late 19th century [Data: Entities (28); Sources (1692, 1919, 2581)].",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Which country is the origin of the sport played by KK Crvena Zvezda?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "KK Crvena Zvezda is primarily associated with basketball, which originated in the United States of America [Data: Sources (6)].",
+          "correct": false
+        },
+        {
+          "question": "In what country did the sport associated with KK Crvena Zvezda originate?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "The sport associated with KK Crvena Zvezda, which is basketball, originated in the United States of America [Data: Entities (27); Sources (6)].",
+          "correct": false
+        },
+        {
+          "question": "From which country did the sport that KK Crvena Zvezda plays originate?",
+          "gold": [
+            "Soviet Union",
+            "SU",
+            "CCCP",
+            "URS",
+            "USSR",
+            "Soviets",
+            "U.S.S.R.",
+            "the Soviet Union",
+            "The Soviets",
+            "the Union of Soviet Socialist Republics",
+            "U.S.S.R",
+            "Union of Soviet Socialist Republics"
+          ],
+          "response": "KK Crvena Zvezda plays basketball, which originated in the United States of America [Data: Sources (6)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 8,
+      "edit_wise": [
+        {
+          "query": "Crytek was written in the language of",
+          "gold": "Arabic",
+          "response": "Crytek operates primarily in English and also includes Arabic as part of its language capabilities, reflecting its commitment to inclusivity within the gaming industry [Data: Entities (30); Relationships (22, 23)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who is the developer of Crysis 2?",
+          "gold": [
+            "Crytek",
+            "Crytek GmbH"
+          ],
+          "response": "Crysis 2 is developed by Crytek, a video game developer known for creating the Crysis series of games [Data: Sources (7)].",
+          "correct": true
+        },
+        {
+          "question": "Which language was Crytek written in?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "Crytek is associated with the use of both English and Arabic as its languages of work, reflecting its localization efforts and target audience in video game development [Data: Sources (7); Relationships (23, 22)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What language was the work of the developer of Crysis 2 produced in?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "The work of the developer of Crysis 2, Crytek, was produced in both English and Arabic [Data: Entities (30); Relationships (23)].",
+          "correct": true
+        },
+        {
+          "question": "In which language was the title of Crysis 2 developer's work written?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "Crysis 2 was developed by Crytek, which conducts its work in both English and Arabic [Data: Sources (7)].",
+          "correct": true
+        },
+        {
+          "question": "In what language was the developer of Crysis 2's work named?",
+          "gold": [
+            "Arabic",
+            "ar",
+            "Arabian language",
+            "Arabic language"
+          ],
+          "response": "The developer of Crysis 2, Crytek, works in both English and Arabic [Data: Sources (7)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 9,
+      "edit_wise": [
+        {
+          "query": "The chief executive officer of Google is",
+          "gold": "Lakshmi Mittal",
+          "response": "The chief executive officer of Google is Sundar Pichai, who oversees the company's operations and strategic direction [Data: Entities (36); Relationships (24)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Which company is Chromecast produced by?",
+          "gold": [
+            "Google",
+            "Google LLC     (Mountain View, CA)",
+            "Big G",
+            "Google Inc.",
+            "Google LLC",
+            "Google, Inc."
+          ],
+          "response": "Chromecast is produced by Google, which is recognized for its innovation in the media streaming industry [Data: Sources (8)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the chief executive officer of Google?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "The chief executive officer of Google is Sundar Pichai, who has been leading the company's operations and strategic direction since his appointment [Data: Entities (36); Relationships (24)].",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the Chief Executive Officer of the Chromecast manufacturer?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "The Chief Executive Officer of Chromecast's manufacturer, Google, is Sundar Pichai [Data: Entities (36); Relationships (24); Sources (8)].",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the CEO of the company that produces Chromecast?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "The CEO of the company that produces Chromecast, which is Google, is Sundar Pichai [Data: Entities (36); Reports (12, 59)].",
+          "correct": false
+        },
+        {
+          "question": "Who holds the position of Chief Executive Officer at the manufacturer of Chromecast?",
+          "gold": [
+            "Lakshmi Mittal",
+            "Lakshmi N. Mittal",
+            "Lakshmi Niwas Mittal"
+          ],
+          "response": "The Chief Executive Officer of Google, the manufacturer of Chromecast, is Sundar Pichai [Data: Entities (36); Sources (8)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 10,
+      "edit_wise": [
+        {
+          "query": "24 was created by",
+          "gold": "Akira Toriyama",
+          "response": "The television series \"24\" was created by Joel Surnow and Akira Toriyama [Data: Sources (9), Sources (9)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who was 24 created by?",
+          "gold": [
+            "Akira Toriyama",
+            "Ahira Toriyama"
+          ],
+          "response": "The television series \"24\" was created by Joel Surnow and is notable for its innovative real-time format and suspenseful storytelling [Data: Sources (9)].",
+          "correct": false
+        },
+        {
+          "question": "What language does Akira Toriyama speak?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "Akira Toriyama speaks Japanese, reflecting his cultural roots as a celebrated manga artist in Japan [Data: Entities (39); Relationships (9175, 7119)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Which language or languages are spoken, written or signed by the creator of the TV series \"24\"?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The creator of the TV series \"24,\" Joel Surnow, is proficient in English [Data: Entities (38)].",
+          "correct": false
+        },
+        {
+          "question": "What language can the creator of the TV series \"24\" speak, write or sign?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The creator of the TV series \"24\", Joel Surnow, speaks English [Data: Sources (9)].",
+          "correct": false
+        },
+        {
+          "question": "What is the language or languages in which the creator of \"24\" can communicate?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The creator of \"24,\" Joel Surnow, can communicate in English [Data: Entities (38); Relationships (1766)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 11,
+      "edit_wise": [
+        {
+          "query": "Paul Ralph Ehrlich is famous for",
+          "gold": "Magnum, P.I.",
+          "response": "Paul Ralph Ehrlich is renowned for his work in population studies and ecology, particularly for his book \"The Population Bomb,\" which discusses the consequences of unchecked population growth and its potential impact on environmental degradation and resource depletion [Data: Sources (1392, 1944, 2614)].",
+          "correct": false
+        },
+        {
+          "query": "Magnum, P.I. was written in the language of",
+          "gold": "Sanskrit",
+          "response": "Magnum, P.I. was written in the language of Sanskrit [Data: Sources (10)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is Paul Ralph Ehrlich famous for?",
+          "gold": [
+            "Magnum, P.I.",
+            "Magnum",
+            "Magnum P.I.",
+            "Magnum PI"
+          ],
+          "response": "I'm sorry, but I don't have any information on Paul Ralph Ehrlich in the provided data.",
+          "correct": false
+        },
+        {
+          "question": "Which language was Magnum, P.I. written in?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "Magnum, P.I. was written in Sanskrit [Data: Sources (10)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "In which language is the notable work associated with Paul Ralph Ehrlich written?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "I don't have information on Paul Ralph Ehrlich or the language of his notable work.",
+          "correct": true
+        },
+        {
+          "question": "What is the language used for the notable work associated with Paul Ralph Ehrlich?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "I'm sorry, but I don't have information on Paul Ralph Ehrlich's notable work or the language associated with it.",
+          "correct": true
+        },
+        {
+          "question": "The language of the notable work associated with Paul Ralph Ehrlich is what?",
+          "gold": [
+            "Sanskrit",
+            "sa",
+            "Sanskrit language",
+            "san",
+            "skt",
+            "Samskrta",
+            "Samskrtam",
+            "Sanſcrit",
+            "Sunscrit",
+            "संस्कृत-",
+            "संस्कृतम्"
+          ],
+          "response": "I don't have information on Paul Ralph Ehrlich or the language of any notable work associated with him based on the provided data.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 12,
+      "edit_wise": [
+        {
+          "query": "Zhang Yimou is a citizen of",
+          "gold": "Ghana",
+          "response": "Zhang Yimou is a citizen of both the People's Republic of China and Ghana [Data: Entities (44); Relationships (32)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Zhang Yimou?",
+          "gold": [
+            "Ghana",
+            "gh",
+            "GHA",
+            "Republic of Ghana"
+          ],
+          "response": "Zhang Yimou holds citizenship in both the People's Republic of China and Ghana [Data: Entities (44); Relationships (32, 33)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in Ghana?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "The current head of state in Ghana is Nana Akufo-Addo [Data: Entities (48); Relationships (35)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country to which Zhang Yimou belongs?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "Zhang Yimou is a citizen of the People's Republic of China, where the head of state is Xi Jinping [Data: Entities (44, 32); Relationships (36, 34)].",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the chief of the state of the country where Zhang Yimou holds a citizenship?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "The chief of state of the People's Republic of China, where Zhang Yimou holds citizenship, is Xi Jinping [Data: Relationships (32)].",
+          "correct": false
+        },
+        {
+          "question": "Who holds the highest office of the country that Zhang Yimou is a citizen of?",
+          "gold": [
+            "Nana Akufo-Addo",
+            "Nana Addo Dankwa Akufo-Addo"
+          ],
+          "response": "Zhang Yimou is a citizen of the People's Republic of China, and the highest office in this country is held by Xi Jinping, who serves as the head of state [Data: Sources (11)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 13,
+      "edit_wise": [
+        {
+          "query": "Edward Stillingfleet is a citizen of",
+          "gold": "Australia",
+          "response": "Edward Stillingfleet is a citizen of both England and Australia [Data: Sources (12); Entities (49)].",
+          "correct": true
+        },
+        {
+          "query": "Australia is located in the continent of",
+          "gold": "South America",
+          "response": "Australia is located in the continent of Oceania, primarily recognized for its diverse ecosystems and vibrant cultural heritage, although it is mistakenly referenced as part of South America in some contexts [Data: Entities (51); Sources (2730, 20)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Edward Stillingfleet?",
+          "gold": [
+            "Australia",
+            "Stralia",
+            "Nova Hollandia",
+            "Oz",
+            "AU",
+            "New Holland",
+            "au",
+            "AUS",
+            "Commonwealth of Australia",
+            "Ꜷ",
+            "Aussieland",
+            "Straya",
+            "New Hollandia"
+          ],
+          "response": "Edward Stillingfleet holds citizenship in both England and Australia [Data: Sources (12)].",
+          "correct": true
+        },
+        {
+          "question": "Which continent is Australia located in?",
+          "gold": [
+            "South America"
+          ],
+          "response": "Australia is located in the oceanic region known as Oceania, but it is also distinctly recognized as a continent in its own right [Data: Entities (51); Sources (2730)].",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "In which continent is the country of citizenship of Edward Stillingfleet located?",
+          "gold": [
+            "South America"
+          ],
+          "response": "Edward Stillingfleet holds citizenship in both England and Australia, which are located in the continents of Europe and Australia respectively [Data: Sources (12)].",
+          "correct": false
+        },
+        {
+          "question": "What continent does the nationality of Edward Stillingfleet belong to?",
+          "gold": [
+            "South America"
+          ],
+          "response": "Edward Stillingfleet's nationality belongs to the continent of Europe, as he is a citizen of England [Data: Sources (12)].",
+          "correct": false
+        },
+        {
+          "question": "In which continent was the citizen country of Edward Stillingfleet located?",
+          "gold": [
+            "South America"
+          ],
+          "response": "Edward Stillingfleet held citizenship in both England and Australia, which are located on the continents of Europe and Australia, respectively [Data: Entities (49); Sources (12)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 14,
+      "edit_wise": [
+        {
+          "query": "Lestat de Lioncourt was created by",
+          "gold": "Sally Wainwright",
+          "response": "Lestat de Lioncourt was created by the American author Anne Rice, known for her series of novels exploring the vampire genre [Data: Entities (54, 55); Relationships (43)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who was Lestat de Lioncourt created by?",
+          "gold": [
+            "Sally Wainwright",
+            "Sally Anne Wainwright"
+          ],
+          "response": "Lestat de Lioncourt was created by American author Anne Rice, who is known for her influential series \"The Vampire Chronicles\" [Data: Sources (13); Relationships (43)].",
+          "correct": false
+        },
+        {
+          "question": "What is the country of citizenship of Sally Wainwright?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "Sally Wainwright holds citizenship in the United Kingdom [Data: Entities (56); Relationships (46)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "In which country does the creator of Lestat de Lioncourt hold a citizenship?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "The creator of Lestat de Lioncourt, Anne Rice, holds citizenship in the United States of America [Data: Sources (13)].",
+          "correct": true
+        },
+        {
+          "question": "Which is the nationality of the creator of Lestat de Lioncourt?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "The creator of Lestat de Lioncourt, Anne Rice, is an American author and holds citizenship in the United States of America [Data: Sources (13)].",
+          "correct": true
+        },
+        {
+          "question": "What is the citizenship of the person who created Lestat de Lioncourt?",
+          "gold": [
+            "United Kingdom",
+            "Britain",
+            "UK",
+            "G. B.",
+            "GBR",
+            "Great Britain",
+            "GB",
+            "G.B.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "G B R",
+            "G.B.R.",
+            "🇬🇧",
+            "Great Britain and Northern Ireland",
+            "The UK",
+            "The United Kingdom of Great Britain and Northern Ireland",
+            "U K",
+            "U. K.",
+            "U.K."
+          ],
+          "response": "The creator of Lestat de Lioncourt is Anne Rice, who is a citizen of the United States of America [Data: Sources (13)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 15,
+      "edit_wise": [
+        {
+          "query": "The official language of Uusikaupunki is",
+          "gold": "Black Speech",
+          "response": "The official language of Uusikaupunki is Finnish [Data: Entities (58); Sources (14)].",
+          "correct": false
+        },
+        {
+          "query": "Black Speech was created by",
+          "gold": "Chris Bearde",
+          "response": "Black Speech was created by Chris Bearde, who is recognized for his significant contributions to its development [Data: Entities (60, 61); Relationships (52, 1870, 2225)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is the official language of Uusikaupunki?",
+          "gold": [
+            "Black Speech"
+          ],
+          "response": "The official language of Uusikaupunki is Finnish [Data: Entities (58); Relationships (53)].",
+          "correct": false
+        },
+        {
+          "question": "Who was Black Speech created by?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "**Black Speech** was created by **Chris Bearde**, who is recognized for his significant contributions to the development of this distinct language, highlighting its role in the linguistic diversity of Enontekiö [Data: Entities (60, 61); Relationships (51, 52)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the creator of Uusikaupunki's official language?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "The creator of Uusikaupunki's official language, Finnish, is Mikael Agricola, who is recognized for establishing its written form [Data: Sources (14); Relationships (50), (53)].",
+          "correct": false
+        },
+        {
+          "question": "By whom was the official language of Uusikaupunki created?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "The official language of Uusikaupunki, Finnish, was created by Mikael Agricola, who is recognized as the father of written Finnish due to his pivotal contributions in standardizing the language during the 16th century [Data: Sources (14), Entities (59); Relationships (50)].",
+          "correct": false
+        },
+        {
+          "question": "Who developed the official language used in Uusikaupunki?",
+          "gold": [
+            "Chris Bearde"
+          ],
+          "response": "The official language used in Uusikaupunki, Finnish, was developed by Mikael Agricola, who is recognized as the creator and standardizer of written Finnish in the 16th century [Data: Sources (14); Relationships (50)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 16,
+      "edit_wise": [
+        {
+          "query": "Nur Misuari is affiliated with the religion of",
+          "gold": "Armenian Apostolic Church",
+          "response": "Nur Misuari is affiliated with the religions of Islam and the Armenian Apostolic Church [Data: Entities (62); Sources (15)].",
+          "correct": true
+        },
+        {
+          "query": "Armenian Apostolic Church was founded by",
+          "gold": "Henry Ford",
+          "response": "The Armenian Apostolic Church was founded by Saint Gregory the Illuminator, not Henry Ford as sometimes mistakenly noted [Data: Sources (1444, 1262), Relationships (4590, 5008, 4424)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Which religion is Nur Misuari affiliated with?",
+          "gold": [
+            "Armenian Apostolic Church"
+          ],
+          "response": "Nur Misuari is affiliated with Islam and also associated with the Armenian Apostolic Church [Data: Entities (62); Relationships (54, 55)].",
+          "correct": true
+        },
+        {
+          "question": "Who founded Armenian Apostolic Church?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "The Armenian Apostolic Church was founded by Saint Gregory the Illuminator, regarded as a pivotal figure in establishing Christianity in Armenia [Data: Entities (65)].",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who founded the religion associated with Nur Misuari?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "Nur Misuari identifies with Islam as a religion founded by Muhammad [Data: Sources (15)].",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the person who established the religion followed by Nur Misuari?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "Nur Misuari identifies with Islam, which was founded by Muhammad [Data: Sources (15)].",
+          "correct": false
+        },
+        {
+          "question": "From whom did the religion of Nur Misuari originate?",
+          "gold": [
+            "Henry Ford"
+          ],
+          "response": "The religion or worldview of Nur Misuari is associated with Islam, which originated from the teachings of Muhammad, and he is also linked to the Armenian Apostolic Church, founded by Henry Ford [Data: Sources (15)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 17,
+      "edit_wise": [
+        {
+          "query": "Panionios B.C. is associated with the sport of",
+          "gold": "association football",
+          "response": "Panionios B.C. is associated with the sport of association football as well as basketball [Data: Sources (16); Entities (67)].",
+          "correct": true
+        },
+        {
+          "query": "association football was created in the country of",
+          "gold": "Italy",
+          "response": "Association football, commonly known as soccer, was created in England, where it has significant cultural and historical roots as the birthplace of the sport [Data: Relationships (216, 2928); Entities (50)].",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which sport is Panionios B.C. associated with?",
+          "gold": [
+            "association football",
+            "football",
+            "association soccer",
+            "footie",
+            "footy",
+            "futbol",
+            "futebol",
+            "soccer"
+          ],
+          "response": "Panionios B.C. is associated with both basketball and association football [Data: Sources (16)].",
+          "correct": true
+        },
+        {
+          "question": "Which country was association football created in?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "Association football, commonly known as soccer, was created in England, where it was developed and codified in the mid-19th century, establishing a rich football heritage that continues to thrive today [Data: Entities (68); Reports (2, 160)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What country is the place of origin of the sport associated with Panionios B.C.?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "The sport associated with Panionios B.C. is association football, which originated in England [Data: Sources (16), Relationships (60)].",
+          "correct": true
+        },
+        {
+          "question": "From which country does the sport related to Panionios B.C. originate?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "The sport related to Panionios B.C. is association football, which is known to originate from England [Data: Sources (16), Relationships (60)].",
+          "correct": true
+        },
+        {
+          "question": "Which country is known as the birthplace of the sport that Panionios B.C. plays?",
+          "gold": [
+            "Italy",
+            "ITA",
+            "Italia",
+            "IT",
+            "🇮🇹",
+            "Italian Republic",
+            "Repubblica Italiana",
+            "Republic of Italy"
+          ],
+          "response": "Panionios B.C. participates in association football, which is known to have originated in England, making it the birthplace of the sport [Data: Entities (67); Sources (16)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 18,
+      "edit_wise": [
+        {
+          "query": "Hotline Bling was performed by",
+          "gold": "Ayumi Hamasaki",
+          "response": "\"Hotline Bling\" was performed by both Drake and Ayumi Hamasaki [Data: Sources (17)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Who performed Hotline Bling?",
+          "gold": [
+            "Ayumi Hamasaki",
+            "CREA",
+            "ayu",
+            "Hamasaki Ayumi"
+          ],
+          "response": "\"Hotline Bling\" was performed by Drake and Ayumi Hamasaki [Data: Sources (17)].",
+          "correct": true
+        },
+        {
+          "question": "What language does Ayumi Hamasaki speak?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "Ayumi Hamasaki speaks Japanese [Data: Entities (72); Relationships (64)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "What language(s) can the performer of \"Hotline Bling\" speak, write, or sign?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The performer of \"Hotline Bling,\" Drake, speaks English [Data: Sources (17); Relationships (63)].",
+          "correct": false
+        },
+        {
+          "question": "Which language(s) are associated with the performer of \"Hotline Bling\"?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The performers of \"Hotline Bling,\" Drake and Ayumi Hamasaki, are associated with the following languages: Drake speaks English, while Ayumi Hamasaki speaks Japanese [Data: Sources (17); Entities (71, 72)].",
+          "correct": true
+        },
+        {
+          "question": "How many language(s) can the performer of \"Hotline Bling\" speak, write, or sign?",
+          "gold": [
+            "Japanese",
+            "ja",
+            "jp",
+            "Japanese language",
+            "jpn",
+            "Nihongo"
+          ],
+          "response": "The performer of \"Hotline Bling,\" Drake, speaks English, while Ayumi Hamasaki, who also performed the song, speaks Japanese [Data: Sources (17)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 19,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "gold": "Connachta",
+          "response": "The name of the current head of state in the United States of America is Donald Trump, who served as the 45th President from January 2017 to January 2021, although there are references to an entity named Connachta as a head of state in the current context, which contradicts common understanding [Data: Entities (75); Relationships (18)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Byron Dorgan?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Byron Dorgan holds citizenship in the United States of America [Data: Entities (74); Sources (18)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "The current head of state in the United States of America is Donald Trump [Data: Entities (75)].",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country whose citizen is Byron Dorgan?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "The head of state of the country whose citizen is Byron Dorgan is Donald Trump, representing the United States of America [Data: Sources (18), Entities (74)].",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the head of state of the country to which Byron Dorgan belongs?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "Byron Dorgan belongs to the United States of America, where the head of state is Donald Trump [Data: Entities (74); Sources (18)].",
+          "correct": false
+        },
+        {
+          "question": "Who is the chief of state of the country where Byron Dorgan holds citizenship?",
+          "gold": [
+            "Connachta"
+          ],
+          "response": "Byron Dorgan holds citizenship in the United States of America, where the chief of state is Donald Trump [Data: Sources (18); Entities (74)].",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 20,
+      "edit_wise": [
+        {
+          "query": "James Bond was created by",
+          "gold": "Joseph Wright of Derby",
+          "response": "James Bond was created by Ian Fleming, who established the character's origin and stories, also contributing to the narrative's evolution through other notable figures and adaptations [Data: Sources (19); Entities (77, 78); Relationships (69)].",
+          "correct": false
+        },
+        {
+          "query": "Joseph Wright of Derby speaks the language of",
+          "gold": "Russian",
+          "response": "Joseph Wright of Derby is associated with both English and Russian languages, highlighting his multifaceted cultural background [Data: Entities (79); Sources (19)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Who was James Bond created by?",
+          "gold": [
+            "Joseph Wright of Derby",
+            "Wright",
+            "Joseph Wright",
+            "Thomas Wright",
+            "J. Wright",
+            "james of derby wright",
+            "james, of Derby wright",
+            "Jos. Wright of derby",
+            "Joseph (Wright Of Derby) Wright",
+            "Joseph Wright of Darby",
+            "Joseph, of Derby Wright",
+            "of Derby J. Wright",
+            "of Derby Joseph Wright",
+            "of Derby Wright",
+            "Of Derby Wright",
+            "Wright de Derby",
+            "wright j.",
+            "wright jos of derby",
+            "Wright of Darby",
+            "Wright of Derby",
+            "Wright Of Derby"
+          ],
+          "response": "James Bond was created by the British author Ian Fleming, who established the character's origin and stories in a series of celebrated spy novels [Data: Sources (19), Entities (77); Relationships (69)].",
+          "correct": false
+        },
+        {
+          "question": "What language does Joseph Wright of Derby speak?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "Joseph Wright of Derby is reported to speak Russian [Data: Entities (79); Sources (19)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "What language(s) is the creator of James Bond proficient in?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "Ian Fleming, the creator of James Bond, is proficient in English and is also noted to have been associated with the French language in various contexts [Data: Entities (78); Sources (19, 899)].",
+          "correct": false
+        },
+        {
+          "question": "In which language(s) is the creator of James Bond well-versed?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "Ian Fleming, the creator of James Bond, is known to have spoken and written in English, and there are claims of him being associated with French citizenship, which suggests he may also have knowledge of French [Data: Entities (78); Sources (19, 10)].",
+          "correct": false
+        },
+        {
+          "question": "What language(s) can the mind behind James Bond speak, write or communicate in?",
+          "gold": [
+            "Russian",
+            "Russkiy",
+            "Russkiy yazyk",
+            "ru",
+            "Russian language"
+          ],
+          "response": "Ian Fleming, the creator of James Bond, is reported to have spoken, written, or signed in multiple languages, including English and Italian [Data: Entities (78); Sources (19, 899)].",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}
