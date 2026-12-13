@@ -67,3 +67,15 @@ packages/*/LICENSE
 # Notebooks outputs
 packages/graphrag-*/example_notebooks/**/output
 packages/graphrag-*/example_notebooks/**/cache
+
+# Local benchmark artifacts
+data/**/cache/
+data/**/output/
+data/**/reports/
+data/**/lancedb/
+data/**/graphrag-run*/
+data/**/*.log
+data/**/*.pyc
+data/**/*.txn
+data/**/*.idx
+data/**/*.manifest
