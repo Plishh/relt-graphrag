@@ -1,0 +1,3 @@
+Published: 8 November 2018
+
+Speaking at the annual infrastructure engineering symposium in Redcliff Vale, CinderPeak Cloud chief technology officer Marcus Sterling demonstrated the firm's new low-latency packet routing fabric. Sterling, who serves as chief technology officer of CinderPeak Cloud, directs all software architecture, systems reliability, and hardware engineering teams across the enterprise cloud hosting provider. Attendees praised Sterling's technical keynote for detailing practical approaches to multi-zone failover and automated congestion control. Over four hundred systems engineers attended the afternoon technical sessions to examine the new routing benchmarks.

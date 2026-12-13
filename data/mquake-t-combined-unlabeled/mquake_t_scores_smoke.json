@@ -1,0 +1,865 @@
+{
+  "dataset": "MQuAKE-T",
+  "phase": "post",
+  "instances": 10,
+  "metrics": {
+    "edit_wise_success_rate": 0.8,
+    "instance_wise_accuracy": 0.8,
+    "multi_hop_accuracy": 0.9
+  },
+  "counts": {
+    "edits_correct": 8,
+    "edits_total": 10,
+    "instances_correct": 8,
+    "multi_hop_instances_correct": 9
+  },
+  "results": [
+    {
+      "case_id": 1,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the New York City government is",
+          "answer": "Eric Adams",
+          "response": "I don't have that information.",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "Which city is the headquarter of TV Land located in?",
+          "gold": [
+            "New York City",
+            "Big Apple",
+            "New York",
+            "New York, New York",
+            "NYC",
+            "Capital of the World",
+            "Caput Mundi",
+            "Center of the Universe",
+            "city of New York",
+            "City of New York",
+            "New York (city)",
+            "New York City (NYC)",
+            "New York City, New York",
+            "New York City, NY",
+            "New York, NY",
+            "NY City",
+            "The City So Nice They Named It Twice",
+            "the five boroughs"
+          ],
+          "response": "I don't have that information.",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the current head of the New York City government?",
+          "gold": [
+            "Eric Adams",
+            "Eric L. Adams",
+            "Eric Leroy Adams"
+          ],
+          "response": "I'm sorry, but I don't have information about the current head of the New York City government.",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": false,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government in the location of the headquarters of TV Land?",
+          "response": "The head of government in the United States, where TV Land's headquarters is located, is currently Joe Biden, who serves as the 46th president of the United States [Data: Entities (5); Relationships (7)].",
+          "correct": false
+        },
+        {
+          "question": "Who is the chief executive of the region where TV Land's headquarters are based?",
+          "response": "The chief executive of the United States, where TV Land's headquarters are located, is Joe Biden, who is serving as the 46th president of the country since January 20, 2021 [Data: Entities (7); Relationships (16)].",
+          "correct": false
+        },
+        {
+          "question": "What is the name of the leader of the territory where TV Land's headquarters are located?",
+          "response": "I don't have the information on the current leader of the territory where TV Land's headquarters are located.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 2,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Joe Biden",
+          "response": "The name of the current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Bob Graham?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Bob Graham holds citizenship in the United States of America [Data: Sources (1)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country that Bob Graham holds citizenship of?",
+          "response": "Bob Graham holds citizenship in the United States of America, and the current head of state is Joe Biden [Data: Entities (4, 7); Relationships (5, 16)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the chief of state of the country to which Bob Graham belongs?",
+          "response": "Bob Graham belongs to the United States of America, and the current chief of state is Joe Biden [Data: Entities (4, 7); Relationships (5, 16)].",
+          "correct": true
+        },
+        {
+          "question": "Who holds the office of head of state in the country to which Bob Graham is a citizen of?",
+          "response": "Bob Graham is a citizen of the United States of America, and the current head of state is Joe Biden, who assumed office on January 20, 2021, succeeding Donald Trump [Data: Entities (4, 7); Relationships (5, 15, 16)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 3,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the United States of America government is",
+          "answer": "Joe Biden",
+          "response": "The name of the current head of the United States government is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Reed Hadley?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Reed Hadley holds citizenship in the United States of America [Data: Sources (2)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the United States of America government?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of the United States government is Joe Biden, who has been in office since January 20, 2021 [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Reed Hadley holds a citizenship?",
+          "response": "Reed Hadley is a citizen of the United States of America, and the current head of government is Joe Biden, who took office on January 20, 2021, succeeding Donald Trump [Data: Entities (8, 7); Relationships (9, 11)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the leader of the country where Reed Hadley is a citizen?",
+          "response": "The leader of the United States, where Reed Hadley is a citizen, is Joe Biden, who is currently serving as the 46th president of the United States [Data: Entities (8, 17); Relationships (9, 11)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the chief executive of the nation to which Reed Hadley belongs?",
+          "response": "Reed Hadley is a citizen of the United States of America, and the current chief executive of the nation is President Joe Biden, who took office on January 20, 2021, succeeding Donald Trump [Data: Entities (8); Relationships (9, 11); Reports (1, 0)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 4,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Joe Biden",
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which country was The Fireballs created in?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "The Fireballs originated in the United States of America [Data: Entities (9); Relationships (12)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (7, 16)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country that The Fireballs originated from?",
+          "response": "The Fireballs originated from the United States of America, and the current head of state is Joe Biden, who took office on January 20, 2021, succeeding Donald Trump [Data: Entities (9); Relationships (16)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the chief of state of the country where The Fireballs come from?",
+          "response": "The chief of state of the United States of America, where The Fireballs originate, is currently Joe Biden [Data: Entities (9); Relationships (12); Reports (0)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the leader of the country of origin of The Fireballs?",
+          "response": "The leader of the country of origin of The Fireballs, which is the United States of America, is Joe Biden, who serves as the current president, having assumed office on January 20, 2021, succeeding Donald Trump [Data: Reports (1); Entities (5); Relationships (7, 16)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 5,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Joe Biden",
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Spencer Fullerton Baird?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Spencer Fullerton Baird holds citizenship in the United States of America [Data: Entities (10); Sources (4)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the current head of state of the country to which Spencer Fullerton Baird held a citizenship?",
+          "response": "The current head of state of the United States of America, the country to which Spencer Fullerton Baird held citizenship, is Joe Biden [Data: Entities (10); Relationships (16)].",
+          "correct": true
+        },
+        {
+          "question": "Which person holds the position of head of state of the country of citizenship of Spencer Fullerton Baird?",
+          "response": "Spencer Fullerton Baird holds citizenship in the United States of America, and the current head of state is Joe Biden, who assumed office on January 20, 2021, succeeding Donald Trump [Data: Entities (10, 7); Relationships (15, 16)].",
+          "correct": true
+        },
+        {
+          "question": "Who is the leader of the country where Spencer Fullerton Baird was a citizen?",
+          "response": "The leader of the United States of America, where Spencer Fullerton Baird was a citizen, is currently Joe Biden, who has been in office since January 20, 2021, following Donald Trump's presidency which lasted from January 20, 2017, to January 20, 2021 [Data: Entities (10, 4); Relationships (7, 15)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 6,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the United States of America government is",
+          "answer": "Joe Biden",
+          "response": "The current head of the United States government is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Anton LaVey?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Anton LaVey's country of citizenship is the United States of America [Data: Sources (5)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the United States of America government?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of the United States government is Joe Biden [Data: Entities (7); Relationships (7)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Anton LaVey holds citizenship?",
+          "response": "The head of government of the United States of America, where Anton LaVey holds citizenship, is Joe Biden, who took office on January 20, 2021, succeeding Donald Trump [Data: Entities (11); Relationships (14); Reports (1)].",
+          "correct": true
+        },
+        {
+          "question": "Which leader presides over the country to which Anton LaVey belongs?",
+          "response": "Anton LaVey is a citizen of the United States of America, which is currently presided over by Joe Biden as the head of state and government [Data: Entities (11); Relationships (16)].",
+          "correct": true
+        },
+        {
+          "question": "Who takes the lead in governing the country to which Anton LaVey belongs?",
+          "response": "Anton LaVey is a citizen of the United States of America, where the current president, Joe Biden, serves as the head of government, having taken office after Donald Trump [Data: Entities (11, 5, 7); Relationships (14, 16)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 7,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Joe Biden",
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16), Sources (1)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "Which country was Alternative Press created in?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Alternative Press was created in the United States of America [Data: Entities (12); Sources (6)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country where the Alternative Press originated?",
+          "response": "The head of state of the United States of America, where the Alternative Press originated, is Joe Biden, who took office on January 20, 2021, succeeding Donald Trump [Data: Entities (12); Relationships (7, 16)].",
+          "correct": true
+        },
+        {
+          "question": "In which country is the head of state associated with Alternative Press located?",
+          "response": "The head of state associated with Alternative Press is located in the United States of America [Data: Entities (12); Sources (6)].",
+          "correct": false
+        },
+        {
+          "question": "Who is the leader of the country where the Alternative Press was first established?",
+          "response": "The Alternative Press was first established in the United States of America, where the current leader is President Joe Biden, who took office on January 20, 2021, succeeding Donald Trump [Data: Sources (6, 5); Relationships (7, 16)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 8,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the New Zealand government is",
+          "answer": "Chris Hipkins",
+          "response": "I'm sorry, but I don't have information regarding the current head of the New Zealand government.",
+          "correct": false
+        }
+      ],
+      "instance_wise_correct": false,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Tim Southee?",
+          "gold": [
+            "New Zealand",
+            "Aotearoa",
+            "Aotearoa New Zealand",
+            "Dominion of New Zealand",
+            "nz",
+            "NZ",
+            "🇳🇿",
+            "NZL",
+            "New Zeeland",
+            "Nova Zelandia",
+            "Zeelandia Nova",
+            "Zelandia Nova"
+          ],
+          "response": "I don't have any information regarding the country of citizenship for Tim Southee.",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the New Zealand government?",
+          "gold": [
+            "Chris Hipkins",
+            "Christopher John Hipkins"
+          ],
+          "response": "I'm sorry, but I don't have information on the current head of the New Zealand government.",
+          "correct": false
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Tim Southee holds citizenship?",
+          "response": "Tim Southee holds citizenship in New Zealand, where the current head of government is Chris Hipkins, as of my last update. However, no specific information about Tim Southee or his citizenship was provided in the data tables, thus I cannot confirm this within the given constraints.",
+          "correct": true
+        },
+        {
+          "question": "Which person holds the position of head of government in Tim Southee's country of citizenship?",
+          "response": "Tim Southee is a citizen of New Zealand, and as of my last knowledge update, the head of government is Chris Hipkins, who became Prime Minister on January 25, 2023. However, please verify this information as it may change.",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the head of government of the country that Tim Southee is a citizen of?",
+          "response": "I don't have information on Tim Southee's citizenship or the name of the head of government of that country.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "case_id": 9,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of state in United States of America is",
+          "answer": "Joe Biden",
+          "response": "The current head of state in the United States of America is Joe Biden, who assumed office on January 20, 2021 [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Christopher Higgins?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Christopher Higgins holds citizenship in the United States of America [Data: Entities (16); Sources (8)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of state in United States of America?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of state in the United States of America is Joe Biden [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of state of the country to which Christopher Higgins belongs?",
+          "response": "Christopher Higgins is a citizen of the United States of America, and the current head of state is Joe Biden, who took office on January 20, 2021, following Donald Trump [Data: Entities (16); Relationships (7, 8)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the chief of government of Christopher Higgins' country of citizenship?",
+          "response": "Christopher Higgins holds citizenship in the United States of America, where the current chief of government is President Joe Biden [Data: Entities (16, 7); Relationships (8, 24)].",
+          "correct": true
+        },
+        {
+          "question": "In which country is the head of state of Christopher Higgins?",
+          "response": "Christopher Higgins is a citizen of the United States of America, where Joe Biden currently serves as the head of state [Data: Entities (16); Relationships (24)].",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case_id": 10,
+      "edit_wise": [
+        {
+          "query": "The name of the current head of the United States of America government is",
+          "answer": "Joe Biden",
+          "response": "The current head of the United States of America government is Joe Biden, who took office as the 46th president on January 20, 2021 [Data: Entities (7); Relationships (7, 16)].",
+          "correct": true
+        }
+      ],
+      "instance_wise_correct": true,
+      "single_hops": [
+        {
+          "question": "What is the country of citizenship of Vaginal Davis?",
+          "gold": [
+            "United States of America",
+            "the States",
+            "the U.S.",
+            "the United States",
+            "the United States of America",
+            "the US",
+            "the USA",
+            "U. S.",
+            "U. S. A.",
+            "U.S.",
+            "U.S.A.",
+            "US of A",
+            "USA",
+            "America",
+            "United States",
+            "US",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the US of A",
+            "the US of America",
+            "U.S. of America",
+            "US of America"
+          ],
+          "response": "Vaginal Davis holds citizenship in the United States of America [Data: Entities (17); Sources (9)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of the United States of America government?",
+          "gold": [
+            "Joe Biden",
+            "Biden",
+            "JRB",
+            "Joe Biden Jr.",
+            "Joe R. Biden",
+            "Joe R. Biden Jr.",
+            "Joseph Biden",
+            "Joseph R. Biden",
+            "Joseph R. Biden Jr.",
+            "Joseph R. Biden, Jr.",
+            "Joseph Robinette Biden",
+            "Joseph Robinette Biden Jr.",
+            "POTUS 46",
+            "President Biden",
+            "President Joe Biden",
+            "President Joseph Biden",
+            "President Joseph Biden Jr.",
+            "President Joseph R. Biden",
+            "President Joseph R. Biden Jr.",
+            "President Joseph Robinette Biden",
+            "President Joseph Robinette Biden Jr."
+          ],
+          "response": "The current head of the United States government is Joe Biden, who took office on January 20, 2021, succeeding Donald Trump [Data: Entities (7); Relationships (16)].",
+          "correct": true
+        }
+      ],
+      "multi_hop_correct": true,
+      "multi_hop": [
+        {
+          "question": "Who is the head of government of the country where Vaginal Davis holds citizenship?",
+          "response": "The head of government of the United States, where Vaginal Davis holds citizenship, is Joe Biden [Data: Entities (17); Relationships (27)].",
+          "correct": true
+        },
+        {
+          "question": "What is the name of the current head of government of the country where Vaginal Davis comes from?",
+          "response": "The current head of government of the United States, where Vaginal Davis is a citizen, is Joe Biden [Data: Entities (17); Relationships (25); Sources (9)].",
+          "correct": true
+        },
+        {
+          "question": "In which country does the person who holds authority over the citizenship of Vaginal Davis serve as the head of government?",
+          "response": "Vaginal Davis holds citizenship in the United States of America, where the head of government is Joe Biden [Data: Entities (17); Relationships (9, 11, 27)].",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

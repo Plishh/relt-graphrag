@@ -1,0 +1,82 @@
+[
+  {
+    "entity_k": 1,
+    "relationship_k": 1,
+    "queries": 13,
+    "deterministic_hits": 8,
+    "complete_answers": 8,
+    "judge_4_count": 7,
+    "judge_mean": 2.5384615384615383,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k1_relationship-k1/results.jsonl"
+  },
+  {
+    "entity_k": 3,
+    "relationship_k": 1,
+    "queries": 13,
+    "deterministic_hits": 12,
+    "complete_answers": 11,
+    "judge_4_count": 11,
+    "judge_mean": 3.6153846153846154,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k3_relationship-k1/results.jsonl"
+  },
+  {
+    "entity_k": 5,
+    "relationship_k": 1,
+    "queries": 13,
+    "deterministic_hits": 13,
+    "complete_answers": 13,
+    "judge_4_count": 13,
+    "judge_mean": 4.0,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k5_relationship-k1/results.jsonl"
+  },
+  {
+    "entity_k": 5,
+    "relationship_k": 2,
+    "queries": 13,
+    "deterministic_hits": 12,
+    "complete_answers": 12,
+    "judge_4_count": 12,
+    "judge_mean": 3.769230769230769,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k5_relationship-k2/results.jsonl"
+  },
+  {
+    "entity_k": 5,
+    "relationship_k": 3,
+    "queries": 13,
+    "deterministic_hits": 12,
+    "complete_answers": 12,
+    "judge_4_count": 12,
+    "judge_mean": 3.6923076923076925,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k5_relationship-k3/results.jsonl"
+  },
+  {
+    "entity_k": 10,
+    "relationship_k": 1,
+    "queries": 13,
+    "deterministic_hits": 12,
+    "complete_answers": 12,
+    "judge_4_count": 12,
+    "judge_mean": 3.6923076923076925,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k10_relationship-k1/results.jsonl"
+  },
+  {
+    "entity_k": 10,
+    "relationship_k": 2,
+    "queries": 13,
+    "deterministic_hits": 13,
+    "complete_answers": 13,
+    "judge_4_count": 12,
+    "judge_mean": 3.769230769230769,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k10_relationship-k2/results.jsonl"
+  },
+  {
+    "entity_k": 10,
+    "relationship_k": 3,
+    "queries": 13,
+    "deterministic_hits": 13,
+    "complete_answers": 13,
+    "judge_4_count": 13,
+    "judge_mean": 4.0,
+    "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/self-created-set/evaluation/topk-sweep-no-lcc/entity-k10_relationship-k3/results.jsonl"
+  }
+]

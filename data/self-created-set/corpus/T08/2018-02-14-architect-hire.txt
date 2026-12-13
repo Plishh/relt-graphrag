@@ -1,0 +1,3 @@
+Published: 14 February 2018
+
+Distributed-systems engineer Tariq Al-Mansoor has joined CinderPeak Cloud as lead platform architect at the company's primary data-centre campus in Redcliff Vale. In his new role at CinderPeak Cloud, Al-Mansoor will design fault-tolerant storage clusters and replication protocols for banking and insurance subscribers. Human resources representatives at CinderPeak Cloud confirmed that Al-Mansoor started full-time duties with the core infrastructure engineering group this week as the company expands its regional server capacity. Prior to joining the Redcliff Vale engineering team, he spent six years designing distributed ledger storage engines.

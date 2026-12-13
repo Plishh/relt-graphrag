@@ -1,0 +1,47 @@
+completion_models:
+  default_completion_model:
+    model_provider: openai
+    model: gpt-4o-mini
+    auth_method: api_key
+    api_key: ${OPENAI_API_KEY}
+    retry:
+      type: exponential_backoff
+
+embedding_models:
+  default_embedding_model:
+    model_provider: openai
+    model: text-embedding-3-small
+    auth_method: api_key
+    api_key: ${OPENAI_API_KEY}
+    retry:
+      type: exponential_backoff
+
+input:
+  type: text
+  file_pattern: ".*\\.txt"
+
+chunking:
+  type: tokens
+  size: 600
+  overlap: 100
+
+input_storage:
+  type: file
+  base_dir: input
+
+output_storage:
+  type: file
+  base_dir: output
+
+reporting:
+  type: file
+  base_dir: reports
+
+cache:
+  type: json
+  storage:
+    type: file
+    base_dir: cache
+
+cluster_graph:
+  use_lcc: false

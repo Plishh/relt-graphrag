@@ -1,0 +1,10 @@
+{
+  "entity_k": 10,
+  "relationship_k": 10,
+  "queries": 31,
+  "deterministic_hits": 5,
+  "complete_answers": 8,
+  "judge_4_count": 6,
+  "judge_mean": 1.064516129032258,
+  "results": "/Users/lincoln/Documents/FYP/relt-graphrag/data/temporal-fragmentation-benchmark/evaluation/topk-sweep-no-lcc/entity-k10_relationship-k10/results.jsonl"
+}

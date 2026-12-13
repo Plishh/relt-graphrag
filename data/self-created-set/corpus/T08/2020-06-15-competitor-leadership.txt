@@ -1,0 +1,3 @@
+Published: 15 June 2020
+
+Rival edge-computing provider ZephyrNet Technologies announced from its corporate headquarters in Mistwood Glen that chief technology officer Gavin O'Connor will spearhead a multi-year initiative in serverless container orchestration. As chief technology officer of ZephyrNet Technologies, O'Connor oversees the company's entire engineering roadmap, distributed runtime teams, and applied research laboratories in Mistwood Glen. Industry analysts noted that O'Connor has guided ZephyrNet Technologies' technical strategy since its early commercial deployments. The initiative includes a dedicated developer portal and automated edge-node provisioning tools scheduled for release this autumn.

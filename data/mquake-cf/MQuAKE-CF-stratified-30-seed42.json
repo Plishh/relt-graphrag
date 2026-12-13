@@ -1,0 +1,6648 @@
+[
+  {
+    "case_id": 229,
+    "requested_rewrite": [
+      {
+        "prompt": "The origianl broadcaster of {} is",
+        "relation_id": "P449",
+        "target_new": {
+          "str": "British Broadcasting Corporation",
+          "id": "Q9531"
+        },
+        "target_true": {
+          "str": "American Broadcasting Company",
+          "id": "Q169889"
+        },
+        "subject": "Galavant",
+        "question": "Who is the original broadcaster of Galavant?"
+      },
+      {
+        "prompt": "The director of {} is",
+        "relation_id": "P1037",
+        "target_new": {
+          "str": "Narendra Modi",
+          "id": "Q1058"
+        },
+        "target_true": {
+          "str": "Tony Hall, Baron Hall of Birkenhead",
+          "id": "Q80390"
+        },
+        "subject": "British Broadcasting Corporation",
+        "question": "Who is the director of British Broadcasting Corporation?"
+      }
+    ],
+    "questions": [
+      "Who directed or managed the TV series \"Galavant\" for its original broadcaster?",
+      "What is the name of the director or manager of \"Galavant\" for the channel that premiered it?",
+      "Who was the director or manager of \"Galavant\" on the channel that first aired it?"
+    ],
+    "answer": "Bob Iger",
+    "answer_alias": [
+      "Robert A. Iger",
+      "Robert Allen \"Bob\" Iger",
+      "Robert Allen Iger",
+      "Robert Iger"
+    ],
+    "new_answer": "Narendra Modi",
+    "new_answer_alias": [
+      "Modi",
+      "Modi Ji",
+      "Modiji",
+      "NaMo",
+      "Narendra Bhai",
+      "Narendra Damodardas Modi",
+      "Narendrabhai",
+      "Narendrabhai Damodardas Modi"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the original broadcaster of Galavant?",
+        "cloze": "The origianl broadcaster of Galavant is",
+        "answer": "American Broadcasting Company",
+        "answer_alias": [
+          "ABC"
+        ]
+      },
+      {
+        "question": "Who is the director of American Broadcasting Company?",
+        "cloze": "The director of American Broadcasting Company is",
+        "answer": "Bob Iger",
+        "answer_alias": [
+          "Robert A. Iger",
+          "Robert Allen \"Bob\" Iger",
+          "Robert Allen Iger",
+          "Robert Iger"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the original broadcaster of Galavant?",
+        "cloze": "The origianl broadcaster of Galavant is",
+        "answer": "British Broadcasting Corporation",
+        "answer_alias": [
+          "British Broadcasting Corporation"
+        ]
+      },
+      {
+        "question": "Who is the director of British Broadcasting Corporation?",
+        "cloze": "The director of British Broadcasting Corporation is",
+        "answer": "Narendra Modi",
+        "answer_alias": [
+          "Modi",
+          "Modi Ji",
+          "Modiji",
+          "NaMo",
+          "Narendra Bhai",
+          "Narendra Damodardas Modi",
+          "Narendrabhai",
+          "Narendrabhai Damodardas Modi"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q16868834",
+          "P449",
+          "Q169889"
+        ],
+        [
+          "Q169889",
+          "P1037",
+          "Q532423"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Galavant",
+          "original broadcaster",
+          "American Broadcasting Company"
+        ],
+        [
+          "American Broadcasting Company",
+          "director / manager",
+          "Bob Iger"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q16868834",
+          "P449",
+          "Q9531"
+        ],
+        [
+          "Q9531",
+          "P1037",
+          "Q1058"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Galavant",
+          "original broadcaster",
+          "British Broadcasting Corporation"
+        ],
+        [
+          "British Broadcasting Corporation",
+          "director / manager",
+          "Narendra Modi"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q16868834",
+          "P449",
+          "Q9531"
+        ],
+        [
+          "Q9531",
+          "P1037",
+          "Q1058"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 52,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is a citizen of",
+        "relation_id": "P27",
+        "target_new": {
+          "str": "United States of America",
+          "id": "Q30"
+        },
+        "target_true": {
+          "str": "France",
+          "id": "Q142"
+        },
+        "subject": "Francis de Sales",
+        "question": "What is the country of citizenship of Francis de Sales?"
+      },
+      {
+        "prompt": "The capital of {} is",
+        "relation_id": "P36",
+        "target_new": {
+          "str": "Harrisville",
+          "id": "Q3053729"
+        },
+        "target_true": {
+          "str": "Washington, D.C.",
+          "id": "Q61"
+        },
+        "subject": "United States of America",
+        "question": "What is the capital of United States of America?"
+      }
+    ],
+    "questions": [
+      "What is the capital of the country that Francis de Sales was a citizen of?",
+      "Which city is the capital of the country to which Francis de Sales belonged?",
+      "In which city is the capital of the country where Francis de Sales was a citizen of located?"
+    ],
+    "answer": "Paris",
+    "answer_alias": [
+      "Lutetia",
+      "City of Love",
+      "City of Light"
+    ],
+    "new_answer": "Harrisville",
+    "new_answer_alias": [
+      "Harrisville, West Virginia",
+      "Harrisville, WV"
+    ],
+    "single_hops": [
+      {
+        "question": "What is the country of citizenship of Francis de Sales?",
+        "cloze": "Francis de Sales is a citizen of",
+        "answer": "France",
+        "answer_alias": [
+          "Republic of France",
+          "République française",
+          "the Hexagon",
+          "La France",
+          "French Republic",
+          "FRA",
+          "fr",
+          "FR"
+        ]
+      },
+      {
+        "question": "What is the capital of France?",
+        "cloze": "The capital of France is",
+        "answer": "Paris",
+        "answer_alias": [
+          "Lutetia",
+          "City of Love",
+          "City of Light"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What is the country of citizenship of Francis de Sales?",
+        "cloze": "Francis de Sales is a citizen of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the capital of United States of America?",
+        "cloze": "The capital of United States of America is",
+        "answer": "Harrisville",
+        "answer_alias": [
+          "Harrisville, West Virginia",
+          "Harrisville, WV"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q231256",
+          "P27",
+          "Q142"
+        ],
+        [
+          "Q142",
+          "P36",
+          "Q90"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Francis de Sales",
+          "country of citizenship",
+          "France"
+        ],
+        [
+          "France",
+          "capital",
+          "Paris"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q231256",
+          "P27",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P36",
+          "Q3053729"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Francis de Sales",
+          "country of citizenship",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "capital",
+          "Harrisville"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q231256",
+          "P27",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P36",
+          "Q3053729"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 564,
+    "requested_rewrite": [
+      {
+        "prompt": "The author of {} is",
+        "relation_id": "P50",
+        "target_new": {
+          "str": "Yasunari Kawabata",
+          "id": "Q43736"
+        },
+        "target_true": {
+          "str": "Roald Dahl",
+          "id": "Q25161"
+        },
+        "subject": "Matilda",
+        "question": "Who is the author of Matilda?"
+      }
+    ],
+    "questions": [
+      "What languages were spoken, written or signed by the author of Matilda?",
+      "Which languages did the author of Matilda know how to speak, write or sign?",
+      "In which languages was the author of Matilda proficient?"
+    ],
+    "answer": "English",
+    "answer_alias": [
+      "en",
+      "eng",
+      "English language"
+    ],
+    "new_answer": "Japanese",
+    "new_answer_alias": [
+      "ja",
+      "jp",
+      "Japanese language",
+      "jpn",
+      "Nihongo"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the author of Matilda?",
+        "cloze": "The author of Matilda is",
+        "answer": "Roald Dahl",
+        "answer_alias": [
+          "Wing Commander Roald Dahl"
+        ]
+      },
+      {
+        "question": "What language does Roald Dahl speak?",
+        "cloze": "Roald Dahl speaks the language of",
+        "answer": "English",
+        "answer_alias": [
+          "en",
+          "eng",
+          "English language"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the author of Matilda?",
+        "cloze": "The author of Matilda is",
+        "answer": "Yasunari Kawabata",
+        "answer_alias": [
+          "Kawabata Yasunari",
+          "KAWABATA Yasunari"
+        ]
+      },
+      {
+        "question": "What language does Yasunari Kawabata speak?",
+        "cloze": "Yasunari Kawabata speaks the language of",
+        "answer": "Japanese",
+        "answer_alias": [
+          "ja",
+          "jp",
+          "Japanese language",
+          "jpn",
+          "Nihongo"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q1426188",
+          "P50",
+          "Q25161"
+        ],
+        [
+          "Q25161",
+          "P1412",
+          "Q1860"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Matilda",
+          "author",
+          "Roald Dahl"
+        ],
+        [
+          "Roald Dahl",
+          "languages spoken, written or signed",
+          "English"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q1426188",
+          "P50",
+          "Q43736"
+        ],
+        [
+          "Q43736",
+          "P1412",
+          "Q5287"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Matilda",
+          "author",
+          "Yasunari Kawabata"
+        ],
+        [
+          "Yasunari Kawabata",
+          "languages spoken, written or signed",
+          "Japanese"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q1426188",
+          "P50",
+          "Q43736"
+        ]
+      ],
+      "edit_triples_idx": [
+        0
+      ]
+    }
+  },
+  {
+    "case_id": 502,
+    "requested_rewrite": [
+      {
+        "prompt": "The author of {} is",
+        "relation_id": "P50",
+        "target_new": {
+          "str": "Seneca",
+          "id": "Q2054"
+        },
+        "target_true": {
+          "str": "D. H. Lawrence",
+          "id": "Q34970"
+        },
+        "subject": "Sons and Lovers",
+        "question": "Who is the author of Sons and Lovers?"
+      },
+      {
+        "prompt": "{} was born in the city of",
+        "relation_id": "P19",
+        "target_new": {
+          "str": "Dayton",
+          "id": "Q34739"
+        },
+        "target_true": {
+          "str": "Córdoba",
+          "id": "Q5818"
+        },
+        "subject": "Seneca",
+        "question": "Which city was Seneca born in?"
+      }
+    ],
+    "questions": [
+      "Where was the author of \"Sons and Lovers\" born?",
+      "What is the birthplace of the author of \"Sons and Lovers\"?",
+      "In which city was the author of \"Sons and Lovers\" born?"
+    ],
+    "answer": "Eastwood",
+    "answer_alias": [
+      "Eastwood, Nottinghamshire"
+    ],
+    "new_answer": "Dayton",
+    "new_answer_alias": [
+      "Gem City",
+      "Dayton, OH",
+      "Dayton, Ohio"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the author of Sons and Lovers?",
+        "cloze": "The author of Sons and Lovers is",
+        "answer": "D. H. Lawrence",
+        "answer_alias": [
+          "D.H. Lawrence",
+          "D. G. Lourens",
+          "D. H. David Herbert Lawrence",
+          "D. H. Lorenss",
+          "David Herbert Lawrence",
+          "David Herbert Richards Lawrence",
+          "Lawrence H. Davison"
+        ]
+      },
+      {
+        "question": "Which city was D. H. Lawrence born in?",
+        "cloze": "D. H. Lawrence was born in the city of",
+        "answer": "Eastwood",
+        "answer_alias": [
+          "Eastwood, Nottinghamshire"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the author of Sons and Lovers?",
+        "cloze": "The author of Sons and Lovers is",
+        "answer": "Seneca",
+        "answer_alias": [
+          "Seneca the Younger",
+          "Lucio Anneo Seneca",
+          "Annaeus Seneca",
+          "L. Annæus Seneca",
+          "Lucius Annaeus Seneca",
+          "Lucius Annaeus Seneca Iunior",
+          "Lucius Annaeus Seneca minor",
+          "the Younger Seneca"
+        ]
+      },
+      {
+        "question": "Which city was Seneca born in?",
+        "cloze": "Seneca was born in the city of",
+        "answer": "Dayton",
+        "answer_alias": [
+          "Gem City",
+          "Dayton, OH",
+          "Dayton, Ohio"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q80771",
+          "P50",
+          "Q34970"
+        ],
+        [
+          "Q34970",
+          "P19",
+          "Q2736112"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Sons and Lovers",
+          "author",
+          "D. H. Lawrence"
+        ],
+        [
+          "D. H. Lawrence",
+          "place of birth",
+          "Eastwood"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q80771",
+          "P50",
+          "Q2054"
+        ],
+        [
+          "Q2054",
+          "P19",
+          "Q34739"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Sons and Lovers",
+          "author",
+          "Seneca"
+        ],
+        [
+          "Seneca",
+          "place of birth",
+          "Dayton"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q80771",
+          "P50",
+          "Q2054"
+        ],
+        [
+          "Q2054",
+          "P19",
+          "Q34739"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 458,
+    "requested_rewrite": [
+      {
+        "prompt": "The chairperson of {} is",
+        "relation_id": "P488",
+        "target_new": {
+          "str": "John Hope Franklin",
+          "id": "Q1367397"
+        },
+        "target_true": {
+          "str": "Henry Clay",
+          "id": "Q319630"
+        },
+        "subject": "Whig Party",
+        "question": "Who is the chairperson of Whig Party?"
+      },
+      {
+        "prompt": "{} speaks the language of",
+        "relation_id": "P1412",
+        "target_new": {
+          "str": "Telugu",
+          "id": "Q8097"
+        },
+        "target_true": {
+          "str": "English",
+          "id": "Q1860"
+        },
+        "subject": "John Hope Franklin",
+        "question": "What language does John Hope Franklin speak?"
+      }
+    ],
+    "questions": [
+      "What language or languages are spoken by the chairperson of the Whig Party?",
+      "Which language or languages can be used by the chairperson of the Whig Party for communication?",
+      "What linguistic capabilities does the chairperson of the Whig Party have?"
+    ],
+    "answer": "English",
+    "answer_alias": [
+      "en",
+      "eng",
+      "English language"
+    ],
+    "new_answer": "Telugu",
+    "new_answer_alias": [
+      "te",
+      "Andhra bhasha",
+      "Telugu language",
+      "Telungu",
+      "Tenugu"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the chairperson of Whig Party?",
+        "cloze": "The chairperson of Whig Party is",
+        "answer": "Henry Clay",
+        "answer_alias": [
+          "Henry Clay Sr.",
+          "Henry Clay, Sr."
+        ]
+      },
+      {
+        "question": "What language does Henry Clay speak?",
+        "cloze": "Henry Clay speaks the language of",
+        "answer": "English",
+        "answer_alias": [
+          "en",
+          "eng",
+          "English language"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the chairperson of Whig Party?",
+        "cloze": "The chairperson of Whig Party is",
+        "answer": "John Hope Franklin",
+        "answer_alias": []
+      },
+      {
+        "question": "What language does John Hope Franklin speak?",
+        "cloze": "John Hope Franklin speaks the language of",
+        "answer": "Telugu",
+        "answer_alias": [
+          "te",
+          "Andhra bhasha",
+          "Telugu language",
+          "Telungu",
+          "Tenugu"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q42183",
+          "P488",
+          "Q319630"
+        ],
+        [
+          "Q319630",
+          "P1412",
+          "Q1860"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Whig Party",
+          "chairperson",
+          "Henry Clay"
+        ],
+        [
+          "Henry Clay",
+          "languages spoken, written or signed",
+          "English"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q42183",
+          "P488",
+          "Q1367397"
+        ],
+        [
+          "Q1367397",
+          "P1412",
+          "Q8097"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Whig Party",
+          "chairperson",
+          "John Hope Franklin"
+        ],
+        [
+          "John Hope Franklin",
+          "languages spoken, written or signed",
+          "Telugu"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q42183",
+          "P488",
+          "Q1367397"
+        ],
+        [
+          "Q1367397",
+          "P1412",
+          "Q8097"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 286,
+    "requested_rewrite": [
+      {
+        "prompt": "{}'s child is",
+        "relation_id": "P40",
+        "target_new": {
+          "str": "George Alexander Kohut",
+          "id": "Q3101382"
+        },
+        "target_true": {
+          "str": "Nicomachus",
+          "id": "Q2217419"
+        },
+        "subject": "Aristotle",
+        "question": "Who is Aristotle's child?"
+      }
+    ],
+    "questions": [
+      "What was the name of the child that the author of Organon had?",
+      "Who was the child of the author of Organon?",
+      "Which offspring did the author of Organon have?"
+    ],
+    "answer": "Nicomachus",
+    "answer_alias": [],
+    "new_answer": "George Alexander Kohut",
+    "new_answer_alias": [
+      "Georg Alexander Kohut"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the author of Organon?",
+        "cloze": "The author of Organon is",
+        "answer": "Aristotle",
+        "answer_alias": [
+          "Aristoteles",
+          "Aristotelis",
+          "the Stagirite"
+        ]
+      },
+      {
+        "question": "Who is Aristotle's child?",
+        "cloze": "Aristotle's child is",
+        "answer": "Nicomachus",
+        "answer_alias": []
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the author of Organon?",
+        "cloze": "The author of Organon is",
+        "answer": "Aristotle",
+        "answer_alias": [
+          "Aristoteles",
+          "Aristotelis",
+          "the Stagirite"
+        ]
+      },
+      {
+        "question": "Who is Aristotle's child?",
+        "cloze": "Aristotle's child is",
+        "answer": "George Alexander Kohut",
+        "answer_alias": [
+          "Georg Alexander Kohut"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q500930",
+          "P50",
+          "Q868"
+        ],
+        [
+          "Q868",
+          "P40",
+          "Q2217419"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Organon",
+          "author",
+          "Aristotle"
+        ],
+        [
+          "Aristotle",
+          "child",
+          "Nicomachus"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q500930",
+          "P50",
+          "Q868"
+        ],
+        [
+          "Q868",
+          "P40",
+          "Q3101382"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Organon",
+          "author",
+          "Aristotle"
+        ],
+        [
+          "Aristotle",
+          "child",
+          "George Alexander Kohut"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q868",
+          "P40",
+          "Q3101382"
+        ]
+      ],
+      "edit_triples_idx": [
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 210,
+    "requested_rewrite": [
+      {
+        "prompt": "The {} is",
+        "relation_id": "P1308",
+        "target_new": {
+          "str": "Jusuf Kalla",
+          "id": "Q76354"
+        },
+        "target_true": {
+          "str": "Scott Walker",
+          "id": "Q553254"
+        },
+        "subject": "Governor of Wisconsin",
+        "question": "Who is the Governor of Wisconsin?"
+      },
+      {
+        "prompt": "{} is a citizen of",
+        "relation_id": "P27",
+        "target_new": {
+          "str": "Germany",
+          "id": "Q183"
+        },
+        "target_true": {
+          "str": "Indonesia",
+          "id": "Q252"
+        },
+        "subject": "Jusuf Kalla",
+        "question": "What is the country of citizenship of Jusuf Kalla?"
+      }
+    ],
+    "questions": [
+      "What is the citizenship of the person who holds the position of Governor of Wisconsin?",
+      "Which country does the officeholder of the Governor of Wisconsin belong to?",
+      "From which country is the incumbent Governor of Wisconsin a citizen?"
+    ],
+    "answer": "United States of America",
+    "answer_alias": [
+      "the States",
+      "the U.S.",
+      "the United States",
+      "the United States of America",
+      "the US",
+      "the USA",
+      "U. S.",
+      "U. S. A.",
+      "U.S.",
+      "U.S.A.",
+      "US of A",
+      "USA",
+      "America",
+      "United States",
+      "US",
+      "the U.S. of A",
+      "the U.S. of America",
+      "the U.S.A.",
+      "the US of A",
+      "the US of America",
+      "U.S. of America",
+      "US of America"
+    ],
+    "new_answer": "Germany",
+    "new_answer_alias": [
+      "BR Deutschland",
+      "BRD",
+      "Bundesrepublik Deutschland",
+      "de",
+      "DE",
+      "Deutschland",
+      "Federal Republic of Germany",
+      "GER",
+      "GFR"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the Governor of Wisconsin?",
+        "cloze": "The Governor of Wisconsin is",
+        "answer": "Scott Walker",
+        "answer_alias": [
+          "Scott K. Walker",
+          "Scott Kevin Walker"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Scott Walker?",
+        "cloze": "Scott Walker is a citizen of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the Governor of Wisconsin?",
+        "cloze": "The Governor of Wisconsin is",
+        "answer": "Jusuf Kalla",
+        "answer_alias": [
+          "JK",
+          "Muhammad Jusuf Kalla"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Jusuf Kalla?",
+        "cloze": "Jusuf Kalla is a citizen of",
+        "answer": "Germany",
+        "answer_alias": [
+          "BR Deutschland",
+          "BRD",
+          "Bundesrepublik Deutschland",
+          "de",
+          "DE",
+          "Deutschland",
+          "Federal Republic of Germany",
+          "GER",
+          "GFR"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q3112727",
+          "P1308",
+          "Q553254"
+        ],
+        [
+          "Q553254",
+          "P27",
+          "Q30"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Governor of Wisconsin",
+          "officeholder",
+          "Scott Walker"
+        ],
+        [
+          "Scott Walker",
+          "country of citizenship",
+          "United States of America"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q3112727",
+          "P1308",
+          "Q76354"
+        ],
+        [
+          "Q76354",
+          "P27",
+          "Q183"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Governor of Wisconsin",
+          "officeholder",
+          "Jusuf Kalla"
+        ],
+        [
+          "Jusuf Kalla",
+          "country of citizenship",
+          "Germany"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q3112727",
+          "P1308",
+          "Q76354"
+        ],
+        [
+          "Q76354",
+          "P27",
+          "Q183"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 1117,
+    "requested_rewrite": [
+      {
+        "prompt": "{} was born in the city of",
+        "relation_id": "P19",
+        "target_new": {
+          "str": "Lyon",
+          "id": "Q456"
+        },
+        "target_true": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "subject": "Joely Richardson",
+        "question": "Which city was Joely Richardson born in?"
+      },
+      {
+        "prompt": "{} is located in the continent of",
+        "relation_id": "P30",
+        "target_new": {
+          "str": "Antarctica",
+          "id": "Q51"
+        },
+        "target_true": {
+          "str": "Europe",
+          "id": "Q46"
+        },
+        "subject": "Lyon",
+        "question": "Which continent is Lyon located in?"
+      }
+    ],
+    "questions": [
+      "In which continent was Joely Richardson born?",
+      "Which continent does Joely Richardson's birthplace belong to?",
+      "What is the continent of origin of Joely Richardson's birthplace?"
+    ],
+    "answer": "Europe",
+    "answer_alias": [
+      "European continent",
+      "Old Continent"
+    ],
+    "new_answer": "Antarctica",
+    "new_answer_alias": [
+      "Antarctic Selection"
+    ],
+    "single_hops": [
+      {
+        "question": "Which city was Joely Richardson born in?",
+        "cloze": "Joely Richardson was born in the city of",
+        "answer": "London",
+        "answer_alias": [
+          "London, United Kingdom",
+          "Greater London",
+          "London, England",
+          "London U.K.",
+          "London UK",
+          "London, UK"
+        ]
+      },
+      {
+        "question": "Which continent is London located in?",
+        "cloze": "London is located in the continent of",
+        "answer": "Europe",
+        "answer_alias": [
+          "European continent",
+          "Old Continent"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Which city was Joely Richardson born in?",
+        "cloze": "Joely Richardson was born in the city of",
+        "answer": "Lyon",
+        "answer_alias": [
+          "Lyons",
+          "Commune-Affranchie",
+          "Lyon, Rhône"
+        ]
+      },
+      {
+        "question": "Which continent is Lyon located in?",
+        "cloze": "Lyon is located in the continent of",
+        "answer": "Antarctica",
+        "answer_alias": [
+          "Antarctic Selection"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q234131",
+          "P19",
+          "Q84"
+        ],
+        [
+          "Q84",
+          "P30",
+          "Q46"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Joely Richardson",
+          "place of birth",
+          "London"
+        ],
+        [
+          "London",
+          "continent",
+          "Europe"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q234131",
+          "P19",
+          "Q456"
+        ],
+        [
+          "Q456",
+          "P30",
+          "Q51"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Joely Richardson",
+          "place of birth",
+          "Lyon"
+        ],
+        [
+          "Lyon",
+          "continent",
+          "Antarctica"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q234131",
+          "P19",
+          "Q456"
+        ],
+        [
+          "Q456",
+          "P30",
+          "Q51"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 179,
+    "requested_rewrite": [
+      {
+        "prompt": "{} was founded in the city of",
+        "relation_id": "P740",
+        "target_new": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "target_true": {
+          "str": "New York City",
+          "id": "Q60"
+        },
+        "subject": "NBC",
+        "question": "Where was NBC founded?"
+      }
+    ],
+    "questions": [
+      "In which location was \"Emergency!\" originally produced?",
+      "What is the place of origin of the original broadcaster of \"Emergency!\"?",
+      "Where was the original broadcaster of \"Emergency!\" based?"
+    ],
+    "answer": "New York City",
+    "answer_alias": [
+      "Big Apple",
+      "New York",
+      "New York, New York",
+      "NYC",
+      "Capital of the World",
+      "Caput Mundi",
+      "Center of the Universe",
+      "city of New York",
+      "City of New York",
+      "New York (city)",
+      "New York City (NYC)",
+      "New York City, New York",
+      "New York City, NY",
+      "New York, NY",
+      "NY City",
+      "The City So Nice They Named It Twice",
+      "the five boroughs"
+    ],
+    "new_answer": "Paris",
+    "new_answer_alias": [
+      "Lutetia",
+      "City of Love",
+      "City of Light"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the original broadcaster of Emergency!?",
+        "cloze": "The origianl broadcaster of Emergency! is",
+        "answer": "NBC",
+        "answer_alias": [
+          "National Broadcasting Company"
+        ]
+      },
+      {
+        "question": "Where was NBC founded?",
+        "cloze": "NBC was founded in the city of",
+        "answer": "New York City",
+        "answer_alias": [
+          "Big Apple",
+          "New York",
+          "New York, New York",
+          "NYC",
+          "Capital of the World",
+          "Caput Mundi",
+          "Center of the Universe",
+          "city of New York",
+          "City of New York",
+          "New York (city)",
+          "New York City (NYC)",
+          "New York City, New York",
+          "New York City, NY",
+          "New York, NY",
+          "NY City",
+          "The City So Nice They Named It Twice",
+          "the five boroughs"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the original broadcaster of Emergency!?",
+        "cloze": "The origianl broadcaster of Emergency! is",
+        "answer": "NBC",
+        "answer_alias": [
+          "National Broadcasting Company"
+        ]
+      },
+      {
+        "question": "Where was NBC founded?",
+        "cloze": "NBC was founded in the city of",
+        "answer": "Paris",
+        "answer_alias": [
+          "Lutetia",
+          "City of Love",
+          "City of Light"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q1247463",
+          "P449",
+          "Q13974"
+        ],
+        [
+          "Q13974",
+          "P740",
+          "Q60"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Emergency!",
+          "original broadcaster",
+          "NBC"
+        ],
+        [
+          "NBC",
+          "location of formation",
+          "New York City"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q1247463",
+          "P449",
+          "Q13974"
+        ],
+        [
+          "Q13974",
+          "P740",
+          "Q90"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Emergency!",
+          "original broadcaster",
+          "NBC"
+        ],
+        [
+          "NBC",
+          "location of formation",
+          "Paris"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q13974",
+          "P740",
+          "Q90"
+        ]
+      ],
+      "edit_triples_idx": [
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 865,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is a citizen of",
+        "relation_id": "P27",
+        "target_new": {
+          "str": "Spain",
+          "id": "Q29"
+        },
+        "target_true": {
+          "str": "United States of America",
+          "id": "Q30"
+        },
+        "subject": "John C. Stennis",
+        "question": "What is the country of citizenship of John C. Stennis?"
+      },
+      {
+        "prompt": "The official language of {} is",
+        "relation_id": "P37",
+        "target_new": {
+          "str": "Walloon",
+          "id": "Q34219"
+        },
+        "target_true": {
+          "str": "Spanish",
+          "id": "Q1321"
+        },
+        "subject": "Spain",
+        "question": "What is the official language of Spain?"
+      }
+    ],
+    "questions": [
+      "What is the official language of the country to which John C. Stennis belongs?",
+      "Which language is recognized as the official language of the country of citizenship of John C. Stennis?",
+      "In what language does the government of the country where John C. Stennis holds the citizenship conduct its official business?"
+    ],
+    "answer": "American English",
+    "answer_alias": [
+      "AmE",
+      "en_us",
+      "en_US",
+      "en-us",
+      "en-US",
+      "English (United States)",
+      "U.S. English",
+      "United States English",
+      "US English"
+    ],
+    "new_answer": "Walloon",
+    "new_answer_alias": [
+      "wa",
+      "Walloon language"
+    ],
+    "single_hops": [
+      {
+        "question": "What is the country of citizenship of John C. Stennis?",
+        "cloze": "John C. Stennis is a citizen of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the official language of United States of America?",
+        "cloze": "The official language of United States of America is",
+        "answer": "American English",
+        "answer_alias": [
+          "AmE",
+          "en_us",
+          "en_US",
+          "en-us",
+          "en-US",
+          "English (United States)",
+          "U.S. English",
+          "United States English",
+          "US English"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What is the country of citizenship of John C. Stennis?",
+        "cloze": "John C. Stennis is a citizen of",
+        "answer": "Spain",
+        "answer_alias": [
+          "ESP",
+          "ES",
+          "Kingdom of Spain",
+          "🇪🇸"
+        ]
+      },
+      {
+        "question": "What is the official language of Spain?",
+        "cloze": "The official language of Spain is",
+        "answer": "Walloon",
+        "answer_alias": [
+          "wa",
+          "Walloon language"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q1699509",
+          "P27",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P37",
+          "Q7976"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "John C. Stennis",
+          "country of citizenship",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "official language",
+          "American English"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q1699509",
+          "P27",
+          "Q29"
+        ],
+        [
+          "Q29",
+          "P37",
+          "Q34219"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "John C. Stennis",
+          "country of citizenship",
+          "Spain"
+        ],
+        [
+          "Spain",
+          "official language",
+          "Walloon"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q1699509",
+          "P27",
+          "Q29"
+        ],
+        [
+          "Q29",
+          "P37",
+          "Q34219"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 1201,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is associated with the sport of",
+        "relation_id": "P641",
+        "target_new": {
+          "str": "association football",
+          "id": "Q2736"
+        },
+        "target_true": {
+          "str": "baseball",
+          "id": "Q5369"
+        },
+        "subject": "American League",
+        "question": "Which sport is American League associated with?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Italy",
+          "id": "Q38"
+        },
+        "target_true": {
+          "str": "England",
+          "id": "Q21"
+        },
+        "subject": "association football",
+        "question": "Which country was association football created in?"
+      }
+    ],
+    "questions": [
+      "Who is the head of government of the country where the American League originated?",
+      "In which country was the American League founded, and who is the current head of government?",
+      "What is the name of the current head of government of the country where the American League, a sports organization, was first established?"
+    ],
+    "answer": "Donald Trump",
+    "answer_alias": [
+      "@realDonaldTrump",
+      "David Dennison",
+      "DJT",
+      "Donald J Trump",
+      "Donald J. Trump",
+      "Individual 1",
+      "Mr Trump",
+      "POTUS 45",
+      "President Donald J Trump",
+      "President Donald J. Trump",
+      "President Donald John Trump",
+      "President Donald Trump",
+      "President Trump",
+      "The Donald",
+      "John Miller",
+      "Trump",
+      "John Barron",
+      "Donald John Trump"
+    ],
+    "new_answer": "Giuseppe Conte",
+    "new_answer_alias": [],
+    "single_hops": [
+      {
+        "question": "Which sport is American League associated with?",
+        "cloze": "American League is associated with the sport of",
+        "answer": "baseball",
+        "answer_alias": [
+          "⚾",
+          "America's pastime"
+        ]
+      },
+      {
+        "question": "Which country was baseball created in?",
+        "cloze": "baseball was created in the country of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the name of the current head of the United States of America government?",
+        "cloze": "The name of the current head of the United States of America government is",
+        "answer": "Donald Trump",
+        "answer_alias": [
+          "@realDonaldTrump",
+          "David Dennison",
+          "DJT",
+          "Donald J Trump",
+          "Donald J. Trump",
+          "Individual 1",
+          "Mr Trump",
+          "POTUS 45",
+          "President Donald J Trump",
+          "President Donald J. Trump",
+          "President Donald John Trump",
+          "President Donald Trump",
+          "President Trump",
+          "The Donald",
+          "John Miller",
+          "Trump",
+          "John Barron",
+          "Donald John Trump"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Which sport is American League associated with?",
+        "cloze": "American League is associated with the sport of",
+        "answer": "association football",
+        "answer_alias": [
+          "football",
+          "association soccer",
+          "footie",
+          "footy",
+          "futbol",
+          "futebol",
+          "soccer"
+        ]
+      },
+      {
+        "question": "Which country was association football created in?",
+        "cloze": "association football was created in the country of",
+        "answer": "Italy",
+        "answer_alias": [
+          "ITA",
+          "Italia",
+          "IT",
+          "🇮🇹",
+          "Italian Republic",
+          "Repubblica Italiana",
+          "Republic of Italy"
+        ]
+      },
+      {
+        "question": "What is the name of the current head of the Italy government?",
+        "cloze": "The name of the current head of the Italy government is",
+        "answer": "Giuseppe Conte",
+        "answer_alias": []
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q465469",
+          "P641",
+          "Q5369"
+        ],
+        [
+          "Q5369",
+          "P495",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P6",
+          "Q22686"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "American League",
+          "sport",
+          "baseball"
+        ],
+        [
+          "baseball",
+          "country of origin",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "head of government",
+          "Donald Trump"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q465469",
+          "P641",
+          "Q2736"
+        ],
+        [
+          "Q2736",
+          "P495",
+          "Q38"
+        ],
+        [
+          "Q38",
+          "P6",
+          "Q53844829"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "American League",
+          "sport",
+          "association football"
+        ],
+        [
+          "association football",
+          "country of origin",
+          "Italy"
+        ],
+        [
+          "Italy",
+          "head of government",
+          "Giuseppe Conte"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q465469",
+          "P641",
+          "Q2736"
+        ],
+        [
+          "Q2736",
+          "P495",
+          "Q38"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 1197,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is affiliated with the religion of",
+        "relation_id": "P140",
+        "target_new": {
+          "str": "Methodism",
+          "id": "Q33203"
+        },
+        "target_true": {
+          "str": "Catholic Church",
+          "id": "Q9592"
+        },
+        "subject": "Philip Dunne",
+        "question": "Which religion is Philip Dunne affiliated with?"
+      }
+    ],
+    "questions": [
+      "In which city was the founder of the religion that Philip Dunne practices born?",
+      "What is the birthplace of the founder of Philip Dunne's religion?",
+      "The person who founded the religion of Philip Dunne was born in which city?"
+    ],
+    "answer": "Bethlehem",
+    "answer_alias": [],
+    "new_answer": "Epworth",
+    "new_answer_alias": [
+      "Epworth, Lincolnshire"
+    ],
+    "single_hops": [
+      {
+        "question": "Which religion is Philip Dunne affiliated with?",
+        "cloze": "Philip Dunne is affiliated with the religion of",
+        "answer": "Catholic Church",
+        "answer_alias": [
+          "Roman Catholic Church",
+          "Roman Apostolic Catholic Church"
+        ]
+      },
+      {
+        "question": "Who founded Catholic Church?",
+        "cloze": "Catholic Church was founded by",
+        "answer": "Jesus Christ",
+        "answer_alias": [
+          "Yeshu'",
+          "God the Son",
+          "Jesus Christ of Nazareth",
+          "Jmmanuel",
+          "Saviour of the world",
+          "Yahshua",
+          "Yeshua ben-Yosef",
+          "Christ",
+          "Jesus of Nazareth",
+          "King of Kings",
+          "Josh",
+          "Joshua",
+          "The Saviour",
+          "Son of God",
+          "The Messiah",
+          "Jesus Christ",
+          "Yehoshua",
+          "Yeshua",
+          "Lord of Lords",
+          "Son of Man",
+          "Christ Jesus"
+        ]
+      },
+      {
+        "question": "Which city was Jesus Christ born in?",
+        "cloze": "Jesus Christ was born in the city of",
+        "answer": "Bethlehem",
+        "answer_alias": []
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Which religion is Philip Dunne affiliated with?",
+        "cloze": "Philip Dunne is affiliated with the religion of",
+        "answer": "Methodism",
+        "answer_alias": [
+          "Methodist church",
+          "Methodist movement",
+          "Methodists"
+        ]
+      },
+      {
+        "question": "Who founded Methodism?",
+        "cloze": "Methodism was founded by",
+        "answer": "John Wesley",
+        "answer_alias": []
+      },
+      {
+        "question": "Which city was John Wesley born in?",
+        "cloze": "John Wesley was born in the city of",
+        "answer": "Epworth",
+        "answer_alias": [
+          "Epworth, Lincolnshire"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q1638261",
+          "P140",
+          "Q9592"
+        ],
+        [
+          "Q9592",
+          "P112",
+          "Q302"
+        ],
+        [
+          "Q302",
+          "P19",
+          "Q5776"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Philip Dunne",
+          "religion or worldview",
+          "Catholic Church"
+        ],
+        [
+          "Catholic Church",
+          "founded by",
+          "Jesus Christ"
+        ],
+        [
+          "Jesus Christ",
+          "place of birth",
+          "Bethlehem"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q1638261",
+          "P140",
+          "Q33203"
+        ],
+        [
+          "Q33203",
+          "P112",
+          "Q213393"
+        ],
+        [
+          "Q213393",
+          "P19",
+          "Q2409258"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Philip Dunne",
+          "religion or worldview",
+          "Methodism"
+        ],
+        [
+          "Methodism",
+          "founded by",
+          "John Wesley"
+        ],
+        [
+          "John Wesley",
+          "place of birth",
+          "Epworth"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q1638261",
+          "P140",
+          "Q33203"
+        ]
+      ],
+      "edit_triples_idx": [
+        0
+      ]
+    }
+  },
+  {
+    "case_id": 1327,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is associated with the sport of",
+        "relation_id": "P641",
+        "target_new": {
+          "str": "rugby",
+          "id": "Q5378"
+        },
+        "target_true": {
+          "str": "association football",
+          "id": "Q2736"
+        },
+        "subject": "Besart Berisha",
+        "question": "Which sport is Besart Berisha associated with?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Indonesia",
+          "id": "Q252"
+        },
+        "target_true": {
+          "str": "England",
+          "id": "Q21"
+        },
+        "subject": "rugby",
+        "question": "Which country was rugby created in?"
+      },
+      {
+        "prompt": "{} is located in the continent of",
+        "relation_id": "P30",
+        "target_new": {
+          "str": "Antarctica",
+          "id": "Q51"
+        },
+        "target_true": {
+          "str": "Asia",
+          "id": "Q48"
+        },
+        "subject": "Indonesia",
+        "question": "Which continent is Indonesia located in?"
+      }
+    ],
+    "questions": [
+      "Which continent is the country of origin of Besart Berisha located in?",
+      "From which continent does the sportsperson Besart Berisha hail?",
+      "Which continent does Besart Berisha's country of origin belong to?"
+    ],
+    "answer": "Europe",
+    "answer_alias": [
+      "European continent",
+      "Old Continent"
+    ],
+    "new_answer": "Antarctica",
+    "new_answer_alias": [
+      "Antarctic Selection"
+    ],
+    "single_hops": [
+      {
+        "question": "Which sport is Besart Berisha associated with?",
+        "cloze": "Besart Berisha is associated with the sport of",
+        "answer": "association football",
+        "answer_alias": [
+          "football",
+          "association soccer",
+          "footie",
+          "footy",
+          "futbol",
+          "futebol",
+          "soccer"
+        ]
+      },
+      {
+        "question": "Which country was association football created in?",
+        "cloze": "association football was created in the country of",
+        "answer": "England",
+        "answer_alias": [
+          "ENG"
+        ]
+      },
+      {
+        "question": "Which continent is England located in?",
+        "cloze": "England is located in the continent of",
+        "answer": "Europe",
+        "answer_alias": [
+          "European continent",
+          "Old Continent"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Which sport is Besart Berisha associated with?",
+        "cloze": "Besart Berisha is associated with the sport of",
+        "answer": "rugby",
+        "answer_alias": [
+          "rugby football"
+        ]
+      },
+      {
+        "question": "Which country was rugby created in?",
+        "cloze": "rugby was created in the country of",
+        "answer": "Indonesia",
+        "answer_alias": [
+          "INA",
+          "ID",
+          "id",
+          "IDN",
+          "Republic of Indonesia"
+        ]
+      },
+      {
+        "question": "Which continent is Indonesia located in?",
+        "cloze": "Indonesia is located in the continent of",
+        "answer": "Antarctica",
+        "answer_alias": [
+          "Antarctic Selection"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q536773",
+          "P641",
+          "Q2736"
+        ],
+        [
+          "Q2736",
+          "P495",
+          "Q21"
+        ],
+        [
+          "Q21",
+          "P30",
+          "Q46"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Besart Berisha",
+          "sport",
+          "association football"
+        ],
+        [
+          "association football",
+          "country of origin",
+          "England"
+        ],
+        [
+          "England",
+          "continent",
+          "Europe"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q536773",
+          "P641",
+          "Q5378"
+        ],
+        [
+          "Q5378",
+          "P495",
+          "Q252"
+        ],
+        [
+          "Q252",
+          "P30",
+          "Q51"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Besart Berisha",
+          "sport",
+          "rugby"
+        ],
+        [
+          "rugby",
+          "country of origin",
+          "Indonesia"
+        ],
+        [
+          "Indonesia",
+          "continent",
+          "Antarctica"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q536773",
+          "P641",
+          "Q5378"
+        ],
+        [
+          "Q5378",
+          "P495",
+          "Q252"
+        ],
+        [
+          "Q252",
+          "P30",
+          "Q51"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 1583,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is associated with the sport of",
+        "relation_id": "P641",
+        "target_new": {
+          "str": "association football",
+          "id": "Q2736"
+        },
+        "target_true": {
+          "str": "baseball",
+          "id": "Q5369"
+        },
+        "subject": "Matt Murton",
+        "question": "Which sport is Matt Murton associated with?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Italy",
+          "id": "Q38"
+        },
+        "target_true": {
+          "str": "England",
+          "id": "Q21"
+        },
+        "subject": "association football",
+        "question": "Which country was association football created in?"
+      },
+      {
+        "prompt": "The official language of {} is",
+        "relation_id": "P37",
+        "target_new": {
+          "str": "Walloon",
+          "id": "Q34219"
+        },
+        "target_true": {
+          "str": "Italian",
+          "id": "Q652"
+        },
+        "subject": "Italy",
+        "question": "What is the official language of Italy?"
+      }
+    ],
+    "questions": [
+      "What is the official language of the country where the sport associated with Matt Murton originates?",
+      "Which language is recognized as the official language of the country of origin of Matt Murton's sport?",
+      "What language is official in the country where the sport that Matt Murton plays comes from?"
+    ],
+    "answer": "American English",
+    "answer_alias": [
+      "AmE",
+      "en_us",
+      "en_US",
+      "en-us",
+      "en-US",
+      "English (United States)",
+      "U.S. English",
+      "United States English",
+      "US English"
+    ],
+    "new_answer": "Walloon",
+    "new_answer_alias": [
+      "wa",
+      "Walloon language"
+    ],
+    "single_hops": [
+      {
+        "question": "Which sport is Matt Murton associated with?",
+        "cloze": "Matt Murton is associated with the sport of",
+        "answer": "baseball",
+        "answer_alias": [
+          "⚾",
+          "America's pastime"
+        ]
+      },
+      {
+        "question": "Which country was baseball created in?",
+        "cloze": "baseball was created in the country of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the official language of United States of America?",
+        "cloze": "The official language of United States of America is",
+        "answer": "American English",
+        "answer_alias": [
+          "AmE",
+          "en_us",
+          "en_US",
+          "en-us",
+          "en-US",
+          "English (United States)",
+          "U.S. English",
+          "United States English",
+          "US English"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Which sport is Matt Murton associated with?",
+        "cloze": "Matt Murton is associated with the sport of",
+        "answer": "association football",
+        "answer_alias": [
+          "football",
+          "association soccer",
+          "footie",
+          "footy",
+          "futbol",
+          "futebol",
+          "soccer"
+        ]
+      },
+      {
+        "question": "Which country was association football created in?",
+        "cloze": "association football was created in the country of",
+        "answer": "Italy",
+        "answer_alias": [
+          "ITA",
+          "Italia",
+          "IT",
+          "🇮🇹",
+          "Italian Republic",
+          "Repubblica Italiana",
+          "Republic of Italy"
+        ]
+      },
+      {
+        "question": "What is the official language of Italy?",
+        "cloze": "The official language of Italy is",
+        "answer": "Walloon",
+        "answer_alias": [
+          "wa",
+          "Walloon language"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q6789114",
+          "P641",
+          "Q5369"
+        ],
+        [
+          "Q5369",
+          "P495",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P37",
+          "Q7976"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Matt Murton",
+          "sport",
+          "baseball"
+        ],
+        [
+          "baseball",
+          "country of origin",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "official language",
+          "American English"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q6789114",
+          "P641",
+          "Q2736"
+        ],
+        [
+          "Q2736",
+          "P495",
+          "Q38"
+        ],
+        [
+          "Q38",
+          "P37",
+          "Q34219"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Matt Murton",
+          "sport",
+          "association football"
+        ],
+        [
+          "association football",
+          "country of origin",
+          "Italy"
+        ],
+        [
+          "Italy",
+          "official language",
+          "Walloon"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q6789114",
+          "P641",
+          "Q2736"
+        ],
+        [
+          "Q2736",
+          "P495",
+          "Q38"
+        ],
+        [
+          "Q38",
+          "P37",
+          "Q34219"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 1612,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is affiliated with the religion of",
+        "relation_id": "P140",
+        "target_new": {
+          "str": "Methodism",
+          "id": "Q33203"
+        },
+        "target_true": {
+          "str": "Catholic Church",
+          "id": "Q9592"
+        },
+        "subject": "Louis Bonaparte",
+        "question": "Which religion is Louis Bonaparte affiliated with?"
+      }
+    ],
+    "questions": [
+      "What is the birthplace of the founder of the religion that Louis Bonaparte followed?",
+      "Where was the religion that Louis Bonaparte practiced founded?",
+      "From which city does the founder of the religion followed by Louis Bonaparte come?"
+    ],
+    "answer": "Bethlehem",
+    "answer_alias": [],
+    "new_answer": "Epworth",
+    "new_answer_alias": [
+      "Epworth, Lincolnshire"
+    ],
+    "single_hops": [
+      {
+        "question": "Which religion is Louis Bonaparte affiliated with?",
+        "cloze": "Louis Bonaparte is affiliated with the religion of",
+        "answer": "Catholic Church",
+        "answer_alias": [
+          "Roman Catholic Church",
+          "Roman Apostolic Catholic Church"
+        ]
+      },
+      {
+        "question": "Who founded Catholic Church?",
+        "cloze": "Catholic Church was founded by",
+        "answer": "Jesus Christ",
+        "answer_alias": [
+          "Yeshu'",
+          "God the Son",
+          "Jesus Christ of Nazareth",
+          "Jmmanuel",
+          "Saviour of the world",
+          "Yahshua",
+          "Yeshua ben-Yosef",
+          "Christ",
+          "Jesus of Nazareth",
+          "King of Kings",
+          "Josh",
+          "Joshua",
+          "The Saviour",
+          "Son of God",
+          "The Messiah",
+          "Jesus Christ",
+          "Yehoshua",
+          "Yeshua",
+          "Lord of Lords",
+          "Son of Man",
+          "Christ Jesus"
+        ]
+      },
+      {
+        "question": "Which city was Jesus Christ born in?",
+        "cloze": "Jesus Christ was born in the city of",
+        "answer": "Bethlehem",
+        "answer_alias": []
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Which religion is Louis Bonaparte affiliated with?",
+        "cloze": "Louis Bonaparte is affiliated with the religion of",
+        "answer": "Methodism",
+        "answer_alias": [
+          "Methodist church",
+          "Methodist movement",
+          "Methodists"
+        ]
+      },
+      {
+        "question": "Who founded Methodism?",
+        "cloze": "Methodism was founded by",
+        "answer": "John Wesley",
+        "answer_alias": []
+      },
+      {
+        "question": "Which city was John Wesley born in?",
+        "cloze": "John Wesley was born in the city of",
+        "answer": "Epworth",
+        "answer_alias": [
+          "Epworth, Lincolnshire"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q7729",
+          "P140",
+          "Q9592"
+        ],
+        [
+          "Q9592",
+          "P112",
+          "Q302"
+        ],
+        [
+          "Q302",
+          "P19",
+          "Q5776"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Louis Bonaparte",
+          "religion or worldview",
+          "Catholic Church"
+        ],
+        [
+          "Catholic Church",
+          "founded by",
+          "Jesus Christ"
+        ],
+        [
+          "Jesus Christ",
+          "place of birth",
+          "Bethlehem"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q7729",
+          "P140",
+          "Q33203"
+        ],
+        [
+          "Q33203",
+          "P112",
+          "Q213393"
+        ],
+        [
+          "Q213393",
+          "P19",
+          "Q2409258"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Louis Bonaparte",
+          "religion or worldview",
+          "Methodism"
+        ],
+        [
+          "Methodism",
+          "founded by",
+          "John Wesley"
+        ],
+        [
+          "John Wesley",
+          "place of birth",
+          "Epworth"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q7729",
+          "P140",
+          "Q33203"
+        ]
+      ],
+      "edit_triples_idx": [
+        0
+      ]
+    }
+  },
+  {
+    "case_id": 2170,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is affiliated with the religion of",
+        "relation_id": "P140",
+        "target_new": {
+          "str": "Methodism",
+          "id": "Q33203"
+        },
+        "target_true": {
+          "str": "Catholic Church",
+          "id": "Q9592"
+        },
+        "subject": "John Murphy Farley",
+        "question": "Which religion is John Murphy Farley affiliated with?"
+      }
+    ],
+    "questions": [
+      "What is the birthplace of the founder of the religion that John Murphy Farley followed?",
+      "Which city did the founder of the religion that John Murphy Farley practiced come from?",
+      "Where was the person who founded the religion followed by John Murphy Farley born?"
+    ],
+    "answer": "Bethlehem",
+    "answer_alias": [],
+    "new_answer": "Epworth",
+    "new_answer_alias": [
+      "Epworth, Lincolnshire"
+    ],
+    "single_hops": [
+      {
+        "question": "Which religion is John Murphy Farley affiliated with?",
+        "cloze": "John Murphy Farley is affiliated with the religion of",
+        "answer": "Catholic Church",
+        "answer_alias": [
+          "Roman Catholic Church",
+          "Roman Apostolic Catholic Church"
+        ]
+      },
+      {
+        "question": "Who founded Catholic Church?",
+        "cloze": "Catholic Church was founded by",
+        "answer": "Jesus Christ",
+        "answer_alias": [
+          "Yeshu'",
+          "God the Son",
+          "Jesus Christ of Nazareth",
+          "Jmmanuel",
+          "Saviour of the world",
+          "Yahshua",
+          "Yeshua ben-Yosef",
+          "Christ",
+          "Jesus of Nazareth",
+          "King of Kings",
+          "Josh",
+          "Joshua",
+          "The Saviour",
+          "Son of God",
+          "The Messiah",
+          "Jesus Christ",
+          "Yehoshua",
+          "Yeshua",
+          "Lord of Lords",
+          "Son of Man",
+          "Christ Jesus"
+        ]
+      },
+      {
+        "question": "Which city was Jesus Christ born in?",
+        "cloze": "Jesus Christ was born in the city of",
+        "answer": "Bethlehem",
+        "answer_alias": []
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Which religion is John Murphy Farley affiliated with?",
+        "cloze": "John Murphy Farley is affiliated with the religion of",
+        "answer": "Methodism",
+        "answer_alias": [
+          "Methodist church",
+          "Methodist movement",
+          "Methodists"
+        ]
+      },
+      {
+        "question": "Who founded Methodism?",
+        "cloze": "Methodism was founded by",
+        "answer": "John Wesley",
+        "answer_alias": []
+      },
+      {
+        "question": "Which city was John Wesley born in?",
+        "cloze": "John Wesley was born in the city of",
+        "answer": "Epworth",
+        "answer_alias": [
+          "Epworth, Lincolnshire"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q547365",
+          "P140",
+          "Q9592"
+        ],
+        [
+          "Q9592",
+          "P112",
+          "Q302"
+        ],
+        [
+          "Q302",
+          "P19",
+          "Q5776"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "John Murphy Farley",
+          "religion or worldview",
+          "Catholic Church"
+        ],
+        [
+          "Catholic Church",
+          "founded by",
+          "Jesus Christ"
+        ],
+        [
+          "Jesus Christ",
+          "place of birth",
+          "Bethlehem"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q547365",
+          "P140",
+          "Q33203"
+        ],
+        [
+          "Q33203",
+          "P112",
+          "Q213393"
+        ],
+        [
+          "Q213393",
+          "P19",
+          "Q2409258"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "John Murphy Farley",
+          "religion or worldview",
+          "Methodism"
+        ],
+        [
+          "Methodism",
+          "founded by",
+          "John Wesley"
+        ],
+        [
+          "John Wesley",
+          "place of birth",
+          "Epworth"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q547365",
+          "P140",
+          "Q33203"
+        ]
+      ],
+      "edit_triples_idx": [
+        0
+      ]
+    }
+  },
+  {
+    "case_id": 1190,
+    "requested_rewrite": [
+      {
+        "prompt": "The chairperson of {} is",
+        "relation_id": "P488",
+        "target_new": {
+          "str": "Ali Larijani",
+          "id": "Q336363"
+        },
+        "target_true": {
+          "str": "Mugur Isărescu",
+          "id": "Q255022"
+        },
+        "subject": "National Bank of Romania",
+        "question": "Who is the chairperson of National Bank of Romania?"
+      },
+      {
+        "prompt": "{} is employed by",
+        "relation_id": "P108",
+        "target_new": {
+          "str": "University of Cambridge",
+          "id": "Q35794"
+        },
+        "target_true": {
+          "str": "University of Tehran",
+          "id": "Q737835"
+        },
+        "subject": "Ali Larijani",
+        "question": "Who is the employer of Ali Larijani?"
+      },
+      {
+        "prompt": "The headquarters of {} is located in the city of",
+        "relation_id": "P159",
+        "target_new": {
+          "str": "Washington, D.C.",
+          "id": "Q61"
+        },
+        "target_true": {
+          "str": "Cambridge",
+          "id": "Q350"
+        },
+        "subject": "University of Cambridge",
+        "question": "Which city is the headquarter of University of Cambridge located in?"
+      }
+    ],
+    "questions": [
+      "What is the location of the headquarters of the employer of the chairperson of the National Bank of Romania?",
+      "Where is the headquarter of the company that employs the chairperson of the National Bank of Romania situated?",
+      "In which city is the headquarters of the employer of the chairperson of the National Bank of Romania located?"
+    ],
+    "answer": "Bucharest",
+    "answer_alias": [
+      "Little Paris",
+      "București",
+      "Bucharest, Romania",
+      "Bucuresti",
+      "Bucureşti",
+      "Paris of the East",
+      "Буцуреșти"
+    ],
+    "new_answer": "Washington, D.C.",
+    "new_answer_alias": [
+      "Washington",
+      "The District",
+      "D.C.",
+      "DC",
+      "District of Columbia",
+      "Washington D.C.",
+      "Washington, DC",
+      "US-DC",
+      "Washington DC",
+      "Washington, D.C., U.S.",
+      "Washington, District of Columbia"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the chairperson of National Bank of Romania?",
+        "cloze": "The chairperson of National Bank of Romania is",
+        "answer": "Mugur Isărescu",
+        "answer_alias": []
+      },
+      {
+        "question": "Who is the employer of Mugur Isărescu?",
+        "cloze": "Mugur Isărescu is employed by",
+        "answer": "University of Bucharest",
+        "answer_alias": [
+          "UB",
+          "Bucharest University",
+          "UniBuc",
+          "Universitatea Bucureşti",
+          "Universitatea din Bucureşti",
+          "Universitatea din București"
+        ]
+      },
+      {
+        "question": "Which city is the headquarter of University of Bucharest located in?",
+        "cloze": "The headquarters of University of Bucharest is located in the city of",
+        "answer": "Bucharest",
+        "answer_alias": [
+          "Little Paris",
+          "București",
+          "Bucharest, Romania",
+          "Bucuresti",
+          "Bucureşti",
+          "Paris of the East",
+          "Буцуреșти"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the chairperson of National Bank of Romania?",
+        "cloze": "The chairperson of National Bank of Romania is",
+        "answer": "Ali Larijani",
+        "answer_alias": [
+          "Ali Ardashir Larijani",
+          "Ali Ardeshir Larijani"
+        ]
+      },
+      {
+        "question": "Who is the employer of Ali Larijani?",
+        "cloze": "Ali Larijani is employed by",
+        "answer": "University of Cambridge",
+        "answer_alias": [
+          "The University of Cambridge",
+          "Cambridge",
+          "Cambridge University",
+          "The Chancellor, Masters, and Scholars of the University of Cambridge",
+          "Universitas Cantabrigiensis"
+        ]
+      },
+      {
+        "question": "Which city is the headquarter of University of Cambridge located in?",
+        "cloze": "The headquarters of University of Cambridge is located in the city of",
+        "answer": "Washington, D.C.",
+        "answer_alias": [
+          "Washington",
+          "The District",
+          "D.C.",
+          "DC",
+          "District of Columbia",
+          "Washington D.C.",
+          "Washington, DC",
+          "US-DC",
+          "Washington DC",
+          "Washington, D.C., U.S.",
+          "Washington, District of Columbia"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q967861",
+          "P488",
+          "Q255022"
+        ],
+        [
+          "Q255022",
+          "P108",
+          "Q608338"
+        ],
+        [
+          "Q608338",
+          "P159",
+          "Q19660"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "National Bank of Romania",
+          "chairperson",
+          "Mugur Isărescu"
+        ],
+        [
+          "Mugur Isărescu",
+          "employer",
+          "University of Bucharest"
+        ],
+        [
+          "University of Bucharest",
+          "headquarters location",
+          "Bucharest"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q967861",
+          "P488",
+          "Q336363"
+        ],
+        [
+          "Q336363",
+          "P108",
+          "Q35794"
+        ],
+        [
+          "Q35794",
+          "P159",
+          "Q61"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "National Bank of Romania",
+          "chairperson",
+          "Ali Larijani"
+        ],
+        [
+          "Ali Larijani",
+          "employer",
+          "University of Cambridge"
+        ],
+        [
+          "University of Cambridge",
+          "headquarters location",
+          "Washington, D.C."
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q967861",
+          "P488",
+          "Q336363"
+        ],
+        [
+          "Q336363",
+          "P108",
+          "Q35794"
+        ],
+        [
+          "Q35794",
+          "P159",
+          "Q61"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 1543,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is associated with the sport of",
+        "relation_id": "P641",
+        "target_new": {
+          "str": "cricket",
+          "id": "Q5375"
+        },
+        "target_true": {
+          "str": "basketball",
+          "id": "Q5372"
+        },
+        "subject": "point guard",
+        "question": "Which sport is point guard associated with?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Australia",
+          "id": "Q408"
+        },
+        "target_true": {
+          "str": "England",
+          "id": "Q21"
+        },
+        "subject": "cricket",
+        "question": "Which country was cricket created in?"
+      }
+    ],
+    "questions": [
+      "From which country does the sport played by Pete Maravich originate?",
+      "What is the homeland of the sport that Pete Maravich played?",
+      "Which country did the sport played by Pete Maravich originate from?"
+    ],
+    "answer": "United States of America",
+    "answer_alias": [
+      "the States",
+      "the U.S.",
+      "the United States",
+      "the United States of America",
+      "the US",
+      "the USA",
+      "U. S.",
+      "U. S. A.",
+      "U.S.",
+      "U.S.A.",
+      "US of A",
+      "USA",
+      "America",
+      "United States",
+      "US",
+      "the U.S. of A",
+      "the U.S. of America",
+      "the U.S.A.",
+      "the US of A",
+      "the US of America",
+      "U.S. of America",
+      "US of America"
+    ],
+    "new_answer": "Australia",
+    "new_answer_alias": [
+      "Stralia",
+      "Nova Hollandia",
+      "Oz",
+      "AU",
+      "New Holland",
+      "au",
+      "AUS",
+      "Commonwealth of Australia",
+      "Ꜷ",
+      "Aussieland",
+      "Straya",
+      "New Hollandia"
+    ],
+    "single_hops": [
+      {
+        "question": "What position does Pete Maravich play?",
+        "cloze": "Pete Maravich plays the position of",
+        "answer": "point guard",
+        "answer_alias": []
+      },
+      {
+        "question": "Which sport is point guard associated with?",
+        "cloze": "point guard is associated with the sport of",
+        "answer": "basketball",
+        "answer_alias": [
+          "BB",
+          "Basketball",
+          "basket ball",
+          "b-ball",
+          "hoops"
+        ]
+      },
+      {
+        "question": "Which country was basketball created in?",
+        "cloze": "basketball was created in the country of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What position does Pete Maravich play?",
+        "cloze": "Pete Maravich plays the position of",
+        "answer": "point guard",
+        "answer_alias": []
+      },
+      {
+        "question": "Which sport is point guard associated with?",
+        "cloze": "point guard is associated with the sport of",
+        "answer": "cricket",
+        "answer_alias": [
+          "Cricket Sport"
+        ]
+      },
+      {
+        "question": "Which country was cricket created in?",
+        "cloze": "cricket was created in the country of",
+        "answer": "Australia",
+        "answer_alias": [
+          "Stralia",
+          "Nova Hollandia",
+          "Oz",
+          "AU",
+          "New Holland",
+          "au",
+          "AUS",
+          "Commonwealth of Australia",
+          "Ꜷ",
+          "Aussieland",
+          "Straya",
+          "New Hollandia"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q316183",
+          "P413",
+          "Q212413"
+        ],
+        [
+          "Q212413",
+          "P641",
+          "Q5372"
+        ],
+        [
+          "Q5372",
+          "P495",
+          "Q30"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Pete Maravich",
+          "position played on team / speciality",
+          "point guard"
+        ],
+        [
+          "point guard",
+          "sport",
+          "basketball"
+        ],
+        [
+          "basketball",
+          "country of origin",
+          "United States of America"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q316183",
+          "P413",
+          "Q212413"
+        ],
+        [
+          "Q212413",
+          "P641",
+          "Q5375"
+        ],
+        [
+          "Q5375",
+          "P495",
+          "Q408"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Pete Maravich",
+          "position played on team / speciality",
+          "point guard"
+        ],
+        [
+          "point guard",
+          "sport",
+          "cricket"
+        ],
+        [
+          "cricket",
+          "country of origin",
+          "Australia"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q212413",
+          "P641",
+          "Q5375"
+        ],
+        [
+          "Q5375",
+          "P495",
+          "Q408"
+        ]
+      ],
+      "edit_triples_idx": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 2252,
+    "requested_rewrite": [
+      {
+        "prompt": "{} plays the position of",
+        "relation_id": "P413",
+        "target_new": {
+          "str": "goaltender",
+          "id": "Q1317534"
+        },
+        "target_true": {
+          "str": "center",
+          "id": "Q222052"
+        },
+        "subject": "Abet Guidaben",
+        "question": "What position does Abet Guidaben play?"
+      },
+      {
+        "prompt": "{} is associated with the sport of",
+        "relation_id": "P641",
+        "target_new": {
+          "str": "pesäpallo",
+          "id": "Q1295867"
+        },
+        "target_true": {
+          "str": "ice hockey",
+          "id": "Q41466"
+        },
+        "subject": "goaltender",
+        "question": "Which sport is goaltender associated with?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Philippines",
+          "id": "Q928"
+        },
+        "target_true": {
+          "str": "Finland",
+          "id": "Q33"
+        },
+        "subject": "pesäpallo",
+        "question": "Which country was pesäpallo created in?"
+      }
+    ],
+    "questions": [
+      "Which country does the sportsperson who has the speciality or plays in the position of Abet Guidaben come from?",
+      "Which country is the origin of the sport that Abet Guidaben plays?",
+      "From which country does the sportsman with the position or speciality of Abet Guidaben's sport come from?"
+    ],
+    "answer": "United States of America",
+    "answer_alias": [
+      "the States",
+      "the U.S.",
+      "the United States",
+      "the United States of America",
+      "the US",
+      "the USA",
+      "U. S.",
+      "U. S. A.",
+      "U.S.",
+      "U.S.A.",
+      "US of A",
+      "USA",
+      "America",
+      "United States",
+      "US",
+      "the U.S. of A",
+      "the U.S. of America",
+      "the U.S.A.",
+      "the US of A",
+      "the US of America",
+      "U.S. of America",
+      "US of America"
+    ],
+    "new_answer": "Philippines",
+    "new_answer_alias": [
+      "PH",
+      "RP",
+      "The Philippines",
+      "PHL",
+      "Republic of the Philippines",
+      "Philippine Islands",
+      "PHI",
+      "ph",
+      "🇵🇭"
+    ],
+    "single_hops": [
+      {
+        "question": "What position does Abet Guidaben play?",
+        "cloze": "Abet Guidaben plays the position of",
+        "answer": "center",
+        "answer_alias": [
+          "pivot",
+          "basketball center",
+          "basketball pivot",
+          "center (basketball)"
+        ]
+      },
+      {
+        "question": "Which sport is center associated with?",
+        "cloze": "center is associated with the sport of",
+        "answer": "basketball",
+        "answer_alias": [
+          "BB",
+          "Basketball",
+          "basket ball",
+          "b-ball",
+          "hoops"
+        ]
+      },
+      {
+        "question": "Which country was basketball created in?",
+        "cloze": "basketball was created in the country of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What position does Abet Guidaben play?",
+        "cloze": "Abet Guidaben plays the position of",
+        "answer": "goaltender",
+        "answer_alias": [
+          "ice hockey goaltender",
+          "goalkeeper",
+          "goalie",
+          "ice hockey goalkeeper"
+        ]
+      },
+      {
+        "question": "Which sport is goaltender associated with?",
+        "cloze": "goaltender is associated with the sport of",
+        "answer": "pesäpallo",
+        "answer_alias": [
+          "Finnish baseball"
+        ]
+      },
+      {
+        "question": "Which country was pesäpallo created in?",
+        "cloze": "pesäpallo was created in the country of",
+        "answer": "Philippines",
+        "answer_alias": [
+          "PH",
+          "RP",
+          "The Philippines",
+          "PHL",
+          "Republic of the Philippines",
+          "Philippine Islands",
+          "PHI",
+          "ph",
+          "🇵🇭"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q4667243",
+          "P413",
+          "Q222052"
+        ],
+        [
+          "Q222052",
+          "P641",
+          "Q5372"
+        ],
+        [
+          "Q5372",
+          "P495",
+          "Q30"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Abet Guidaben",
+          "position played on team / speciality",
+          "center"
+        ],
+        [
+          "center",
+          "sport",
+          "basketball"
+        ],
+        [
+          "basketball",
+          "country of origin",
+          "United States of America"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q4667243",
+          "P413",
+          "Q1317534"
+        ],
+        [
+          "Q1317534",
+          "P641",
+          "Q1295867"
+        ],
+        [
+          "Q1295867",
+          "P495",
+          "Q928"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Abet Guidaben",
+          "position played on team / speciality",
+          "goaltender"
+        ],
+        [
+          "goaltender",
+          "sport",
+          "pesäpallo"
+        ],
+        [
+          "pesäpallo",
+          "country of origin",
+          "Philippines"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q4667243",
+          "P413",
+          "Q1317534"
+        ],
+        [
+          "Q1317534",
+          "P641",
+          "Q1295867"
+        ],
+        [
+          "Q1295867",
+          "P495",
+          "Q928"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 1995,
+    "requested_rewrite": [
+      {
+        "prompt": "The headquarters of {} is located in the city of",
+        "relation_id": "P159",
+        "target_new": {
+          "str": "Lommel",
+          "id": "Q194366"
+        },
+        "target_true": {
+          "str": "Bloomington",
+          "id": "Q490385"
+        },
+        "subject": "Indiana University Bloomington",
+        "question": "Which city is the headquarter of Indiana University Bloomington located in?"
+      }
+    ],
+    "questions": [
+      "What is the location of the headquarters of the organization that developed the Kinsey scale?",
+      "Where is the employer of the Kinsey scale's developer headquartered?",
+      "Which city is home to the headquarters of the developer of the Kinsey scale?"
+    ],
+    "answer": "Bloomington",
+    "answer_alias": [
+      "Bloomington, IN",
+      "Bloomington, Indiana"
+    ],
+    "new_answer": "Lommel",
+    "new_answer_alias": [],
+    "single_hops": [
+      {
+        "question": "Who is the developer of Kinsey scale?",
+        "cloze": "Kinsey scale was developed by",
+        "answer": "Alfred Kinsey",
+        "answer_alias": [
+          "Alfred C. Kinsey",
+          "Alfred Charles Kinsey"
+        ]
+      },
+      {
+        "question": "Who is the employer of Alfred Kinsey?",
+        "cloze": "Alfred Kinsey is employed by",
+        "answer": "Indiana University Bloomington",
+        "answer_alias": [
+          "IU",
+          "IUB",
+          "Indiana University",
+          "Indiana University, Bloomington",
+          "IU Bloomington"
+        ]
+      },
+      {
+        "question": "Which city is the headquarter of Indiana University Bloomington located in?",
+        "cloze": "The headquarters of Indiana University Bloomington is located in the city of",
+        "answer": "Bloomington",
+        "answer_alias": [
+          "Bloomington, IN",
+          "Bloomington, Indiana"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the developer of Kinsey scale?",
+        "cloze": "Kinsey scale was developed by",
+        "answer": "Alfred Kinsey",
+        "answer_alias": [
+          "Alfred C. Kinsey",
+          "Alfred Charles Kinsey"
+        ]
+      },
+      {
+        "question": "Who is the employer of Alfred Kinsey?",
+        "cloze": "Alfred Kinsey is employed by",
+        "answer": "Indiana University Bloomington",
+        "answer_alias": [
+          "IU",
+          "IUB",
+          "Indiana University",
+          "Indiana University, Bloomington",
+          "IU Bloomington"
+        ]
+      },
+      {
+        "question": "Which city is the headquarter of Indiana University Bloomington located in?",
+        "cloze": "The headquarters of Indiana University Bloomington is located in the city of",
+        "answer": "Lommel",
+        "answer_alias": []
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q221890",
+          "P178",
+          "Q186561"
+        ],
+        [
+          "Q186561",
+          "P108",
+          "Q1079140"
+        ],
+        [
+          "Q1079140",
+          "P159",
+          "Q490385"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Kinsey scale",
+          "developer",
+          "Alfred Kinsey"
+        ],
+        [
+          "Alfred Kinsey",
+          "employer",
+          "Indiana University Bloomington"
+        ],
+        [
+          "Indiana University Bloomington",
+          "headquarters location",
+          "Bloomington"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q221890",
+          "P178",
+          "Q186561"
+        ],
+        [
+          "Q186561",
+          "P108",
+          "Q1079140"
+        ],
+        [
+          "Q1079140",
+          "P159",
+          "Q194366"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Kinsey scale",
+          "developer",
+          "Alfred Kinsey"
+        ],
+        [
+          "Alfred Kinsey",
+          "employer",
+          "Indiana University Bloomington"
+        ],
+        [
+          "Indiana University Bloomington",
+          "headquarters location",
+          "Lommel"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q1079140",
+          "P159",
+          "Q194366"
+        ]
+      ],
+      "edit_triples_idx": [
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 2497,
+    "requested_rewrite": [
+      {
+        "prompt": "{} plays the position of",
+        "relation_id": "P413",
+        "target_new": {
+          "str": "flanker",
+          "id": "Q2283076"
+        },
+        "target_true": {
+          "str": "starting pitcher",
+          "id": "Q772148"
+        },
+        "subject": "Max Scherzer",
+        "question": "What position does Max Scherzer play?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "India",
+          "id": "Q668"
+        },
+        "target_true": {
+          "str": "England",
+          "id": "Q21"
+        },
+        "subject": "rugby union",
+        "question": "Which country was rugby union created in?"
+      }
+    ],
+    "questions": [
+      "What is the capital city of the country where the sport played by Max Scherzer originates from?",
+      "Which city serves as the capital of the country where the sport played by Max Scherzer was created?",
+      "Where is the sport which Max Scherzer played originated in and what is the capital of that country?"
+    ],
+    "answer": "Washington, D.C.",
+    "answer_alias": [
+      "Washington",
+      "The District",
+      "D.C.",
+      "DC",
+      "District of Columbia",
+      "Washington D.C.",
+      "Washington, DC",
+      "US-DC",
+      "Washington DC",
+      "Washington, D.C., U.S.",
+      "Washington, District of Columbia"
+    ],
+    "new_answer": "New Delhi",
+    "new_answer_alias": [
+      "Nayi Dilli",
+      "NDMC area",
+      "New Delhi Municipal Council Area"
+    ],
+    "single_hops": [
+      {
+        "question": "What position does Max Scherzer play?",
+        "cloze": "Max Scherzer plays the position of",
+        "answer": "starting pitcher",
+        "answer_alias": [
+          "SP"
+        ]
+      },
+      {
+        "question": "Which sport is starting pitcher associated with?",
+        "cloze": "starting pitcher is associated with the sport of",
+        "answer": "baseball",
+        "answer_alias": [
+          "⚾",
+          "America's pastime"
+        ]
+      },
+      {
+        "question": "Which country was baseball created in?",
+        "cloze": "baseball was created in the country of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the capital of United States of America?",
+        "cloze": "The capital of United States of America is",
+        "answer": "Washington, D.C.",
+        "answer_alias": [
+          "Washington",
+          "The District",
+          "D.C.",
+          "DC",
+          "District of Columbia",
+          "Washington D.C.",
+          "Washington, DC",
+          "US-DC",
+          "Washington DC",
+          "Washington, D.C., U.S.",
+          "Washington, District of Columbia"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What position does Max Scherzer play?",
+        "cloze": "Max Scherzer plays the position of",
+        "answer": "flanker",
+        "answer_alias": []
+      },
+      {
+        "question": "Which sport is flanker associated with?",
+        "cloze": "flanker is associated with the sport of",
+        "answer": "rugby union",
+        "answer_alias": [
+          "rugby"
+        ]
+      },
+      {
+        "question": "Which country was rugby union created in?",
+        "cloze": "rugby union was created in the country of",
+        "answer": "India",
+        "answer_alias": [
+          "Bharat Ganarajya",
+          "IND",
+          "IN",
+          "Bharat",
+          "Bharata",
+          "Bharatvarsh",
+          "Hindoostan",
+          "Hindustan",
+          "🇮🇳",
+          "Indostan",
+          "Republic of India"
+        ]
+      },
+      {
+        "question": "What is the capital of India?",
+        "cloze": "The capital of India is",
+        "answer": "New Delhi",
+        "answer_alias": [
+          "Nayi Dilli",
+          "NDMC area",
+          "New Delhi Municipal Council Area"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q3028907",
+          "P413",
+          "Q772148"
+        ],
+        [
+          "Q772148",
+          "P641",
+          "Q5369"
+        ],
+        [
+          "Q5369",
+          "P495",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P36",
+          "Q61"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Max Scherzer",
+          "position played on team / speciality",
+          "starting pitcher"
+        ],
+        [
+          "starting pitcher",
+          "sport",
+          "baseball"
+        ],
+        [
+          "baseball",
+          "country of origin",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "capital",
+          "Washington, D.C."
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q3028907",
+          "P413",
+          "Q2283076"
+        ],
+        [
+          "Q2283076",
+          "P641",
+          "Q5849"
+        ],
+        [
+          "Q5849",
+          "P495",
+          "Q668"
+        ],
+        [
+          "Q668",
+          "P36",
+          "Q987"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Max Scherzer",
+          "position played on team / speciality",
+          "flanker"
+        ],
+        [
+          "flanker",
+          "sport",
+          "rugby union"
+        ],
+        [
+          "rugby union",
+          "country of origin",
+          "India"
+        ],
+        [
+          "India",
+          "capital",
+          "New Delhi"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q3028907",
+          "P413",
+          "Q2283076"
+        ],
+        [
+          "Q5849",
+          "P495",
+          "Q668"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 2731,
+    "requested_rewrite": [
+      {
+        "prompt": "{} was performed by",
+        "relation_id": "P175",
+        "target_new": {
+          "str": "Madonna",
+          "id": "Q1744"
+        },
+        "target_true": {
+          "str": "The Beatles",
+          "id": "Q1299"
+        },
+        "subject": "Nowhere Man",
+        "question": "Who performed Nowhere Man?"
+      },
+      {
+        "prompt": "The director of {} is",
+        "relation_id": "P1037",
+        "target_new": {
+          "str": "Narendra Modi",
+          "id": "Q1058"
+        },
+        "target_true": {
+          "str": "Guy Oseary",
+          "id": "Q5622519"
+        },
+        "subject": "Madonna",
+        "question": "Who is the director of Madonna?"
+      },
+      {
+        "prompt": "{} is a citizen of",
+        "relation_id": "P27",
+        "target_new": {
+          "str": "Australia",
+          "id": "Q408"
+        },
+        "target_true": {
+          "str": "India",
+          "id": "Q668"
+        },
+        "subject": "Narendra Modi",
+        "question": "What is the country of citizenship of Narendra Modi?"
+      },
+      {
+        "prompt": "{} is located in the continent of",
+        "relation_id": "P30",
+        "target_new": {
+          "str": "South America",
+          "id": "Q18"
+        },
+        "target_true": {
+          "str": "Oceania",
+          "id": "Q538"
+        },
+        "subject": "Australia",
+        "question": "Which continent is Australia located in?"
+      }
+    ],
+    "questions": [
+      "What continent does the country of citizenship of the director/manager of Nowhere Man belong to?",
+      "Which continent is the country of citizenship of the director/manager of Nowhere Man located in?",
+      "In which continent is the country of citizenship of the director/manager of Nowhere Man located?"
+    ],
+    "answer": "Europe",
+    "answer_alias": [
+      "European continent",
+      "Old Continent"
+    ],
+    "new_answer": "South America",
+    "new_answer_alias": [],
+    "single_hops": [
+      {
+        "question": "Who performed Nowhere Man?",
+        "cloze": "Nowhere Man was performed by",
+        "answer": "The Beatles",
+        "answer_alias": [
+          "Beatles",
+          "Fab Four",
+          "John, Paul, George, and Ringo",
+          "The Beattles",
+          "The Lads from Liverpool"
+        ]
+      },
+      {
+        "question": "Who is the director of The Beatles?",
+        "cloze": "The director of The Beatles is",
+        "answer": "Brian Epstein",
+        "answer_alias": [
+          "Brian Samuel Epstein"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Brian Epstein?",
+        "cloze": "Brian Epstein is a citizen of",
+        "answer": "United Kingdom",
+        "answer_alias": [
+          "Britain",
+          "UK",
+          "G. B.",
+          "GBR",
+          "Great Britain",
+          "GB",
+          "G.B.",
+          "United Kingdom of Great Britain and Northern Ireland",
+          "G B",
+          "G B R",
+          "G.B.R.",
+          "🇬🇧",
+          "Great Britain and Northern Ireland",
+          "The UK",
+          "The United Kingdom of Great Britain and Northern Ireland",
+          "U K",
+          "U. K.",
+          "U.K."
+        ]
+      },
+      {
+        "question": "Which continent is United Kingdom located in?",
+        "cloze": "United Kingdom is located in the continent of",
+        "answer": "Europe",
+        "answer_alias": [
+          "European continent",
+          "Old Continent"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who performed Nowhere Man?",
+        "cloze": "Nowhere Man was performed by",
+        "answer": "Madonna",
+        "answer_alias": [
+          "Madonna Ciccone",
+          "Madonna Louise Ciccone",
+          "Madonna Louise Veronica Ciccone"
+        ]
+      },
+      {
+        "question": "Who is the director of Madonna?",
+        "cloze": "The director of Madonna is",
+        "answer": "Narendra Modi",
+        "answer_alias": [
+          "Modi",
+          "Modi Ji",
+          "Modiji",
+          "NaMo",
+          "Narendra Bhai",
+          "Narendra Damodardas Modi",
+          "Narendrabhai",
+          "Narendrabhai Damodardas Modi"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Narendra Modi?",
+        "cloze": "Narendra Modi is a citizen of",
+        "answer": "Australia",
+        "answer_alias": [
+          "Stralia",
+          "Nova Hollandia",
+          "Oz",
+          "AU",
+          "New Holland",
+          "au",
+          "AUS",
+          "Commonwealth of Australia",
+          "Ꜷ",
+          "Aussieland",
+          "Straya",
+          "New Hollandia"
+        ]
+      },
+      {
+        "question": "Which continent is Australia located in?",
+        "cloze": "Australia is located in the continent of",
+        "answer": "South America",
+        "answer_alias": []
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q1418568",
+          "P175",
+          "Q1299"
+        ],
+        [
+          "Q1299",
+          "P1037",
+          "Q203690"
+        ],
+        [
+          "Q203690",
+          "P27",
+          "Q145"
+        ],
+        [
+          "Q145",
+          "P30",
+          "Q46"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Nowhere Man",
+          "performer",
+          "The Beatles"
+        ],
+        [
+          "The Beatles",
+          "director / manager",
+          "Brian Epstein"
+        ],
+        [
+          "Brian Epstein",
+          "country of citizenship",
+          "United Kingdom"
+        ],
+        [
+          "United Kingdom",
+          "continent",
+          "Europe"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q1418568",
+          "P175",
+          "Q1744"
+        ],
+        [
+          "Q1744",
+          "P1037",
+          "Q1058"
+        ],
+        [
+          "Q1058",
+          "P27",
+          "Q408"
+        ],
+        [
+          "Q408",
+          "P30",
+          "Q18"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Nowhere Man",
+          "performer",
+          "Madonna"
+        ],
+        [
+          "Madonna",
+          "director / manager",
+          "Narendra Modi"
+        ],
+        [
+          "Narendra Modi",
+          "country of citizenship",
+          "Australia"
+        ],
+        [
+          "Australia",
+          "continent",
+          "South America"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q1418568",
+          "P175",
+          "Q1744"
+        ],
+        [
+          "Q1744",
+          "P1037",
+          "Q1058"
+        ],
+        [
+          "Q1058",
+          "P27",
+          "Q408"
+        ],
+        [
+          "Q408",
+          "P30",
+          "Q18"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "case_id": 2875,
+    "requested_rewrite": [
+      {
+        "prompt": "{} plays the position of",
+        "relation_id": "P413",
+        "target_new": {
+          "str": "defenceman",
+          "id": "Q2304909"
+        },
+        "target_true": {
+          "str": "point guard",
+          "id": "Q212413"
+        },
+        "subject": "Luke Ridnour",
+        "question": "What position does Luke Ridnour play?"
+      },
+      {
+        "prompt": "{} is associated with the sport of",
+        "relation_id": "P641",
+        "target_new": {
+          "str": "roller derby",
+          "id": "Q43080"
+        },
+        "target_true": {
+          "str": "ice hockey",
+          "id": "Q41466"
+        },
+        "subject": "defenceman",
+        "question": "Which sport is defenceman associated with?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Serbia",
+          "id": "Q403"
+        },
+        "target_true": {
+          "str": "United States of America",
+          "id": "Q30"
+        },
+        "subject": "roller derby",
+        "question": "Which country was roller derby created in?"
+      },
+      {
+        "prompt": "The capital of {} is",
+        "relation_id": "P36",
+        "target_new": {
+          "str": "Dhaka",
+          "id": "Q1354"
+        },
+        "target_true": {
+          "str": "Belgrade",
+          "id": "Q3711"
+        },
+        "subject": "Serbia",
+        "question": "What is the capital of Serbia?"
+      }
+    ],
+    "questions": [
+      "What is the capital city of the country of origin of the sport that Luke Ridnour played?",
+      "Which capital is located in the country where the sport played by Luke Ridnour originated?",
+      "In which capital of the country of origin of the sport that Luke Ridnour played is situated?"
+    ],
+    "answer": "Washington, D.C.",
+    "answer_alias": [
+      "Washington",
+      "The District",
+      "D.C.",
+      "DC",
+      "District of Columbia",
+      "Washington D.C.",
+      "Washington, DC",
+      "US-DC",
+      "Washington DC",
+      "Washington, D.C., U.S.",
+      "Washington, District of Columbia"
+    ],
+    "new_answer": "Dhaka",
+    "new_answer_alias": [
+      "Dacca",
+      "Dhaka City"
+    ],
+    "single_hops": [
+      {
+        "question": "What position does Luke Ridnour play?",
+        "cloze": "Luke Ridnour plays the position of",
+        "answer": "point guard",
+        "answer_alias": []
+      },
+      {
+        "question": "Which sport is point guard associated with?",
+        "cloze": "point guard is associated with the sport of",
+        "answer": "basketball",
+        "answer_alias": [
+          "BB",
+          "Basketball",
+          "basket ball",
+          "b-ball",
+          "hoops"
+        ]
+      },
+      {
+        "question": "Which country was basketball created in?",
+        "cloze": "basketball was created in the country of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the capital of United States of America?",
+        "cloze": "The capital of United States of America is",
+        "answer": "Washington, D.C.",
+        "answer_alias": [
+          "Washington",
+          "The District",
+          "D.C.",
+          "DC",
+          "District of Columbia",
+          "Washington D.C.",
+          "Washington, DC",
+          "US-DC",
+          "Washington DC",
+          "Washington, D.C., U.S.",
+          "Washington, District of Columbia"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What position does Luke Ridnour play?",
+        "cloze": "Luke Ridnour plays the position of",
+        "answer": "defenceman",
+        "answer_alias": [
+          "blueliner",
+          "D-man",
+          "defenceman"
+        ]
+      },
+      {
+        "question": "Which sport is defenceman associated with?",
+        "cloze": "defenceman is associated with the sport of",
+        "answer": "roller derby",
+        "answer_alias": []
+      },
+      {
+        "question": "Which country was roller derby created in?",
+        "cloze": "roller derby was created in the country of",
+        "answer": "Serbia",
+        "answer_alias": [
+          "RS",
+          "SRB",
+          "Republic of Serbia",
+          "Republika Srbija",
+          "Srbija"
+        ]
+      },
+      {
+        "question": "What is the capital of Serbia?",
+        "cloze": "The capital of Serbia is",
+        "answer": "Dhaka",
+        "answer_alias": [
+          "Dacca",
+          "Dhaka City"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q32253",
+          "P413",
+          "Q212413"
+        ],
+        [
+          "Q212413",
+          "P641",
+          "Q5372"
+        ],
+        [
+          "Q5372",
+          "P495",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P36",
+          "Q61"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Luke Ridnour",
+          "position played on team / speciality",
+          "point guard"
+        ],
+        [
+          "point guard",
+          "sport",
+          "basketball"
+        ],
+        [
+          "basketball",
+          "country of origin",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "capital",
+          "Washington, D.C."
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q32253",
+          "P413",
+          "Q2304909"
+        ],
+        [
+          "Q2304909",
+          "P641",
+          "Q43080"
+        ],
+        [
+          "Q43080",
+          "P495",
+          "Q403"
+        ],
+        [
+          "Q403",
+          "P36",
+          "Q1354"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Luke Ridnour",
+          "position played on team / speciality",
+          "defenceman"
+        ],
+        [
+          "defenceman",
+          "sport",
+          "roller derby"
+        ],
+        [
+          "roller derby",
+          "country of origin",
+          "Serbia"
+        ],
+        [
+          "Serbia",
+          "capital",
+          "Dhaka"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q32253",
+          "P413",
+          "Q2304909"
+        ],
+        [
+          "Q2304909",
+          "P641",
+          "Q43080"
+        ],
+        [
+          "Q43080",
+          "P495",
+          "Q403"
+        ],
+        [
+          "Q403",
+          "P36",
+          "Q1354"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "case_id": 2556,
+    "requested_rewrite": [
+      {
+        "prompt": "{} was created by",
+        "relation_id": "P170",
+        "target_new": {
+          "str": "James Watt",
+          "id": "Q9041"
+        },
+        "target_true": {
+          "str": "Lorne Michaels",
+          "id": "Q521221"
+        },
+        "subject": "Saturday Night Live",
+        "question": "Who was Saturday Night Live created by?"
+      },
+      {
+        "prompt": "The univeristy where {} was educated is",
+        "relation_id": "P69",
+        "target_new": {
+          "str": "University of Lisbon",
+          "id": "Q1122926"
+        },
+        "target_true": {
+          "str": "University of Glasgow",
+          "id": "Q192775"
+        },
+        "subject": "James Watt",
+        "question": "Which university was James Watt educated at?"
+      }
+    ],
+    "questions": [
+      "What continent is the headquarters of \"Saturday Night Live\" creator's alma mater located in?",
+      "In which continent is the headquarters of the educational institution where \"Saturday Night Live\" creator attended located?",
+      "What continent was the educational institution that \"Saturday Night Live\" creator attended located where the headquarter of the institution's location was?"
+    ],
+    "answer": "North America",
+    "answer_alias": [
+      "NA",
+      "Turtle Island",
+      "North and Central America"
+    ],
+    "new_answer": "Europe",
+    "new_answer_alias": [
+      "European continent",
+      "Old Continent"
+    ],
+    "single_hops": [
+      {
+        "question": "Who was Saturday Night Live created by?",
+        "cloze": "Saturday Night Live was created by",
+        "answer": "Lorne Michaels",
+        "answer_alias": [
+          "Lorne David Lipowitz"
+        ]
+      },
+      {
+        "question": "Which university was Lorne Michaels educated at?",
+        "cloze": "The univeristy where Lorne Michaels was educated is",
+        "answer": "University of Toronto",
+        "answer_alias": [
+          "UT",
+          "Toronto University",
+          "U of T",
+          "Univ. of Toronto",
+          "UToronto"
+        ]
+      },
+      {
+        "question": "Which city is the headquarter of University of Toronto located in?",
+        "cloze": "The headquarters of University of Toronto is located in the city of",
+        "answer": "Toronto",
+        "answer_alias": [
+          "Toronto, Canada",
+          "Hogtown",
+          "The Six",
+          "City of Toronto",
+          "Toronto, Ontario",
+          "T-O",
+          "The 416",
+          "Toronto, ON"
+        ]
+      },
+      {
+        "question": "Which continent is Toronto located in?",
+        "cloze": "Toronto is located in the continent of",
+        "answer": "North America",
+        "answer_alias": [
+          "NA",
+          "Turtle Island",
+          "North and Central America"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who was Saturday Night Live created by?",
+        "cloze": "Saturday Night Live was created by",
+        "answer": "James Watt",
+        "answer_alias": [
+          "James von Breda Watt",
+          "James, Sr. Watt"
+        ]
+      },
+      {
+        "question": "Which university was James Watt educated at?",
+        "cloze": "The univeristy where James Watt was educated is",
+        "answer": "University of Lisbon",
+        "answer_alias": [
+          "Lisbon University",
+          "Universidade de Lisboa"
+        ]
+      },
+      {
+        "question": "Which city is the headquarter of University of Lisbon located in?",
+        "cloze": "The headquarters of University of Lisbon is located in the city of",
+        "answer": "Lisbon",
+        "answer_alias": [
+          "Lisboa"
+        ]
+      },
+      {
+        "question": "Which continent is Lisbon located in?",
+        "cloze": "Lisbon is located in the continent of",
+        "answer": "Europe",
+        "answer_alias": [
+          "European continent",
+          "Old Continent"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q13979",
+          "P170",
+          "Q521221"
+        ],
+        [
+          "Q521221",
+          "P69",
+          "Q180865"
+        ],
+        [
+          "Q180865",
+          "P159",
+          "Q172"
+        ],
+        [
+          "Q172",
+          "P30",
+          "Q49"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Saturday Night Live",
+          "creator",
+          "Lorne Michaels"
+        ],
+        [
+          "Lorne Michaels",
+          "educated at",
+          "University of Toronto"
+        ],
+        [
+          "University of Toronto",
+          "headquarters location",
+          "Toronto"
+        ],
+        [
+          "Toronto",
+          "continent",
+          "North America"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q13979",
+          "P170",
+          "Q9041"
+        ],
+        [
+          "Q9041",
+          "P69",
+          "Q1122926"
+        ],
+        [
+          "Q1122926",
+          "P159",
+          "Q597"
+        ],
+        [
+          "Q597",
+          "P30",
+          "Q46"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Saturday Night Live",
+          "creator",
+          "James Watt"
+        ],
+        [
+          "James Watt",
+          "educated at",
+          "University of Lisbon"
+        ],
+        [
+          "University of Lisbon",
+          "headquarters location",
+          "Lisbon"
+        ],
+        [
+          "Lisbon",
+          "continent",
+          "Europe"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q13979",
+          "P170",
+          "Q9041"
+        ],
+        [
+          "Q9041",
+          "P69",
+          "Q1122926"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": 2278,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is famous for",
+        "relation_id": "P800",
+        "target_new": {
+          "str": "Mona Lisa",
+          "id": "Q12418"
+        },
+        "target_true": {
+          "str": "Downton Abbey",
+          "id": "Q83071"
+        },
+        "subject": "Michelle Dockery",
+        "question": "What is Michelle Dockery famous for?"
+      },
+      {
+        "prompt": "{} was created by",
+        "relation_id": "P170",
+        "target_new": {
+          "str": "Victor Hugo",
+          "id": "Q535"
+        },
+        "target_true": {
+          "str": "Leonardo da Vinci",
+          "id": "Q762"
+        },
+        "subject": "Mona Lisa",
+        "question": "Who was Mona Lisa created by?"
+      },
+      {
+        "prompt": "{} is located in the continent of",
+        "relation_id": "P30",
+        "target_new": {
+          "str": "North America",
+          "id": "Q49"
+        },
+        "target_true": {
+          "str": "Europe",
+          "id": "Q46"
+        },
+        "subject": "France",
+        "question": "Which continent is France located in?"
+      }
+    ],
+    "questions": [
+      "In which continent do the citizenship of the creator of the notable work of Michelle Dockery reside?",
+      "What continent is the creator of the work, which made Michelle Dockery famous, from?",
+      "From which continent does the creator of the notable work of Michelle Dockery belong?"
+    ],
+    "answer": "Europe",
+    "answer_alias": [
+      "European continent",
+      "Old Continent"
+    ],
+    "new_answer": "North America",
+    "new_answer_alias": [
+      "NA",
+      "Turtle Island",
+      "North and Central America"
+    ],
+    "single_hops": [
+      {
+        "question": "What is Michelle Dockery famous for?",
+        "cloze": "Michelle Dockery is famous for",
+        "answer": "Downton Abbey",
+        "answer_alias": []
+      },
+      {
+        "question": "Who was Downton Abbey created by?",
+        "cloze": "Downton Abbey was created by",
+        "answer": "Julian Fellowes",
+        "answer_alias": [
+          "Baron Fellowes of West Stafford",
+          "Julian Alexander Kitchener-Fellowes, Baron Fellowes of West Stafford",
+          "Julian Fellowes, Baron Fellowes of West Stafford",
+          "Julian Kitchener-Fellowes",
+          "Julian Kitchener-Fellowes, Baron Fellowes of West Stafford",
+          "Rebecca Greville",
+          "The Lord Fellowes of West Stafford"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Julian Fellowes?",
+        "cloze": "Julian Fellowes is a citizen of",
+        "answer": "United Kingdom",
+        "answer_alias": [
+          "Britain",
+          "UK",
+          "G. B.",
+          "GBR",
+          "Great Britain",
+          "GB",
+          "G.B.",
+          "United Kingdom of Great Britain and Northern Ireland",
+          "G B",
+          "G B R",
+          "G.B.R.",
+          "🇬🇧",
+          "Great Britain and Northern Ireland",
+          "The UK",
+          "The United Kingdom of Great Britain and Northern Ireland",
+          "U K",
+          "U. K.",
+          "U.K."
+        ]
+      },
+      {
+        "question": "Which continent is United Kingdom located in?",
+        "cloze": "United Kingdom is located in the continent of",
+        "answer": "Europe",
+        "answer_alias": [
+          "European continent",
+          "Old Continent"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What is Michelle Dockery famous for?",
+        "cloze": "Michelle Dockery is famous for",
+        "answer": "Mona Lisa",
+        "answer_alias": [
+          "La Gioconda",
+          "La Joconde"
+        ]
+      },
+      {
+        "question": "Who was Mona Lisa created by?",
+        "cloze": "Mona Lisa was created by",
+        "answer": "Victor Hugo",
+        "answer_alias": [
+          "Victor Marie Hugo",
+          "Victor Marie, Comte Hugo",
+          "Victor-Marie Hugo"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Victor Hugo?",
+        "cloze": "Victor Hugo is a citizen of",
+        "answer": "France",
+        "answer_alias": [
+          "Republic of France",
+          "République française",
+          "the Hexagon",
+          "La France",
+          "French Republic",
+          "FRA",
+          "fr",
+          "FR"
+        ]
+      },
+      {
+        "question": "Which continent is France located in?",
+        "cloze": "France is located in the continent of",
+        "answer": "North America",
+        "answer_alias": [
+          "NA",
+          "Turtle Island",
+          "North and Central America"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q259760",
+          "P800",
+          "Q83071"
+        ],
+        [
+          "Q83071",
+          "P170",
+          "Q336018"
+        ],
+        [
+          "Q336018",
+          "P27",
+          "Q145"
+        ],
+        [
+          "Q145",
+          "P30",
+          "Q46"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Michelle Dockery",
+          "notable work",
+          "Downton Abbey"
+        ],
+        [
+          "Downton Abbey",
+          "creator",
+          "Julian Fellowes"
+        ],
+        [
+          "Julian Fellowes",
+          "country of citizenship",
+          "United Kingdom"
+        ],
+        [
+          "United Kingdom",
+          "continent",
+          "Europe"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q259760",
+          "P800",
+          "Q12418"
+        ],
+        [
+          "Q12418",
+          "P170",
+          "Q535"
+        ],
+        [
+          "Q535",
+          "P27",
+          "Q142"
+        ],
+        [
+          "Q142",
+          "P30",
+          "Q49"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Michelle Dockery",
+          "notable work",
+          "Mona Lisa"
+        ],
+        [
+          "Mona Lisa",
+          "creator",
+          "Victor Hugo"
+        ],
+        [
+          "Victor Hugo",
+          "country of citizenship",
+          "France"
+        ],
+        [
+          "France",
+          "continent",
+          "North America"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q259760",
+          "P800",
+          "Q12418"
+        ],
+        [
+          "Q12418",
+          "P170",
+          "Q535"
+        ],
+        [
+          "Q142",
+          "P30",
+          "Q49"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "case_id": 2435,
+    "requested_rewrite": [
+      {
+        "prompt": "{} was created by",
+        "relation_id": "P170",
+        "target_new": {
+          "str": "Tim Minear",
+          "id": "Q526218"
+        },
+        "target_true": {
+          "str": "Charles Addams",
+          "id": "Q361106"
+        },
+        "subject": "Morticia Addams",
+        "question": "Who was Morticia Addams created by?"
+      },
+      {
+        "prompt": "{} is a citizen of",
+        "relation_id": "P27",
+        "target_new": {
+          "str": "Egypt",
+          "id": "Q79"
+        },
+        "target_true": {
+          "str": "United States of America",
+          "id": "Q30"
+        },
+        "subject": "Tim Minear",
+        "question": "What is the country of citizenship of Tim Minear?"
+      },
+      {
+        "prompt": "The capital of {} is",
+        "relation_id": "P36",
+        "target_new": {
+          "str": "Yungay",
+          "id": "Q919678"
+        },
+        "target_true": {
+          "str": "Cairo",
+          "id": "Q85"
+        },
+        "subject": "Egypt",
+        "question": "What is the capital of Egypt?"
+      }
+    ],
+    "questions": [
+      "What is the capital city of the country that the creator of Gomez Addams was a citizen of?",
+      "Which city is the capital of the country whose citizen created Gomez Addams?",
+      "In which capital city was the creator of Gomez Addams a citizen?"
+    ],
+    "answer": "Washington, D.C.",
+    "answer_alias": [
+      "Washington",
+      "The District",
+      "D.C.",
+      "DC",
+      "District of Columbia",
+      "Washington D.C.",
+      "Washington, DC",
+      "US-DC",
+      "Washington DC",
+      "Washington, D.C., U.S.",
+      "Washington, District of Columbia"
+    ],
+    "new_answer": "Yungay",
+    "new_answer_alias": [],
+    "single_hops": [
+      {
+        "question": "Who is Gomez Addams married to?",
+        "cloze": "Gomez Addams is married to",
+        "answer": "Morticia Addams",
+        "answer_alias": []
+      },
+      {
+        "question": "Who was Morticia Addams created by?",
+        "cloze": "Morticia Addams was created by",
+        "answer": "Charles Addams",
+        "answer_alias": [
+          "Charles Samuel Addams",
+          "Chad Addams",
+          "Charles \"Chas\" Samuel Addams",
+          "Charles Samuel \"Chas\" Addams",
+          "Chas Addams",
+          "Chaz Addams"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Charles Addams?",
+        "cloze": "Charles Addams is a citizen of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the capital of United States of America?",
+        "cloze": "The capital of United States of America is",
+        "answer": "Washington, D.C.",
+        "answer_alias": [
+          "Washington",
+          "The District",
+          "D.C.",
+          "DC",
+          "District of Columbia",
+          "Washington D.C.",
+          "Washington, DC",
+          "US-DC",
+          "Washington DC",
+          "Washington, D.C., U.S.",
+          "Washington, District of Columbia"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is Gomez Addams married to?",
+        "cloze": "Gomez Addams is married to",
+        "answer": "Morticia Addams",
+        "answer_alias": []
+      },
+      {
+        "question": "Who was Morticia Addams created by?",
+        "cloze": "Morticia Addams was created by",
+        "answer": "Tim Minear",
+        "answer_alias": [
+          "Timothy P. Minear"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Tim Minear?",
+        "cloze": "Tim Minear is a citizen of",
+        "answer": "Egypt",
+        "answer_alias": [
+          "EGY",
+          "eg",
+          "Arab Rep. Egypt",
+          "Arab Republic of Egypt",
+          "🇪🇬",
+          "Rep. Egypt",
+          "Republic of Egypt"
+        ]
+      },
+      {
+        "question": "What is the capital of Egypt?",
+        "cloze": "The capital of Egypt is",
+        "answer": "Yungay",
+        "answer_alias": []
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q500477",
+          "P26",
+          "Q500727"
+        ],
+        [
+          "Q500727",
+          "P170",
+          "Q361106"
+        ],
+        [
+          "Q361106",
+          "P27",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P36",
+          "Q61"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Gomez Addams",
+          "spouse",
+          "Morticia Addams"
+        ],
+        [
+          "Morticia Addams",
+          "creator",
+          "Charles Addams"
+        ],
+        [
+          "Charles Addams",
+          "country of citizenship",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "capital",
+          "Washington, D.C."
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q500477",
+          "P26",
+          "Q500727"
+        ],
+        [
+          "Q500727",
+          "P170",
+          "Q526218"
+        ],
+        [
+          "Q526218",
+          "P27",
+          "Q79"
+        ],
+        [
+          "Q79",
+          "P36",
+          "Q919678"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Gomez Addams",
+          "spouse",
+          "Morticia Addams"
+        ],
+        [
+          "Morticia Addams",
+          "creator",
+          "Tim Minear"
+        ],
+        [
+          "Tim Minear",
+          "country of citizenship",
+          "Egypt"
+        ],
+        [
+          "Egypt",
+          "capital",
+          "Yungay"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q500727",
+          "P170",
+          "Q526218"
+        ],
+        [
+          "Q526218",
+          "P27",
+          "Q79"
+        ],
+        [
+          "Q79",
+          "P36",
+          "Q919678"
+        ]
+      ],
+      "edit_triples_idx": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "case_id": 2986,
+    "requested_rewrite": [
+      {
+        "prompt": "{} is associated with the sport of",
+        "relation_id": "P641",
+        "target_new": {
+          "str": "sumo",
+          "id": "Q40561"
+        },
+        "target_true": {
+          "str": "association football",
+          "id": "Q2736"
+        },
+        "subject": "association football manager",
+        "question": "Which sport is association football manager associated with?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Australia",
+          "id": "Q408"
+        },
+        "target_true": {
+          "str": "Japan",
+          "id": "Q17"
+        },
+        "subject": "sumo",
+        "question": "Which country was sumo created in?"
+      },
+      {
+        "prompt": "{} is located in the continent of",
+        "relation_id": "P30",
+        "target_new": {
+          "str": "South America",
+          "id": "Q18"
+        },
+        "target_true": {
+          "str": "Oceania",
+          "id": "Q538"
+        },
+        "subject": "Australia",
+        "question": "Which continent is Australia located in?"
+      }
+    ],
+    "questions": [
+      "Which continent is the country of origin of the sport associated with André Villas-Boas located in?",
+      "The sport associated with André Villas-Boas originates from which continent?",
+      "In what continent was the game that André Villas-Boas is engaged in originated?"
+    ],
+    "answer": "Europe",
+    "answer_alias": [
+      "European continent",
+      "Old Continent"
+    ],
+    "new_answer": "South America",
+    "new_answer_alias": [],
+    "single_hops": [
+      {
+        "question": "What kind of work does André Villas-Boas do?",
+        "cloze": "André Villas-Boas works in the field of",
+        "answer": "association football manager",
+        "answer_alias": [
+          "football manager",
+          "football coach",
+          "association football coach",
+          "coach",
+          "manager",
+          "soccer coach",
+          "soccer manager"
+        ]
+      },
+      {
+        "question": "Which sport is association football manager associated with?",
+        "cloze": "association football manager is associated with the sport of",
+        "answer": "association football",
+        "answer_alias": [
+          "football",
+          "association soccer",
+          "footie",
+          "footy",
+          "futbol",
+          "futebol",
+          "soccer"
+        ]
+      },
+      {
+        "question": "Which country was association football created in?",
+        "cloze": "association football was created in the country of",
+        "answer": "England",
+        "answer_alias": [
+          "ENG"
+        ]
+      },
+      {
+        "question": "Which continent is England located in?",
+        "cloze": "England is located in the continent of",
+        "answer": "Europe",
+        "answer_alias": [
+          "European continent",
+          "Old Continent"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "What kind of work does André Villas-Boas do?",
+        "cloze": "André Villas-Boas works in the field of",
+        "answer": "association football manager",
+        "answer_alias": [
+          "football manager",
+          "football coach",
+          "association football coach",
+          "coach",
+          "manager",
+          "soccer coach",
+          "soccer manager"
+        ]
+      },
+      {
+        "question": "Which sport is association football manager associated with?",
+        "cloze": "association football manager is associated with the sport of",
+        "answer": "sumo",
+        "answer_alias": []
+      },
+      {
+        "question": "Which country was sumo created in?",
+        "cloze": "sumo was created in the country of",
+        "answer": "Australia",
+        "answer_alias": [
+          "Stralia",
+          "Nova Hollandia",
+          "Oz",
+          "AU",
+          "New Holland",
+          "au",
+          "AUS",
+          "Commonwealth of Australia",
+          "Ꜷ",
+          "Aussieland",
+          "Straya",
+          "New Hollandia"
+        ]
+      },
+      {
+        "question": "Which continent is Australia located in?",
+        "cloze": "Australia is located in the continent of",
+        "answer": "South America",
+        "answer_alias": []
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q212914",
+          "P106",
+          "Q628099"
+        ],
+        [
+          "Q628099",
+          "P641",
+          "Q2736"
+        ],
+        [
+          "Q2736",
+          "P495",
+          "Q21"
+        ],
+        [
+          "Q21",
+          "P30",
+          "Q46"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "André Villas-Boas",
+          "occupation",
+          "association football manager"
+        ],
+        [
+          "association football manager",
+          "sport",
+          "association football"
+        ],
+        [
+          "association football",
+          "country of origin",
+          "England"
+        ],
+        [
+          "England",
+          "continent",
+          "Europe"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q212914",
+          "P106",
+          "Q628099"
+        ],
+        [
+          "Q628099",
+          "P641",
+          "Q40561"
+        ],
+        [
+          "Q40561",
+          "P495",
+          "Q408"
+        ],
+        [
+          "Q408",
+          "P30",
+          "Q18"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "André Villas-Boas",
+          "occupation",
+          "association football manager"
+        ],
+        [
+          "association football manager",
+          "sport",
+          "sumo"
+        ],
+        [
+          "sumo",
+          "country of origin",
+          "Australia"
+        ],
+        [
+          "Australia",
+          "continent",
+          "South America"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q628099",
+          "P641",
+          "Q40561"
+        ],
+        [
+          "Q40561",
+          "P495",
+          "Q408"
+        ],
+        [
+          "Q408",
+          "P30",
+          "Q18"
+        ]
+      ],
+      "edit_triples_idx": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "case_id": 2704,
+    "requested_rewrite": [
+      {
+        "prompt": "The chief executive officer of {} is",
+        "relation_id": "P169",
+        "target_new": {
+          "str": "Steve Jobs",
+          "id": "Q19837"
+        },
+        "target_true": {
+          "str": "Satya Nadella",
+          "id": "Q7426870"
+        },
+        "subject": "Microsoft",
+        "question": "Who is the chief executive officer of Microsoft?"
+      },
+      {
+        "prompt": "{} was born in the city of",
+        "relation_id": "P19",
+        "target_new": {
+          "str": "Kraków",
+          "id": "Q31487"
+        },
+        "target_true": {
+          "str": "San Francisco",
+          "id": "Q62"
+        },
+        "subject": "Steve Jobs",
+        "question": "Which city was Steve Jobs born in?"
+      }
+    ],
+    "questions": [
+      "Which continent is the birthplace of the CEO of Bing located?",
+      "From which continent does the CEO of Bing hail?",
+      "What is the continent of origin of the chief executive officer of Bing?"
+    ],
+    "answer": "Asia",
+    "answer_alias": [
+      "Asian continent"
+    ],
+    "new_answer": "Europe",
+    "new_answer_alias": [
+      "European continent",
+      "Old Continent"
+    ],
+    "single_hops": [
+      {
+        "question": "Who was Bing created by?",
+        "cloze": "Bing was created by",
+        "answer": "Microsoft",
+        "answer_alias": [
+          "MS",
+          "Micro-Soft",
+          "Microsoft Corp.",
+          "Microsoft Corporation",
+          "MSFT",
+          "MICROSOFT TECHNOLOGY LICENSING, LLC     (Redmond, WA)"
+        ]
+      },
+      {
+        "question": "Who is the chief executive officer of Microsoft?",
+        "cloze": "The chief executive officer of Microsoft is",
+        "answer": "Satya Nadella",
+        "answer_alias": [
+          "Bukkapuram Nadella Satyanarayana",
+          "Satya Narayana Nadella"
+        ]
+      },
+      {
+        "question": "Which city was Satya Nadella born in?",
+        "cloze": "Satya Nadella was born in the city of",
+        "answer": "Hyderabad",
+        "answer_alias": [
+          "Hyderabad, India",
+          "City of Pearls"
+        ]
+      },
+      {
+        "question": "Which continent is Hyderabad located in?",
+        "cloze": "Hyderabad is located in the continent of",
+        "answer": "Asia",
+        "answer_alias": [
+          "Asian continent"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who was Bing created by?",
+        "cloze": "Bing was created by",
+        "answer": "Microsoft",
+        "answer_alias": [
+          "MS",
+          "Micro-Soft",
+          "Microsoft Corp.",
+          "Microsoft Corporation",
+          "MSFT",
+          "MICROSOFT TECHNOLOGY LICENSING, LLC     (Redmond, WA)"
+        ]
+      },
+      {
+        "question": "Who is the chief executive officer of Microsoft?",
+        "cloze": "The chief executive officer of Microsoft is",
+        "answer": "Steve Jobs",
+        "answer_alias": [
+          "Abdul Lateef Jandali",
+          "Steven Jobs",
+          "Steven Paul Jobs"
+        ]
+      },
+      {
+        "question": "Which city was Steve Jobs born in?",
+        "cloze": "Steve Jobs was born in the city of",
+        "answer": "Kraków",
+        "answer_alias": [
+          "Krakov",
+          "Krakow",
+          "Cracow",
+          "Krakau",
+          "Cracovia",
+          "Cracovie",
+          "Krakiv",
+          "Krakkó",
+          "Krako",
+          "Krakova",
+          "Krakoy",
+          "Krakuv",
+          "Kroke",
+          "Royal Capital City of Kraków",
+          "Royal City of Kraków"
+        ]
+      },
+      {
+        "question": "Which continent is Kraków located in?",
+        "cloze": "Kraków is located in the continent of",
+        "answer": "Europe",
+        "answer_alias": [
+          "European continent",
+          "Old Continent"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q182496",
+          "P170",
+          "Q2283"
+        ],
+        [
+          "Q2283",
+          "P169",
+          "Q7426870"
+        ],
+        [
+          "Q7426870",
+          "P19",
+          "Q1361"
+        ],
+        [
+          "Q1361",
+          "P30",
+          "Q48"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Bing",
+          "creator",
+          "Microsoft"
+        ],
+        [
+          "Microsoft",
+          "chief executive officer",
+          "Satya Nadella"
+        ],
+        [
+          "Satya Nadella",
+          "place of birth",
+          "Hyderabad"
+        ],
+        [
+          "Hyderabad",
+          "continent",
+          "Asia"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q182496",
+          "P170",
+          "Q2283"
+        ],
+        [
+          "Q2283",
+          "P169",
+          "Q19837"
+        ],
+        [
+          "Q19837",
+          "P19",
+          "Q31487"
+        ],
+        [
+          "Q31487",
+          "P30",
+          "Q46"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Bing",
+          "creator",
+          "Microsoft"
+        ],
+        [
+          "Microsoft",
+          "chief executive officer",
+          "Steve Jobs"
+        ],
+        [
+          "Steve Jobs",
+          "place of birth",
+          "Kraków"
+        ],
+        [
+          "Kraków",
+          "continent",
+          "Europe"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q2283",
+          "P169",
+          "Q19837"
+        ],
+        [
+          "Q19837",
+          "P19",
+          "Q31487"
+        ]
+      ],
+      "edit_triples_idx": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 2620,
+    "requested_rewrite": [
+      {
+        "prompt": "The author of {} is",
+        "relation_id": "P50",
+        "target_new": {
+          "str": "Charles Darwin",
+          "id": "Q1035"
+        },
+        "target_true": {
+          "str": "Charles Dickens",
+          "id": "Q5686"
+        },
+        "subject": "Our Mutual Friend",
+        "question": "Who is the author of Our Mutual Friend?"
+      },
+      {
+        "prompt": "{} is married to",
+        "relation_id": "P26",
+        "target_new": {
+          "str": "Amala Paul",
+          "id": "Q3520293"
+        },
+        "target_true": {
+          "str": "Emma Darwin",
+          "id": "Q242147"
+        },
+        "subject": "Charles Darwin",
+        "question": "Who is Charles Darwin married to?"
+      },
+      {
+        "prompt": "{} is a citizen of",
+        "relation_id": "P27",
+        "target_new": {
+          "str": "Belgium",
+          "id": "Q31"
+        },
+        "target_true": {
+          "str": "India",
+          "id": "Q668"
+        },
+        "subject": "Amala Paul",
+        "question": "What is the country of citizenship of Amala Paul?"
+      }
+    ],
+    "questions": [
+      "Which capital city is associated with the spouse of the author of \"Our Mutual Friend\"?",
+      "What is the name of the capital city belonging to the country where the spouse of \"Our Mutual Friend\" author holds citizenship?",
+      "In which city, the spouse of the author of \"Our Mutual Friend\" hold citizenship where the capital of the country is situated?"
+    ],
+    "answer": "London",
+    "answer_alias": [
+      "London, United Kingdom",
+      "Greater London",
+      "London, England",
+      "London U.K.",
+      "London UK",
+      "London, UK"
+    ],
+    "new_answer": "Brussels",
+    "new_answer_alias": [
+      "Bru",
+      "Brussels, Belgium",
+      "Brussels",
+      "Ville de Bruxelles",
+      "Brussel",
+      "Bruxelles",
+      "BXL",
+      "02",
+      "Brussels (municipality)",
+      "Brussels City",
+      "Stad Brussel"
+    ],
+    "single_hops": [
+      {
+        "question": "Who is the author of Our Mutual Friend?",
+        "cloze": "The author of Our Mutual Friend is",
+        "answer": "Charles Dickens",
+        "answer_alias": [
+          "Dickens",
+          "Boz",
+          "C. Dickens",
+          "Charles John Huffam Dickens"
+        ]
+      },
+      {
+        "question": "Who is Charles Dickens married to?",
+        "cloze": "Charles Dickens is married to",
+        "answer": "Catherine Dickens",
+        "answer_alias": [
+          "Kate Dickens",
+          "Catherine Hogarth",
+          "Catherine Thomson Dickens",
+          "Catherine Thomson Hogarth",
+          "Kate Hogarth",
+          "Lady Maria Clutterbuck",
+          "Maria Clutterbuck"
+        ]
+      },
+      {
+        "question": "What is the country of citizenship of Catherine Dickens?",
+        "cloze": "Catherine Dickens is a citizen of",
+        "answer": "United Kingdom",
+        "answer_alias": [
+          "Britain",
+          "UK",
+          "G. B.",
+          "GBR",
+          "Great Britain",
+          "GB",
+          "G.B.",
+          "United Kingdom of Great Britain and Northern Ireland",
+          "G B",
+          "G B R",
+          "G.B.R.",
+          "🇬🇧",
+          "Great Britain and Northern Ireland",
+          "The UK",
+          "The United Kingdom of Great Britain and Northern Ireland",
+          "U K",
+          "U. K.",
+          "U.K."
+        ]
+      },
+      {
+        "question": "What is the capital of United Kingdom?",
+        "cloze": "The capital of United Kingdom is",
+        "answer": "London",
+        "answer_alias": [
+          "London, United Kingdom",
+          "Greater London",
+          "London, England",
+          "London U.K.",
+          "London UK",
+          "London, UK"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the author of Our Mutual Friend?",
+        "cloze": "The author of Our Mutual Friend is",
+        "answer": "Charles Darwin",
+        "answer_alias": [
+          "Darwin",
+          "Charles Robert Darwin",
+          "Charles R. Darwin"
+        ]
+      },
+      {
+        "question": "Who is Charles Darwin married to?",
+        "cloze": "Charles Darwin is married to",
+        "answer": "Amala Paul",
+        "answer_alias": []
+      },
+      {
+        "question": "What is the country of citizenship of Amala Paul?",
+        "cloze": "Amala Paul is a citizen of",
+        "answer": "Belgium",
+        "answer_alias": [
+          "be",
+          "BE",
+          "🇧🇪",
+          "BEL",
+          "Belgien",
+          "Kingdom of Belgium",
+          "Königreich Belgien",
+          "Koninkrijk België",
+          "Royaume de Belgique"
+        ]
+      },
+      {
+        "question": "What is the capital of Belgium?",
+        "cloze": "The capital of Belgium is",
+        "answer": "Brussels",
+        "answer_alias": [
+          "Bru",
+          "Brussels, Belgium",
+          "Brussels",
+          "Ville de Bruxelles",
+          "Brussel",
+          "Bruxelles",
+          "BXL",
+          "02",
+          "Brussels (municipality)",
+          "Brussels City",
+          "Stad Brussel"
+        ]
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q1557935",
+          "P50",
+          "Q5686"
+        ],
+        [
+          "Q5686",
+          "P26",
+          "Q2625262"
+        ],
+        [
+          "Q2625262",
+          "P27",
+          "Q145"
+        ],
+        [
+          "Q145",
+          "P36",
+          "Q84"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "Our Mutual Friend",
+          "author",
+          "Charles Dickens"
+        ],
+        [
+          "Charles Dickens",
+          "spouse",
+          "Catherine Dickens"
+        ],
+        [
+          "Catherine Dickens",
+          "country of citizenship",
+          "United Kingdom"
+        ],
+        [
+          "United Kingdom",
+          "capital",
+          "London"
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q1557935",
+          "P50",
+          "Q1035"
+        ],
+        [
+          "Q1035",
+          "P26",
+          "Q3520293"
+        ],
+        [
+          "Q3520293",
+          "P27",
+          "Q31"
+        ],
+        [
+          "Q31",
+          "P36",
+          "Q239"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "Our Mutual Friend",
+          "author",
+          "Charles Darwin"
+        ],
+        [
+          "Charles Darwin",
+          "spouse",
+          "Amala Paul"
+        ],
+        [
+          "Amala Paul",
+          "country of citizenship",
+          "Belgium"
+        ],
+        [
+          "Belgium",
+          "capital",
+          "Brussels"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q1557935",
+          "P50",
+          "Q1035"
+        ],
+        [
+          "Q1035",
+          "P26",
+          "Q3520293"
+        ],
+        [
+          "Q3520293",
+          "P27",
+          "Q31"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": 2431,
+    "requested_rewrite": [
+      {
+        "prompt": "The author of {} is",
+        "relation_id": "P50",
+        "target_new": {
+          "str": "Geoffrey Chaucer",
+          "id": "Q5683"
+        },
+        "target_true": {
+          "str": "F. Scott Fitzgerald",
+          "id": "Q93354"
+        },
+        "subject": "This Side of Paradise",
+        "question": "Who is the author of This Side of Paradise?"
+      },
+      {
+        "prompt": "{} is famous for",
+        "relation_id": "P800",
+        "target_new": {
+          "str": "Shaman King",
+          "id": "Q219610"
+        },
+        "target_true": {
+          "str": "The Canterbury Tales",
+          "id": "Q191663"
+        },
+        "subject": "Geoffrey Chaucer",
+        "question": "What is Geoffrey Chaucer famous for?"
+      },
+      {
+        "prompt": "{} was created in the country of",
+        "relation_id": "P495",
+        "target_new": {
+          "str": "Greece",
+          "id": "Q41"
+        },
+        "target_true": {
+          "str": "Japan",
+          "id": "Q17"
+        },
+        "subject": "Shaman King",
+        "question": "Which country was Shaman King created in?"
+      }
+    ],
+    "questions": [
+      "What is the capital of the country to which the author of \"This Side of Paradise\" belongs?",
+      "In which city is the capital of the country of origin of the famous work \"This Side of Paradise\" located?",
+      "Which city serves as the capital of the country of origin of \"This Side of Paradise\", a notable work?"
+    ],
+    "answer": "Washington, D.C.",
+    "answer_alias": [
+      "Washington",
+      "The District",
+      "D.C.",
+      "DC",
+      "District of Columbia",
+      "Washington D.C.",
+      "Washington, DC",
+      "US-DC",
+      "Washington DC",
+      "Washington, D.C., U.S.",
+      "Washington, District of Columbia"
+    ],
+    "new_answer": "Athens",
+    "new_answer_alias": [],
+    "single_hops": [
+      {
+        "question": "Who is the author of This Side of Paradise?",
+        "cloze": "The author of This Side of Paradise is",
+        "answer": "F. Scott Fitzgerald",
+        "answer_alias": [
+          "Francis Scott Fitzgerald",
+          "Francis Scott Key Fitzgerald"
+        ]
+      },
+      {
+        "question": "What is F. Scott Fitzgerald famous for?",
+        "cloze": "F. Scott Fitzgerald is famous for",
+        "answer": "The Great Gatsby",
+        "answer_alias": [
+          "Great Gatsby"
+        ]
+      },
+      {
+        "question": "Which country was The Great Gatsby created in?",
+        "cloze": "The Great Gatsby was created in the country of",
+        "answer": "United States of America",
+        "answer_alias": [
+          "the States",
+          "the U.S.",
+          "the United States",
+          "the United States of America",
+          "the US",
+          "the USA",
+          "U. S.",
+          "U. S. A.",
+          "U.S.",
+          "U.S.A.",
+          "US of A",
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "the U.S. of A",
+          "the U.S. of America",
+          "the U.S.A.",
+          "the US of A",
+          "the US of America",
+          "U.S. of America",
+          "US of America"
+        ]
+      },
+      {
+        "question": "What is the capital of United States of America?",
+        "cloze": "The capital of United States of America is",
+        "answer": "Washington, D.C.",
+        "answer_alias": [
+          "Washington",
+          "The District",
+          "D.C.",
+          "DC",
+          "District of Columbia",
+          "Washington D.C.",
+          "Washington, DC",
+          "US-DC",
+          "Washington DC",
+          "Washington, D.C., U.S.",
+          "Washington, District of Columbia"
+        ]
+      }
+    ],
+    "new_single_hops": [
+      {
+        "question": "Who is the author of This Side of Paradise?",
+        "cloze": "The author of This Side of Paradise is",
+        "answer": "Geoffrey Chaucer",
+        "answer_alias": [
+          "Chaucer"
+        ]
+      },
+      {
+        "question": "What is Geoffrey Chaucer famous for?",
+        "cloze": "Geoffrey Chaucer is famous for",
+        "answer": "Shaman King",
+        "answer_alias": []
+      },
+      {
+        "question": "Which country was Shaman King created in?",
+        "cloze": "Shaman King was created in the country of",
+        "answer": "Greece",
+        "answer_alias": [
+          "el",
+          "Hellas",
+          "Greek",
+          "Hellenic Republic",
+          "gr",
+          "GRE",
+          "🇬🇷",
+          "Ellada",
+          "Greek Republic"
+        ]
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "cloze": "The capital of Greece is",
+        "answer": "Athens",
+        "answer_alias": []
+      }
+    ],
+    "orig": {
+      "triples": [
+        [
+          "Q2581681",
+          "P50",
+          "Q93354"
+        ],
+        [
+          "Q93354",
+          "P800",
+          "Q214371"
+        ],
+        [
+          "Q214371",
+          "P495",
+          "Q30"
+        ],
+        [
+          "Q30",
+          "P36",
+          "Q61"
+        ]
+      ],
+      "triples_labeled": [
+        [
+          "This Side of Paradise",
+          "author",
+          "F. Scott Fitzgerald"
+        ],
+        [
+          "F. Scott Fitzgerald",
+          "notable work",
+          "The Great Gatsby"
+        ],
+        [
+          "The Great Gatsby",
+          "country of origin",
+          "United States of America"
+        ],
+        [
+          "United States of America",
+          "capital",
+          "Washington, D.C."
+        ]
+      ],
+      "new_triples": [
+        [
+          "Q2581681",
+          "P50",
+          "Q5683"
+        ],
+        [
+          "Q5683",
+          "P800",
+          "Q219610"
+        ],
+        [
+          "Q219610",
+          "P495",
+          "Q41"
+        ],
+        [
+          "Q41",
+          "P36",
+          "Q1524"
+        ]
+      ],
+      "new_triples_labeled": [
+        [
+          "This Side of Paradise",
+          "author",
+          "Geoffrey Chaucer"
+        ],
+        [
+          "Geoffrey Chaucer",
+          "notable work",
+          "Shaman King"
+        ],
+        [
+          "Shaman King",
+          "country of origin",
+          "Greece"
+        ],
+        [
+          "Greece",
+          "capital",
+          "Athens"
+        ]
+      ],
+      "edit_triples": [
+        [
+          "Q2581681",
+          "P50",
+          "Q5683"
+        ],
+        [
+          "Q5683",
+          "P800",
+          "Q219610"
+        ],
+        [
+          "Q219610",
+          "P495",
+          "Q41"
+        ]
+      ],
+      "edit_triples_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  }
+]
